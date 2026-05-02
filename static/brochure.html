@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>R&ASA Advisors — Régimen Simplificado de Ganancias</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --navy:  #0a1628;
+  --navy2: #0f1f38;
+  --navy3: #162e4e;
+  --gold:  #c4921a;
+  --gold2: #d9a820;
+  --sky:   #4e9ec8;
+  --white: #ffffff;
+  --off-white: #f5f7fa;
+  --text:  #1a2533;
+  --muted: #5a6a7a;
+  --border: #d4dde8;
+  --light-gold: rgba(196,146,26,0.10);
+  --light-gold-border: rgba(196,146,26,0.28);
+}
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+body {
+  font-family: 'DM Sans', system-ui, sans-serif;
+  background: #e8ecf0;
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ── Print toolbar ── */
+.print-bar {
+  background: var(--navy); padding: 10px 32px;
+  display: flex; justify-content: space-between; align-items: center;
+  position: sticky; top: 0; z-index: 100;
+}
+.print-bar-brand { font-size: 13px; font-weight: 700; color: rgba(200,218,236,0.55); letter-spacing: 0.5px; }
+.btn-print {
+  background: var(--gold); color: #000; border: none;
+  font-family: 'DM Sans', sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.3px;
+  padding: 8px 18px; border-radius: 6px; cursor: pointer; gap: 7px;
+  display: inline-flex; align-items: center;
+}
+.btn-print:hover { background: var(--gold2); }
+@media print { .print-bar { display: none; } }
+
+/* ── Page shell ── */
+.brochure-page {
+  max-width: 794px; /* A4 width @96dpi */
+  margin: 24px auto;
+  background: var(--white);
+  box-shadow: 0 8px 48px rgba(0,0,0,0.22);
+}
+.brochure-page + .brochure-page { margin-top: 32px; }
+@media print {
+  body { background: white; }
+  .brochure-page {
+    max-width: 100%; margin: 0; box-shadow: none;
+    page-break-after: always;
+  }
+  .brochure-page:last-child { page-break-after: avoid; }
+}
+@page { size: A4; margin: 0; }
+
+/* ─────────────────────────────────────────
+   PAGE 1 — COVER
+───────────────────────────────────────── */
+
+/* Top bar */
+.p1-topbar {
+  background: var(--navy);
+  padding: 16px 40px;
+  display: flex; align-items: center; justify-content: space-between;
+}
+.p1-logo { display: flex; align-items: center; gap: 12px; }
+.p1-logo-mark {
+  width: 36px; height: 40px; border-radius: 4px; background: rgba(200,218,236,0.08);
+  border: 1px solid rgba(200,218,236,0.18);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.p1-logo-name { font-size: 15px; font-weight: 800; color: var(--white); letter-spacing: 0.2px; line-height: 1.2; }
+.p1-logo-tagline { font-size: 9px; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-top: 1px; }
+.p1-contact {
+  text-align: right; font-size: 11px; color: rgba(200,218,236,0.50); line-height: 1.8;
+}
+.p1-contact strong { color: rgba(200,218,236,0.80); font-weight: 600; }
+
+/* Hero */
+.p1-hero {
+  background: var(--navy); padding: 44px 40px 40px;
+  border-bottom: 3px solid var(--gold);
+  position: relative; overflow: hidden;
+}
+.p1-hero::after {
+  content: '';
+  position: absolute; top: -120px; right: -80px;
+  width: 420px; height: 420px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(196,146,26,0.13) 0%, transparent 68%);
+  pointer-events: none;
+}
+.p1-eyebrow {
+  font-size: 10px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 18px;
+  display: flex; align-items: center; gap: 10px;
+}
+.p1-eyebrow::before {
+  content: ''; display: inline-block; width: 28px; height: 2px;
+  background: var(--gold); border-radius: 1px; flex-shrink: 0;
+}
+.p1-headline {
+  font-size: 36px; font-weight: 900; line-height: 1.15; color: var(--white);
+  letter-spacing: -0.5px; margin-bottom: 14px; position: relative;
+}
+.p1-headline span { color: var(--gold); }
+.p1-sub {
+  font-size: 15px; color: rgba(200,218,236,0.62); line-height: 1.55; max-width: 520px;
+}
+
+/* Stats */
+.p1-stats {
+  display: grid; grid-template-columns: repeat(3, 1fr);
+  border-top: 1px solid rgba(200,218,236,0.10);
+  margin-top: 36px;
+}
+.stat-item {
+  padding: 24px 28px; position: relative;
+}
+.stat-item + .stat-item::before {
+  content: ''; position: absolute; left: 0; top: 20%; height: 60%; width: 1px;
+  background: rgba(200,218,236,0.12);
+}
+.stat-num {
+  font-size: 32px; font-weight: 900; color: var(--gold); letter-spacing: -1px;
+  line-height: 1;
+}
+.stat-label {
+  font-size: 11px; font-weight: 600; letter-spacing: 0.3px;
+  color: rgba(200,218,236,0.55); margin-top: 5px; text-transform: uppercase;
+}
+
+/* Quiénes somos */
+.p1-section { padding: 32px 40px; }
+.p1-section + .p1-section { border-top: 1px solid var(--border); }
+.p1-tag {
+  font-size: 9px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 14px;
+}
+.quienes-box {
+  background: var(--navy);
+  border-left: 3px solid var(--gold);
+  border-radius: 0 8px 8px 0;
+  padding: 20px 22px;
+}
+.quienes-name {
+  font-size: 16px; font-weight: 800; color: var(--white); margin-bottom: 4px;
+}
+.quienes-title {
+  font-size: 11px; color: var(--gold); font-weight: 600; letter-spacing: 0.3px; margin-bottom: 12px;
+  text-transform: uppercase; letter-spacing: 1px;
+}
+.quienes-bio {
+  font-size: 13px; line-height: 1.65; color: rgba(200,218,236,0.72);
+}
+.quienes-bio + .quienes-bio { margin-top: 8px; }
+
+/* Áreas de servicio */
+.services-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 4px;
+}
+.service-item {
+  background: var(--off-white); border-radius: 6px;
+  padding: 13px 15px; border-left: 2px solid var(--gold);
+}
+.service-name {
+  font-size: 12px; font-weight: 700; color: var(--navy); margin-bottom: 4px;
+}
+.service-desc {
+  font-size: 11px; color: var(--muted); line-height: 1.45;
+}
+
+/* ─────────────────────────────────────────
+   PAGE 2 — RÉGIMEN
+───────────────────────────────────────── */
+.p2-header {
+  background: var(--navy); padding: 28px 40px;
+  display: flex; align-items: flex-end; justify-content: space-between; gap: 20px;
+  border-bottom: 3px solid var(--gold);
+}
+.p2-eyebrow {
+  font-size: 9px; font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 10px;
+}
+.p2-title { font-size: 26px; font-weight: 900; color: var(--white); line-height: 1.15; }
+.p2-title span { color: var(--gold); }
+.p2-logo-sm {
+  font-size: 11px; font-weight: 700; color: rgba(200,218,236,0.35); white-space: nowrap;
+  text-align: right;
+}
+
+.p2-body { padding: 32px 40px; }
+.p2-section-title {
+  font-size: 11px; font-weight: 800; letter-spacing: 2px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 12px; padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+}
+.p2-intro {
+  font-size: 14px; line-height: 1.7; color: var(--text); margin-bottom: 24px;
+}
+.p2-intro strong { color: var(--navy); }
+
+.p2-como-funciona {
+  background: var(--navy); border-radius: 8px;
+  padding: 20px 22px; margin-bottom: 24px;
+  font-size: 13.5px; line-height: 1.7; color: rgba(200,218,236,0.75);
+}
+.p2-como-funciona strong { color: var(--gold); }
+
+/* 2×2 key-points grid */
+.puntos-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 28px;
+}
+.punto-card {
+  border: 1.5px solid var(--border); border-radius: 8px;
+  padding: 14px 16px; background: var(--off-white);
+}
+.punto-card.gold-border { border-color: rgba(196,146,26,0.40); background: rgba(196,146,26,0.04); }
+.punto-num {
+  font-size: 9px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 6px;
+}
+.punto-title { font-size: 13px; font-weight: 700; color: var(--navy); margin-bottom: 4px; }
+.punto-body { font-size: 12px; line-height: 1.55; color: var(--muted); }
+
+/* Limits stat boxes */
+.limits-row {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;
+}
+.limit-box {
+  background: var(--navy); border-radius: 8px; padding: 20px 16px; text-align: center;
+  border-bottom: 3px solid var(--gold);
+}
+.limit-num {
+  font-size: 22px; font-weight: 900; color: var(--gold); letter-spacing: -0.5px;
+  line-height: 1; margin-bottom: 6px;
+}
+.limit-label { font-size: 11px; color: rgba(200,218,236,0.55); line-height: 1.4; }
+.limit-sub { font-size: 10px; color: rgba(200,218,236,0.35); margin-top: 3px; }
+
+/* ─────────────────────────────────────────
+   PAGE 3 — PROPUESTA
+───────────────────────────────────────── */
+.p3-header {
+  background: var(--navy); padding: 24px 40px;
+  display: flex; align-items: center; justify-content: space-between;
+  border-bottom: 3px solid var(--gold);
+}
+.p3-tag {
+  font-size: 9px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--gold);
+}
+.p3-title { font-size: 20px; font-weight: 900; color: var(--white); margin-top: 6px; }
+.p3-ref-block {
+  text-align: right; font-size: 11px; color: rgba(200,218,236,0.42); line-height: 1.8;
+}
+.p3-ref-block strong { color: rgba(200,218,236,0.65); }
+
+.p3-body { padding: 28px 40px; }
+.p3-meta {
+  background: var(--off-white); border-radius: 6px; padding: 14px 18px;
+  margin-bottom: 24px; display: flex; flex-direction: column; gap: 6px;
+}
+.p3-meta-row { display: flex; gap: 12px; font-size: 13px; }
+.p3-meta-key { font-weight: 700; color: var(--navy); min-width: 100px; }
+.p3-meta-val { color: var(--muted); }
+
+.p3-section-label {
+  font-size: 9px; font-weight: 800; letter-spacing: 2.5px; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 10px; margin-top: 22px; padding-bottom: 7px;
+  border-bottom: 1px solid var(--border);
+}
+.p3-section-label:first-child { margin-top: 0; }
+.p3-text {
+  font-size: 13.5px; line-height: 1.7; color: var(--text); margin-bottom: 6px;
+}
+
+/* Numbered scope list */
+.scope-list { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.scope-item { display: flex; gap: 14px; align-items: flex-start; }
+.scope-num {
+  width: 24px; height: 24px; border-radius: 50%; background: var(--navy);
+  color: var(--white); font-size: 11px; font-weight: 800;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  margin-top: 1px;
+}
+.scope-text { font-size: 13px; line-height: 1.6; color: var(--text); padding-top: 2px; }
+
+/* Honorarios table */
+.hon-table { width: 100%; border-collapse: collapse; margin-top: 4px; }
+.hon-table thead tr { border-bottom: 2px solid var(--border); }
+.hon-table th {
+  text-align: left; font-size: 10px; font-weight: 700; letter-spacing: 1px;
+  text-transform: uppercase; color: var(--muted); padding: 8px 12px 10px;
+}
+.hon-table td { padding: 14px 12px; font-size: 13px; border-bottom: 1px solid var(--border); vertical-align: top; }
+.hon-table tr:last-child td { border-bottom: none; }
+.hon-item-num { font-weight: 700; color: var(--navy); white-space: nowrap; }
+.hon-item-desc { color: var(--text); line-height: 1.5; }
+.hon-item-sub { font-size: 11px; color: var(--muted); margin-top: 3px; }
+.hon-price { font-size: 16px; font-weight: 900; color: var(--navy); text-align: right; white-space: nowrap; }
+.hon-price-iva { font-size: 11px; font-weight: 500; color: var(--muted); display: block; }
+.hon-price-min { font-size: 11px; color: var(--muted); margin-top: 2px; display: block; }
+.hon-note {
+  font-size: 11px; color: var(--muted); margin-top: 14px;
+  padding: 10px 14px; background: var(--off-white); border-radius: 6px;
+  border-left: 2px solid rgba(196,146,26,0.40); line-height: 1.55;
+}
+
+/* Footer bar */
+.p3-footer {
+  background: var(--navy); padding: 18px 40px;
+  display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  margin-top: auto;
+}
+.p3-footer-contact { font-size: 11px; color: rgba(200,218,236,0.50); line-height: 1.9; }
+.p3-footer-contact strong { color: rgba(200,218,236,0.75); font-weight: 600; }
+.p3-footer-sig {
+  text-align: right; font-size: 11px; color: rgba(200,218,236,0.45); line-height: 1.8;
+  border-left: 1px solid rgba(200,218,236,0.12); padding-left: 20px;
+}
+.p3-footer-sig strong { color: rgba(200,218,236,0.70); font-size: 12px; font-weight: 700; }
+
+/* QR placeholder */
+.qr-box {
+  width: 52px; height: 52px; border: 1.5px solid rgba(200,218,236,0.15); border-radius: 4px;
+  display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+}
+
+/* Utility */
+.mt-16 { margin-top: 16px; }
+.mt-24 { margin-top: 24px; }
+</style>
+</head>
+<body>
+
+<!-- Print bar -->
+<div class="print-bar">
+  <span class="print-bar-brand">R&amp;ASA ADVISORS · BROCHURE</span>
+  <button class="btn-print" onclick="window.print()">
+    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" style="margin-right:4px">
+      <polyline points="6 9 6 2 18 2 18 9"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/>
+    </svg>
+    Guardar / Imprimir PDF
+  </button>
+</div>
+
+<!-- ══════════════════════════════════════
+     PÁGINA 1 — PORTADA
+══════════════════════════════════════ -->
+<div class="brochure-page">
+
+  <!-- Top bar with logo + contact -->
+  <div class="p1-topbar">
+    <div class="p1-logo">
+      <div class="p1-logo-mark">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 44" width="32" height="35">
+          <text x="1" y="36" font-family="Georgia,serif" font-size="36" font-weight="900" fill="#c8d4e0">J</text>
+          <text x="18" y="36" font-family="Georgia,serif" font-size="36" font-weight="900" fill="#c8d4e0">R</text>
+          <line x1="26" y1="4" x2="32" y2="38" stroke="#c4921a" stroke-width="1.4" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div>
+        <div class="p1-logo-name">R&amp;ASA Advisors</div>
+        <div class="p1-logo-tagline">Tax Defense &amp; Strategy</div>
+      </div>
+    </div>
+    <div class="p1-contact">
+      <strong>julianruiz@ryasa.us</strong><br>
+      +54 9 11 4163-6031<br>
+      www.ryasa.us
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="p1-hero">
+    <p class="p1-eyebrow">R&amp;ASA Advisors — Tax Defense &amp; Strategy</p>
+    <h1 class="p1-headline">Asesoramiento tributario<br>de <span>alto impacto.</span></h1>
+    <p class="p1-sub">Estrategia fiscal, defensa ante ARCA y planificación patrimonial para empresas y personas humanas en Argentina.</p>
+
+    <!-- Stats -->
+    <div class="p1-stats">
+      <div class="stat-item">
+        <div class="stat-num">+25</div>
+        <div class="stat-label">Años de experiencia</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">+500</div>
+        <div class="stat-label">Empresas asesoradas</div>
+      </div>
+      <div class="stat-item">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Especialización fiscal</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Quiénes somos -->
+  <div class="p1-section">
+    <p class="p1-tag">Quiénes somos</p>
+    <div class="quienes-box">
+      <div class="quienes-name">CP. MG. Julián Ruiz</div>
+      <div class="quienes-title">Contador Público (UBA) · Magíster en Finanzas (UTDT) · Ex Subdirector ARCA</div>
+      <p class="quienes-bio">Especialista en derecho tributario, con más de 25 años de experiencia en defensa fiscal ante ARCA/AFIP, planificación tributaria corporativa y asesoramiento a personas humanas de alto patrimonio.</p>
+      <p class="quienes-bio"><strong style="color:rgba(200,218,236,0.85)">R&amp;ASA Advisors</strong> es un estudio boutique con foco exclusivo en materia tributaria argentina. Combinamos profundo conocimiento normativo con experiencia directa dentro del organismo recaudador para anticipar riesgos y diseñar estrategias eficaces.</p>
+    </div>
+  </div>
+
+  <!-- Áreas de servicio -->
+  <div class="p1-section">
+    <p class="p1-tag">Áreas de servicio</p>
+    <div class="services-grid">
+      <div class="service-item">
+        <div class="service-name">Defensa fiscal ante ARCA</div>
+        <div class="service-desc">Representación en inspecciones, determinaciones de oficio y recursos</div>
+      </div>
+      <div class="service-item">
+        <div class="service-name">Régimen Simplificado · Ley 27.799</div>
+        <div class="service-desc">Adhesión, diagnóstico de elegibilidad y efecto liberatorio</div>
+      </div>
+      <div class="service-item">
+        <div class="service-name">Planificación tributaria</div>
+        <div class="service-desc">Estructuras legales de eficiencia fiscal para personas y empresas</div>
+      </div>
+      <div class="service-item">
+        <div class="service-name">Declaraciones juradas anuales</div>
+        <div class="service-desc">Ganancias, Bienes Personales, DDJJ informativas</div>
+      </div>
+      <div class="service-item">
+        <div class="service-name">Asesoría mensual recurrente</div>
+        <div class="service-desc">Hasta 3 consultas por mes con respuesta documentada</div>
+      </div>
+      <div class="service-item">
+        <div class="service-name">Precios de transferencia</div>
+        <div class="service-desc">Estudios de comparabilidad y documentación ante ARCA</div>
+      </div>
+    </div>
+  </div>
+
+</div><!-- /página 1 -->
+
+
+<!-- ══════════════════════════════════════
+     PÁGINA 2 — RÉGIMEN SIMPLIFICADO
+══════════════════════════════════════ -->
+<div class="brochure-page">
+
+  <div class="p2-header">
+    <div>
+      <p class="p2-eyebrow">Marco normativo vigente · Ley 27.799</p>
+      <h2 class="p2-title">Régimen Simplificado<br><span>de Ganancias</span></h2>
+    </div>
+    <div class="p2-logo-sm">R&amp;ASA Advisors<br>Tax Defense &amp; Strategy</div>
+  </div>
+
+  <div class="p2-body">
+
+    <p class="p2-intro">
+      La <strong>Ley 27.799</strong> (diciembre 2024), reglamentada por el <strong>Decreto 93/2026</strong> y la <strong>RG ARCA 5820/2026</strong>,
+      crea el Régimen de Declaración Jurada Simplificada de Ganancias para <strong>personas humanas y sucesiones indivisas</strong>.
+      Es el cambio más significativo en la liquidación del impuesto en más de dos décadas.
+    </p>
+
+    <p class="p2-section-title">¿Cómo funciona?</p>
+    <div class="p2-como-funciona">
+      ARCA precarga la declaración jurada sobre la base de la información disponible en sus sistemas (empleadores, entidades financieras, registros patrimoniales). El contribuyente ingresa al Sistema Registral, revisa los datos precargados, los ajusta si corresponde, confirma la declaración bajo juramento y abona el saldo resultante. <strong>La alícuota del impuesto no varía:</strong> sólo se simplifica la forma de presentar y los beneficios jurídicos que derivan de la adhesión.
+    </div>
+
+    <p class="p2-section-title">Puntos clave del régimen</p>
+    <div class="puntos-grid">
+      <div class="punto-card gold-border">
+        <div class="punto-num">Art. 39</div>
+        <div class="punto-title">Efecto liberatorio</div>
+        <div class="punto-body">El año declarado queda cerrado. ARCA no puede volver a determinar ni cobrar Ganancias por ese período, salvo discrepancia significativa (&gt;15% en rentas, &gt;5% en patrimonio).</div>
+      </div>
+      <div class="punto-card gold-border">
+        <div class="punto-num">Art. 40</div>
+        <div class="punto-title">Presunción de exactitud</div>
+        <div class="punto-body">Todos los períodos no prescriptos anteriores quedan protegidos de fiscalización retroactiva, incluidos años en que no se presentó declaración jurada.</div>
+      </div>
+      <div class="punto-card">
+        <div class="punto-num">Adhesión</div>
+        <div class="punto-title">DJ precargada por ARCA</div>
+        <div class="punto-body">Código 639 en el Sistema Registral. Requiere Clave Fiscal nivel 3. La precarga utiliza información de empleadores, bancos y registros patrimoniales.</div>
+      </div>
+      <div class="punto-card">
+        <div class="punto-num">Riesgo</div>
+        <div class="punto-title">No siempre conviene adherirse</div>
+        <div class="punto-body">Si tiene saldo a favor, deducciones no capturadas, pérdidas acumuladas o situación fiscal compleja, la adhesión puede ser perjudicial. Requiere diagnóstico previo.</div>
+      </div>
+    </div>
+
+    <p class="p2-section-title">Límites para adherir al régimen</p>
+    <div class="limits-row">
+      <div class="limit-box">
+        <div class="limit-num">$1.000 M</div>
+        <div class="limit-label">Ingresos totales anuales</div>
+        <div class="limit-sub">Acumulado en los 3 períodos</div>
+      </div>
+      <div class="limit-box">
+        <div class="limit-num">$10.000 M</div>
+        <div class="limit-label">Patrimonio total al 31/12</div>
+        <div class="limit-sub">Valuación según normas ARCA</div>
+      </div>
+      <div class="limit-box">
+        <div class="limit-num">Niv. 3</div>
+        <div class="limit-label">Clave Fiscal requerida</div>
+        <div class="limit-sub">No gran contribuyente nacional</div>
+      </div>
+    </div>
+
+  </div>
+</div><!-- /página 2 -->
+
+
+<!-- ══════════════════════════════════════
+     PÁGINA 3 — PROPUESTA DE CONSULTA
+══════════════════════════════════════ -->
+<div class="brochure-page" style="display:flex;flex-direction:column;min-height:600px;">
+
+  <div class="p3-header">
+    <div>
+      <p class="p3-tag">Propuesta de consulta</p>
+      <h2 class="p3-title">Régimen Simplificado de Ganancias</h2>
+    </div>
+    <div class="p3-ref-block">
+      <strong>Fecha:</strong> <span id="fecha-doc">—</span><br>
+      <strong>Ref.:</strong> RSG-2026<br>
+      <strong>Asunto:</strong> Asesoramiento · Adhesión
+    </div>
+  </div>
+
+  <div class="p3-body" style="flex:1;">
+
+    <!-- Dirigido a -->
+    <div class="p3-meta">
+      <div class="p3-meta-row">
+        <span class="p3-meta-key">Dirigido a:</span>
+        <span class="p3-meta-val">Cliente / Prospect — Persona Humana</span>
+      </div>
+      <div class="p3-meta-row">
+        <span class="p3-meta-key">Elaborado por:</span>
+        <span class="p3-meta-val">CP. MG. Julián Ruiz · R&amp;ASA Advisors</span>
+      </div>
+      <div class="p3-meta-row">
+        <span class="p3-meta-key">Vigencia:</span>
+        <span class="p3-meta-val">Período fiscal 2025 en adelante</span>
+      </div>
+    </div>
+
+    <!-- Objeto -->
+    <p class="p3-section-label">Objeto de la consulta</p>
+    <p class="p3-text">
+      Evaluar la conveniencia de adherirse al Régimen de Declaración Jurada Simplificada de Ganancias (Ley 27.799), determinar el cumplimiento de los requisitos de elegibilidad, identificar riesgos fiscales asociados y, si corresponde, ejecutar el trámite de adhesión ante ARCA.
+    </p>
+
+    <!-- Alcance -->
+    <p class="p3-section-label">Alcance del trabajo</p>
+    <ol class="scope-list">
+      <li class="scope-item">
+        <div class="scope-num">1</div>
+        <div class="scope-text"><strong>Diagnóstico fiscal:</strong> análisis de ingresos, patrimonio y cumplimiento de los tres períodos relevantes. Identificación de riesgos: saldo a favor, deducciones no capturadas, pérdidas acumuladas, exposición a discrepancia significativa.</div>
+      </li>
+      <li class="scope-item">
+        <div class="scope-num">2</div>
+        <div class="scope-text"><strong>Evaluación de elegibilidad y recomendación:</strong> informe escrito con conclusión fundada sobre la conveniencia de adherirse, incluyendo análisis comparativo de escenarios (adherirse vs. no adherirse).</div>
+      </li>
+      <li class="scope-item">
+        <div class="scope-num">3</div>
+        <div class="scope-text"><strong>Trámite de adhesión (si corresponde):</strong> obtención de Clave Fiscal nivel 3, inscripción en código 639 del Sistema Registral, revisión de la DJ precargada y presentación ante ARCA. Entrega de constancia digital.</div>
+      </li>
+    </ol>
+
+    <!-- Honorarios -->
+    <p class="p3-section-label mt-24">Honorarios propuestos</p>
+    <table class="hon-table">
+      <thead>
+        <tr>
+          <th>Ítem</th>
+          <th>Descripción</th>
+          <th style="text-align:right;">Honorario</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td class="hon-item-num">1 · Consulta</td>
+          <td>
+            <div class="hon-item-desc">Diagnóstico fiscal + evaluación de elegibilidad + informe escrito de recomendación con análisis de riesgo y hoja de ruta.</div>
+            <div class="hon-item-sub">Sesión de 60 min. · Informe ejecutivo · Acceso al portal de consultas</div>
+          </td>
+          <td style="text-align:right; vertical-align:middle;">
+            <div class="hon-price">USD 150<span class="hon-price-iva">+ IVA</span></div>
+          </td>
+        </tr>
+        <tr>
+          <td class="hon-item-num">2 · Adhesión</td>
+          <td>
+            <div class="hon-item-desc">Trámite completo de adhesión al Régimen Simplificado ante ARCA: Clave Fiscal, código 639, revisión de precarga, presentación y constancia digital.</div>
+            <div class="hon-item-sub">Honorario sobre impuesto determinado — mínimo garantizado</div>
+          </td>
+          <td style="text-align:right; vertical-align:middle;">
+            <div class="hon-price">Mín. USD 2.000<span class="hon-price-iva">+ IVA</span><span class="hon-price-min">% sobre impuesto</span></div>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <p class="hon-note">
+      Los honorarios se imputan al costo fiscal del ejercicio de pago. Facturación en pesos al tipo de cambio MEP del día de pago, con IVA discriminado. El Ítem 2 es independiente del Ítem 1 y se activa únicamente si se procede con la adhesión.
+    </p>
+
+  </div>
+
+  <!-- Footer -->
+  <div class="p3-footer">
+    <div class="p3-footer-contact">
+      <strong>R&amp;ASA Advisors · CP. MG. Julián Ruiz</strong><br>
+      julianruiz@ryasa.us · +54 9 11 4163-6031<br>
+      www.ryasa.us · Buenos Aires, Argentina
+    </div>
+    <div class="qr-box">
+      <svg viewBox="0 0 24 24" width="28" height="28" fill="rgba(200,218,236,0.30)">
+        <rect x="2" y="2" width="8" height="8" rx="1"/><rect x="14" y="2" width="8" height="8" rx="1"/>
+        <rect x="2" y="14" width="8" height="8" rx="1"/>
+        <rect x="4" y="4" width="4" height="4" fill="rgba(200,218,236,0.15)"/>
+        <rect x="16" y="4" width="4" height="4" fill="rgba(200,218,236,0.15)"/>
+        <rect x="4" y="16" width="4" height="4" fill="rgba(200,218,236,0.15)"/>
+        <rect x="14" y="14" width="3" height="3"/><rect x="18" y="14" width="4" height="3"/>
+        <rect x="14" y="18" width="4" height="4"/><rect x="19" y="19" width="3" height="3"/>
+      </svg>
+    </div>
+    <div class="p3-footer-sig">
+      <strong>CP. MG. Julián Ruiz</strong><br>
+      Contador Público (UBA)<br>
+      Magíster en Finanzas (UTDT)<br>
+      Ex Subdirector ARCA
+    </div>
+  </div>
+
+</div><!-- /página 3 -->
+
+<script>
+const d = new Date();
+document.getElementById('fecha-doc').textContent =
+  d.toLocaleDateString('es-AR', { day: '2-digit', month: 'long', year: 'numeric' });
+</script>
+</body>
+</html>

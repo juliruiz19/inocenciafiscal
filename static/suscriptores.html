@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Base de Conocimiento — R&ASA Advisors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 44'><rect width='40' height='44' rx='4' fill='%230b1a2e'/><text x='1' y='36' font-family='Georgia,serif' font-size='38' font-weight='900' fill='%23c8d4e0'>J</text><text x='18' y='36' font-family='Georgia,serif' font-size='38' font-weight='900' fill='%23c8d4e0'>R</text><line x1='26' y1='4' x2='32' y2='38' stroke='%23c8d4e0' stroke-width='1.2' stroke-linecap='round'/></svg>">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      /* Backgrounds — inspeccionarca palette */
+      --bg-deep:    #060e1a;
+      --bg-base:    #0a1628;
+      --bg-surface: #0f1f38;
+      --navy:       #0a1628;
+      --navy-mid:   #0f1f38;
+      --navy-light: #162e4e;
+      --navy3:      #162e4e;
+
+      /* Accents */
+      --gold:       #c4921a;
+      --gold-light: #d9a820;
+      --gold2:      #d9a820;
+      --sky:        #4e9ec8;
+      --sky2:       #78bdd8;
+      --yellow:     #f5c842;
+
+      /* Text */
+      --white:      #eef4fb;
+      --text:       rgba(200,218,236,0.88);
+      --text-mid:   rgba(200,215,228,0.65);
+      --text-light: rgba(200,215,228,0.42);
+
+      /* Borders */
+      --border:     rgba(200,215,228,0.10);
+
+      /* Layout */
+      --bg:         #060e1a;
+      --bg-card:    #0f1f38;
+      --sidebar-w:  272px;
+
+      /* Source colors — visible on dark */
+      --c-norma:    #6ea8f8;
+      --bg-norma:   rgba(110,168,248,0.08);
+      --c-arca:     #4e9ec8;
+      --bg-arca:    rgba(78,158,200,0.08);
+      --c-dni:      #a78bfa;
+      --bg-dni:     rgba(167,139,250,0.10);
+      --c-julian:   #d9a820;
+      --bg-julian:  rgba(217,168,32,0.10);
+      --c-doctrina: #f5c842;
+      --bg-doctrina:rgba(245,200,66,0.08);
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg-deep);
+      color: var(--text);
+      display: flex;
+      flex-direction: column;
+      min-height: 100vh;
+    }
+    body::before {
+      content: '';
+      position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background:
+        radial-gradient(ellipse 700px 500px at 80% -10%, rgba(78,158,200,0.09) 0%, transparent 65%),
+        radial-gradient(ellipse 500px 400px at -10% 90%, rgba(196,146,26,0.06) 0%, transparent 65%);
+    }
+
+    /* ── TOPBAR ── */
+    .topbar {
+      background: var(--navy);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 24px;
+      height: 56px;
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 200;
+      border-bottom: 2px solid var(--gold);
+    }
+    .topbar-brand { display: flex; align-items: center; gap: 12px; }
+    .topbar-logo {
+      width: 32px; height: 36px;
+      background: var(--navy-light);
+      border-radius: 4px;
+      display: flex; align-items: center; justify-content: center;
+      font-family: Georgia, serif; font-size: 18px; font-weight: 900;
+      color: #c8d4e0; letter-spacing: -2px; padding: 0 4px;
+    }
+    .topbar-title { font-size: 14px; font-weight: 600; color: var(--white); }
+    .topbar-sub { font-size: 11px; color: var(--gold-light); margin-top: 1px; }
+    .topbar-badge {
+      background: var(--gold); color: var(--navy);
+      font-size: 11px; font-weight: 700;
+      padding: 3px 10px; border-radius: 20px;
+      letter-spacing: 0.5px; text-transform: uppercase;
+    }
+
+    /* ── LAYOUT ── */
+    .layout {
+      display: flex;
+      margin-top: 56px;
+      min-height: calc(100vh - 56px);
+    }
+
+    /* ── SIDEBAR ── */
+    .sidebar {
+      width: var(--sidebar-w);
+      background: var(--navy);
+      color: #c8d4e0;
+      position: fixed;
+      top: 56px; bottom: 0; left: 0;
+      overflow-y: auto;
+      display: flex;
+      flex-direction: column;
+    }
+    .sidebar::-webkit-scrollbar { width: 4px; }
+    .sidebar::-webkit-scrollbar-thumb { background: rgba(255,255,255,0.12); border-radius: 4px; }
+
+    .sidebar-top {
+      padding: 14px 14px 8px;
+      position: sticky; top: 0;
+      background: var(--navy);
+      z-index: 10;
+    }
+    .sidebar-search {
+      display: flex; align-items: center;
+      background: var(--navy-light);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 8px;
+      padding: 7px 10px;
+      gap: 7px;
+    }
+    .sidebar-search input {
+      flex: 1;
+      background: none; border: none;
+      color: #fff; font-family: inherit; font-size: 12px; outline: none;
+    }
+    .sidebar-search input::placeholder { color: rgba(255,255,255,0.35); }
+    .sidebar-search input:focus + * { opacity: 1; }
+    .search-icon { color: rgba(255,255,255,0.4); font-size: 13px; flex-shrink: 0; }
+
+    .sidebar-section-label {
+      font-size: 9px; font-weight: 700; letter-spacing: 1.2px;
+      text-transform: uppercase; color: rgba(255,255,255,0.3);
+      padding: 14px 14px 6px;
+    }
+
+    .sidebar-tema-item {
+      padding: 9px 14px;
+      cursor: pointer;
+      border-left: 2px solid transparent;
+      transition: all 0.15s;
+    }
+    .sidebar-tema-item:hover { background: rgba(255,255,255,0.05); }
+    .sidebar-tema-item.active {
+      border-left-color: var(--gold);
+      background: rgba(196,146,26,0.08);
+    }
+    .sidebar-tema-title {
+      font-size: 12px; font-weight: 500;
+      color: rgba(255,255,255,0.75);
+      line-height: 1.4;
+    }
+    .sidebar-tema-item.active .sidebar-tema-title { color: var(--gold-light); }
+    .sidebar-tema-meta {
+      display: flex; gap: 5px; margin-top: 5px; flex-wrap: wrap;
+    }
+    .tema-dot {
+      font-size: 10px; font-weight: 600;
+      padding: 1px 6px; border-radius: 10px;
+    }
+    .tema-dot-norma    { background: rgba(26,86,219,0.25); color: #93c5fd; }
+    .tema-dot-arca     { background: rgba(14,116,144,0.25); color: #67e8f9; }
+    .tema-dot-dni      { background: rgba(124,58,237,0.25); color: #c4b5fd; }
+    .tema-dot-julian   { background: rgba(196,146,26,0.25); color: #fcd34d; }
+    .tema-dot-doctrina { background: rgba(180,83,9,0.25); color: #fcd34d; }
+
+    /* ── LEGEND ── */
+    .legend {
+      padding: 12px 14px 20px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+      margin-top: auto;
+    }
+    .legend-title {
+      font-size: 9px; font-weight: 700; letter-spacing: 1.2px;
+      text-transform: uppercase; color: rgba(255,255,255,0.3);
+      margin-bottom: 10px;
+    }
+    .legend-item {
+      display: flex; align-items: center; gap: 8px;
+      padding: 5px 0;
+      font-size: 11px; color: rgba(255,255,255,0.6);
+    }
+    .legend-dot {
+      width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0;
+    }
+
+    /* ── MAIN ── */
+    .main {
+      margin-left: var(--sidebar-w);
+      flex: 1;
+      padding: 0 40px 60px;
+      max-width: 900px;
+    }
+
+    /* ── FILTER BAR ── */
+    .filter-bar {
+      position: sticky;
+      top: 56px;
+      background: var(--bg-deep);
+      z-index: 100;
+      padding: 16px 0 12px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 32px;
+      display: flex; gap: 6px; flex-wrap: wrap;
+    }
+    .filter-btn {
+      padding: 5px 13px;
+      border-radius: 20px;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.05);
+      font-family: inherit; font-size: 11px; font-weight: 600;
+      cursor: pointer; color: var(--text-mid);
+      letter-spacing: 0.2px;
+      transition: all 0.15s;
+    }
+    .filter-btn:hover { border-color: rgba(200,215,228,0.25); color: var(--text); background: rgba(255,255,255,0.09); }
+    .filter-btn.active { color: var(--bg-deep); border-color: transparent; }
+    .filter-btn.f-all.active     { background: var(--sky2); }
+    .filter-btn.f-norma.active   { background: var(--c-norma); }
+    .filter-btn.f-arca.active    { background: var(--c-arca); }
+    .filter-btn.f-dni.active     { background: var(--c-dni); }
+    .filter-btn.f-julian.active  { background: var(--gold2); }
+    .filter-btn.f-doctrina.active{ background: var(--yellow); }
+
+    /* ── TEMA SECTIONS ── */
+    .tema-section {
+      margin-bottom: 48px;
+      scroll-margin-top: 110px;
+    }
+    .tema-header {
+      display: flex; align-items: center; gap: 12px;
+      margin-bottom: 18px;
+      padding-bottom: 10px;
+      border-bottom: 2px solid var(--border);
+    }
+    .tema-num {
+      width: 28px; height: 28px;
+      background: var(--sky); color: #fff;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 12px; font-weight: 700;
+      flex-shrink: 0;
+    }
+    .tema-title {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 16px; font-weight: 700; color: var(--white);
+    }
+    .tema-count { font-size: 11px; color: var(--text-light); margin-left: auto; }
+
+    /* ── CARDS ── */
+    .entry-card {
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      scroll-margin-top: 110px;
+      transition: box-shadow 0.2s, border-color 0.2s;
+    }
+    .entry-card:hover { box-shadow: 0 4px 20px rgba(0,0,0,0.3); border-color: rgba(200,215,228,0.18); }
+
+    .card-header {
+      padding: 14px 16px;
+      display: flex; align-items: flex-start;
+      justify-content: space-between;
+      cursor: pointer; gap: 12px;
+    }
+    .card-header:hover { background: rgba(255,255,255,0.03); }
+    .card-header-left { flex: 1; }
+
+    /* Source badge */
+    .source-badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 9px; font-weight: 800; letter-spacing: 0.8px;
+      text-transform: uppercase;
+      padding: 3px 8px; border-radius: 4px;
+      margin-bottom: 9px;
+    }
+    .badge-norma    { background: var(--bg-norma);    color: var(--c-norma);    border: 1px solid rgba(110,168,248,0.25); }
+    .badge-arca     { background: var(--bg-arca);     color: var(--c-arca);     border: 1px solid rgba(78,158,200,0.25); }
+    .badge-dni      { background: var(--bg-dni);      color: var(--c-dni);      border: 1px solid rgba(167,139,250,0.25); }
+    .badge-julian   { background: var(--bg-julian);   color: var(--c-julian);   border: 1px solid rgba(217,168,32,0.25); }
+    .badge-doctrina { background: var(--bg-doctrina); color: var(--c-doctrina); border: 1px solid rgba(245,200,66,0.25); }
+
+    .card-questions { list-style: none; }
+    .card-questions li {
+      font-size: 13px; font-weight: 500; color: var(--text);
+      padding: 2px 0; line-height: 1.5;
+    }
+    .card-questions li::before {
+      content: "›"; color: var(--sky); margin-right: 6px;
+    }
+
+    .card-toggle {
+      width: 24px; height: 24px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: rgba(255,255,255,0.05);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+      font-size: 13px; color: var(--text-light);
+      transition: all 0.2s;
+    }
+    .entry-card.open .card-toggle { background: var(--sky); color: #fff; border-color: var(--sky); }
+    .entry-card.open .card-toggle::after { content: "−"; }
+    .card-toggle::after { content: "+"; }
+
+    /* ── CARD BODY ── */
+    .card-body {
+      display: none;
+      border-top: 1px solid var(--border);
+      padding: 18px 20px;
+      background: var(--bg-base);
+    }
+    .entry-card.open .card-body { display: block; }
+
+    /* Norma / Julian answer */
+    .answer-block { font-size: 13px; line-height: 1.78; color: var(--text); }
+    .answer-section { margin-bottom: 16px; }
+    .answer-section:last-child { margin-bottom: 0; }
+    .answer-label {
+      font-size: 9px; font-weight: 800; letter-spacing: 0.9px;
+      text-transform: uppercase; color: var(--text-light); margin-bottom: 5px;
+    }
+    .answer-text { white-space: pre-wrap; font-size: 13px; line-height: 1.75; color: var(--text); }
+
+    /* DNI answer */
+    .dni-source-line { font-size: 12px; color: var(--c-dni); font-weight: 500; margin-bottom: 10px; }
+    .dni-quote {
+      background: var(--bg-dni);
+      border-left: 3px solid var(--c-dni);
+      border-radius: 0 6px 6px 0;
+      padding: 10px 14px;
+      font-size: 13px; line-height: 1.7;
+      color: rgba(200,218,236,0.85);
+      margin-bottom: 12px;
+    }
+    .practica-block { font-size: 13px; line-height: 1.75; color: var(--text); margin-bottom: 14px; }
+
+    .julian-opinion-box {
+      background: var(--bg-julian);
+      border: 1px solid rgba(217,168,32,0.25);
+      border-left: 3px solid var(--c-julian);
+      border-radius: 6px;
+      padding: 12px 14px;
+      font-size: 13px; line-height: 1.65;
+      color: var(--text);
+    }
+    .julian-opinion-box.pending { color: var(--text-mid); font-style: italic; }
+    .julian-op-label {
+      font-size: 9px; font-weight: 800; letter-spacing: 0.8px;
+      text-transform: uppercase; color: var(--c-julian);
+      margin-bottom: 6px;
+    }
+
+    /* ARCA ABC answer */
+    .arca-pregunta-oficial {
+      font-size: 11px; color: var(--c-arca); font-weight: 600;
+      letter-spacing: 0.3px; margin-bottom: 8px;
+      text-transform: uppercase;
+    }
+    .arca-respuesta {
+      font-size: 13px; line-height: 1.75; color: rgba(200,218,236,0.85);
+      background: var(--bg-arca);
+      border-left: 3px solid var(--c-arca);
+      border-radius: 0 6px 6px 0;
+      padding: 10px 14px;
+      white-space: pre-wrap;
+    }
+    .arca-footer {
+      font-size: 11px; color: var(--text-light);
+      margin-top: 10px;
+      font-style: italic;
+    }
+
+    /* Doctrina */
+    .doctrina-disclaimer {
+      background: var(--bg-doctrina);
+      border-left: 4px solid var(--c-doctrina);
+      border-radius: 0 6px 6px 0;
+      padding: 10px 14px;
+      font-size: 12px; color: rgba(245,200,66,0.80);
+      margin-top: 14px;
+      display: flex; align-items: flex-start; gap: 10px;
+      line-height: 1.5;
+    }
+    .doctrina-disclaimer-icon {
+      font-size: 15px; flex-shrink: 0; margin-top: 1px;
+    }
+
+    .no-results {
+      text-align: center; padding: 60px 20px;
+      color: var(--text-light); font-size: 14px;
+    }
+
+    /* ── CHAT PANEL ── */
+    .chat-fab {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      width: 52px; height: 52px;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      border: none;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      cursor: pointer;
+      box-shadow: 0 4px 20px rgba(196,146,26,0.35);
+      z-index: 300;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .chat-fab:hover { transform: scale(1.08); box-shadow: 0 6px 24px rgba(196,146,26,0.5); }
+
+    .chat-panel {
+      position: fixed;
+      bottom: 92px; right: 28px;
+      width: 380px; max-height: 520px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.5);
+      display: flex; flex-direction: column;
+      z-index: 300; overflow: hidden;
+      transform-origin: bottom right;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+    .chat-panel.hidden { opacity: 0; pointer-events: none; transform: scale(0.92) translateY(8px); }
+
+    .chat-panel-header {
+      background: var(--navy-light); padding: 13px 16px;
+      display: flex; align-items: center; justify-content: space-between;
+      border-bottom: 1px solid var(--border);
+    }
+    .chat-panel-title { font-size: 13px; font-weight: 600; color: var(--white); }
+    .chat-panel-sub { font-size: 11px; color: var(--gold-light); margin-top: 1px; }
+    .chat-close { background: none; border: none; color: var(--text-light); font-size: 18px; cursor: pointer; line-height: 1; }
+    .chat-close:hover { color: var(--white); }
+
+    .chat-messages {
+      flex: 1; overflow-y: auto; padding: 14px;
+      display: flex; flex-direction: column; gap: 10px;
+      background: var(--bg-base);
+    }
+    .chat-messages::-webkit-scrollbar { width: 4px; }
+    .chat-messages::-webkit-scrollbar-thumb { background: rgba(78,158,200,0.3); border-radius: 4px; }
+
+    .cmsg {
+      max-width: 88%; font-size: 13px; line-height: 1.55;
+      padding: 9px 12px; border-radius: 12px; white-space: pre-wrap;
+    }
+    .cmsg-user { background: var(--sky); color: #fff; align-self: flex-end; border-bottom-right-radius: 3px; }
+    .cmsg-bot  { background: var(--bg-surface); color: var(--text); align-self: flex-start; border-bottom-left-radius: 3px; border: 1px solid var(--border); }
+    .cmsg-thinking { background: var(--bg-surface); color: var(--text-light); align-self: flex-start; font-style: italic; border-bottom-left-radius: 3px; border: 1px solid var(--border); }
+
+    .chat-input-row {
+      border-top: 1px solid var(--border); padding: 9px 12px;
+      display: flex; gap: 8px; align-items: flex-end;
+      background: var(--bg-surface);
+    }
+    .chat-input {
+      flex: 1; border: 1px solid var(--border); border-radius: 8px;
+      padding: 8px 11px; font-family: inherit; font-size: 13px;
+      resize: none; outline: none; max-height: 100px; line-height: 1.4;
+      background: var(--bg-base); color: var(--text);
+    }
+    .chat-input::placeholder { color: var(--text-light); }
+    .chat-input:focus { border-color: var(--sky); }
+    .chat-send {
+      background: var(--sky); color: #fff; border: none; border-radius: 8px;
+      width: 34px; height: 34px; display: flex; align-items: center; justify-content: center;
+      cursor: pointer; font-size: 15px; flex-shrink: 0; transition: background 0.15s;
+    }
+    .chat-send:hover { background: var(--sky2); }
+    .chat-send:disabled { background: var(--border); cursor: default; }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-brand">
+    <div class="topbar-logo">JR</div>
+    <div>
+      <div class="topbar-title">R&ASA Advisors</div>
+      <div class="topbar-sub">Base de Conocimiento · Ley 27.799</div>
+    </div>
+  </div>
+  <span class="topbar-badge">Suscriptores</span>
+</div>
+
+<div class="layout">
+  <aside class="sidebar" id="sidebar">
+    <div class="sidebar-top">
+      <div class="sidebar-search">
+        <span class="search-icon">⌕</span>
+        <input type="text" id="sidebar-search" placeholder="Buscar en la base…" oninput="filterCards(this.value)">
+      </div>
+    </div>
+
+    <div class="sidebar-section-label">Secciones</div>
+    <div id="sidebar-temas"></div>
+
+    <div class="legend" id="sidebar-legend">
+      <div class="legend-title">Leyenda de fuentes</div>
+      <div class="legend-item"><span class="legend-dot" style="background:var(--c-norma)"></span>Ley / Decreto / RG</div>
+      <div class="legend-item"><span class="legend-dot" style="background:var(--c-arca)"></span>ARCA · ABC Oficial</div>
+      <div class="legend-item"><span class="legend-dot" style="background:var(--c-dni)"></span>Dir. Nac. de Impuestos</div>
+      <div class="legend-item"><span class="legend-dot" style="background:var(--c-julian)"></span>CP. MG. Julián Ruiz</div>
+      <div class="legend-item"><span class="legend-dot" style="background:var(--c-doctrina)"></span>Doctrina privada</div>
+    </div>
+  </aside>
+
+  <main class="main">
+    <div class="filter-bar">
+      <button class="filter-btn f-all active"     onclick="setFilter('all',this)">Todos</button>
+      <button class="filter-btn f-norma"           onclick="setFilter('norma',this)">📋 Ley / Decreto / RG</button>
+      <button class="filter-btn f-arca"            onclick="setFilter('arca',this)">🏛 ARCA</button>
+      <button class="filter-btn f-dni"             onclick="setFilter('dni',this)">👔 Dir. Nac. de Impuestos</button>
+      <button class="filter-btn f-julian"          onclick="setFilter('julian',this)">⚖️ Julián Ruiz</button>
+      <button class="filter-btn f-doctrina"        onclick="setFilter('doctrina',this)">📖 Doctrina</button>
+    </div>
+
+    <div id="content"></div>
+    <div id="no-results" class="no-results" style="display:none">Sin entradas que coincidan con el filtro.</div>
+  </main>
+</div>
+
+<div class="chat-fab" onclick="toggleChat()" title="Consultar sin límite">⚖️</div>
+<div class="chat-panel hidden" id="chat-panel">
+  <div class="chat-panel-header">
+    <div>
+      <div class="chat-panel-title">Consulta sin límite</div>
+      <div class="chat-panel-sub">Base de conocimiento · Ley 27.799</div>
+    </div>
+    <button class="chat-close" onclick="toggleChat()">✕</button>
+  </div>
+  <div class="chat-messages" id="chat-messages">
+    <div class="cmsg cmsg-bot">Hola. Consultá sobre cualquier aspecto del Régimen Simplificado de Ganancias. Sin límite de preguntas.</div>
+  </div>
+  <div class="chat-input-row">
+    <textarea class="chat-input" id="chat-input" rows="1" placeholder="Escribí tu pregunta…"
+      onkeydown="handleKey(event)" oninput="autoResize(this)"></textarea>
+    <button class="chat-send" id="chat-send" onclick="sendMsg()">➤</button>
+  </div>
+</div>
+
+<script>
+// ── DATA ──────────────────────────────────────────────────────────────────────
+let allEntries = [];
+let temaLabels = {};
+let activeFilter = 'all';
+let searchQuery  = '';
+
+const TEMA_ORDER = ['intro','req','ing_pat','declaracion','efectos','disc'];
+const TEMA_NUMS  = {'intro':1,'req':2,'ing_pat':3,'declaracion':4,'efectos':5,'disc':6};
+
+const SOURCE_META = {
+  norma:    { label: '📋 Ley / Decreto / RG',        cls: 'badge-norma',    dotCls: 'tema-dot-norma' },
+  arca:     { label: '🏛 ARCA · ABC Oficial',          cls: 'badge-arca',     dotCls: 'tema-dot-arca' },
+  dni:      { label: '👔 Dir. Nac. de Impuestos',      cls: 'badge-dni',      dotCls: 'tema-dot-dni' },
+  julian:   { label: '⚖️ CP. MG. Julián Ruiz',         cls: 'badge-julian',   dotCls: 'tema-dot-julian' },
+  doctrina: { label: '📖 Doctrina',                    cls: 'badge-doctrina', dotCls: 'tema-dot-doctrina' },
+};
+
+async function load() {
+  const res  = await fetch('/api/knowledge-base');
+  const data = await res.json();
+  temaLabels = data.temas;
+  allEntries = data.entries;
+  render();
+  buildSidebar();
+}
+
+// ── RENDER ────────────────────────────────────────────────────────────────────
+function render() {
+  const container  = document.getElementById('content');
+  const noResults  = document.getElementById('no-results');
+
+  const filtered = allEntries.filter(e => {
+    if (activeFilter !== 'all' && e.fuente !== activeFilter) return false;
+    if (searchQuery) {
+      const hay = (e.questions || []).map(q => q.label).join(' ').toLowerCase()
+                + (e.pregunta || '').toLowerCase()
+                + (e.answer || '').toLowerCase();
+      if (!hay.includes(searchQuery)) return false;
+    }
+    return true;
+  });
+
+  if (!filtered.length) {
+    container.innerHTML = '';
+    noResults.style.display = 'block';
+    return;
+  }
+  noResults.style.display = 'none';
+
+  // Group by tema
+  const byTema = {};
+  TEMA_ORDER.forEach(t => byTema[t] = []);
+  filtered.forEach(e => {
+    if (!byTema[e.tema]) byTema[e.tema] = [];
+    byTema[e.tema].push(e);
+  });
+
+  let html = '';
+  TEMA_ORDER.forEach(temaKey => {
+    const entries = byTema[temaKey];
+    if (!entries.length) return;
+    const num = TEMA_NUMS[temaKey];
+    const title = temaLabels[temaKey] || temaKey;
+    html += `
+      <section class="tema-section" id="tema-${temaKey}">
+        <div class="tema-header">
+          <div class="tema-num">${num}</div>
+          <div class="tema-title">${esc(title)}</div>
+          <div class="tema-count">${entries.length} entradas</div>
+        </div>
+        ${entries.map(e => cardHTML(e)).join('')}
+      </section>`;
+  });
+
+  container.innerHTML = html;
+  container.querySelectorAll('.entry-card').forEach(card => {
+    card.querySelector('.card-header').addEventListener('click', () => {
+      card.classList.toggle('open');
+      highlightSidebarTema(card.closest('.tema-section')?.id?.replace('tema-',''));
+    });
+  });
+}
+
+// ── CARD HTML ─────────────────────────────────────────────────────────────────
+function cardHTML(e) {
+  const sm = SOURCE_META[e.fuente] || SOURCE_META.norma;
+  const badgeHTML = `<span class="source-badge ${sm.cls}">${sm.label}</span>`;
+
+  const qHTML = (e.questions || []).length
+    ? `<ul class="card-questions">${e.questions.map(q=>`<li>${esc(q.label)}</li>`).join('')}</ul>`
+    : '';
+
+  let bodyHTML = '';
+  if (e._type === 'abc') {
+    bodyHTML = `
+      <div class="arca-pregunta-oficial">Pregunta oficial</div>
+      <div class="arca-respuesta">${esc(e.respuesta)}</div>
+      <div class="arca-footer">Fuente: ARCA, ABC de Consultas Frecuentes, cat. 567 · 20 abr. 2026 · ID ${e.id.replace('abc-','')}</div>`;
+  } else {
+    bodyHTML = parseAnswer(e.answer, e.fuente);
+  }
+
+  return `
+    <div class="entry-card" id="card-${e.id}">
+      <div class="card-header">
+        <div class="card-header-left">
+          ${badgeHTML}
+          ${qHTML}
+        </div>
+        <div class="card-toggle"></div>
+      </div>
+      <div class="card-body"><div class="answer-block">${bodyHTML}</div></div>
+    </div>`;
+}
+
+function parseAnswer(ans, fuente) {
+  if (!ans) return '';
+
+  if (fuente === 'arca') {
+    return `<div class="answer-text">${esc(ans)}</div>`;
+  }
+
+  if (ans.startsWith('Fuente oficial:')) {
+    // DNI / funcionario
+    const fteM  = ans.match(/Fuente oficial:([\s\S]*?)(?=\n\nQué dijo:|$)/);
+    const litM  = ans.match(/Qué dijo:\n([\s\S]*?)(?=\n\nEn la práctica:|$)/);
+    const pracM = ans.match(/En la práctica:\n([\s\S]*?)(?=\n\nOpinión CP\.|$)/);
+    let html = '';
+    if (fteM) html += `<div class="dni-source-line">${esc(fteM[1].trim())}</div>`;
+    if (litM) html += `<div class="dni-quote">${esc(litM[1].trim())}</div>`;
+    if (pracM) html += `<div class="practica-block"><strong>En la práctica:</strong> ${esc(pracM[1].trim())}</div>`;
+    return html;
+  }
+
+  if (ans.startsWith('[DOCTRINA]')) {
+    const litM  = ans.match(/Posición doctrinaria:\n([\s\S]*?)(?=\n\nEn la práctica:|$)/);
+    const pracM = ans.match(/En la práctica:\n([\s\S]*?)$/);
+    let html = '';
+    if (litM) html += `<div class="answer-section"><div class="answer-label" style="color:var(--c-doctrina)">Posición doctrinaria</div><div class="answer-text">${esc(litM[1].trim())}</div></div>`;
+    if (pracM) html += `<div class="answer-section"><div class="answer-label">En la práctica</div><div class="answer-text">${esc(pracM[1].trim())}</div></div>`;
+    html += `<div class="doctrina-disclaimer"><span class="doctrina-disclaimer-icon">⚖️</span><span>CP. MG. Julián Ruiz no se ha expedido ratificando o negando este criterio.</span></div>`;
+    return html;
+  }
+
+  // norma / julian — "Base normativa:" format
+  const baseM = ans.match(/Base normativa:([\s\S]*?)(?=\n\nQué dice la norma:|$)/);
+  const litM  = ans.match(/Qué dice la norma:\n([\s\S]*?)(?=\n\nEn la práctica:|$)/);
+  const pracM = ans.match(/En la práctica:\n([\s\S]*?)$/);
+  let html = '';
+  if (baseM) html += `<div class="answer-section"><div class="answer-label">Base normativa</div><div class="answer-text">${esc(baseM[1].trim())}</div></div>`;
+  if (litM)  html += `<div class="answer-section"><div class="answer-label">Qué dice la norma</div><div class="answer-text">${esc(litM[1].trim())}</div></div>`;
+  if (pracM) html += `<div class="answer-section"><div class="answer-label">En la práctica</div><div class="answer-text">${esc(pracM[1].trim())}</div></div>`;
+  return html || `<div class="answer-text">${esc(ans)}</div>`;
+}
+
+// ── SIDEBAR ───────────────────────────────────────────────────────────────────
+function buildSidebar() {
+  const nav = document.getElementById('sidebar-temas');
+  let html = '';
+
+  TEMA_ORDER.forEach(temaKey => {
+    const entries = allEntries.filter(e => e.tema === temaKey);
+    if (!entries.length) return;
+
+    // Count by fuente
+    const counts = {};
+    entries.forEach(e => counts[e.fuente] = (counts[e.fuente]||0)+1);
+
+    const dotsHTML = Object.entries(counts).map(([f,n]) => {
+      const sm = SOURCE_META[f];
+      return `<span class="tema-dot ${sm?.dotCls||''}" title="${sm?.label||f}">${n}</span>`;
+    }).join('');
+
+    const num   = TEMA_NUMS[temaKey];
+    const title = temaLabels[temaKey] || temaKey;
+    html += `
+      <div class="sidebar-tema-item" id="nav-${temaKey}" onclick="scrollToTema('${temaKey}')">
+        <div class="sidebar-tema-title">${num}. ${esc(title)}</div>
+        <div class="sidebar-tema-meta">${dotsHTML}</div>
+      </div>`;
+  });
+
+  nav.innerHTML = html;
+}
+
+function scrollToTema(key) {
+  const el = document.getElementById('tema-' + key);
+  if (el) el.scrollIntoView({behavior:'smooth', block:'start'});
+  highlightSidebarTema(key);
+}
+
+function highlightSidebarTema(key) {
+  document.querySelectorAll('.sidebar-tema-item').forEach(el => el.classList.remove('active'));
+  const nav = document.getElementById('nav-' + key);
+  if (nav) nav.classList.add('active');
+}
+
+// ── FILTERS ───────────────────────────────────────────────────────────────────
+function setFilter(f, btn) {
+  activeFilter = f;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  render();
+  buildSidebar();
+}
+
+function filterCards(q) {
+  searchQuery = q.toLowerCase().trim();
+  render();
+  buildSidebar();
+}
+
+// ── UTILS ─────────────────────────────────────────────────────────────────────
+function esc(s) {
+  return String(s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+
+// ── CHAT ──────────────────────────────────────────────────────────────────────
+let chatOpen = false;
+function toggleChat() {
+  chatOpen = !chatOpen;
+  document.getElementById('chat-panel').classList.toggle('hidden', !chatOpen);
+  if (chatOpen) document.getElementById('chat-input').focus();
+}
+function handleKey(e) {
+  if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendMsg(); }
+}
+function autoResize(el) {
+  el.style.height = 'auto';
+  el.style.height = Math.min(el.scrollHeight, 100) + 'px';
+}
+function addMsg(text, cls) {
+  const msgs = document.getElementById('chat-messages');
+  const el   = document.createElement('div');
+  el.className = 'cmsg ' + cls;
+  el.textContent = text;
+  msgs.appendChild(el);
+  msgs.scrollTop = msgs.scrollHeight;
+  return el;
+}
+async function sendMsg() {
+  const input = document.getElementById('chat-input');
+  const btn   = document.getElementById('chat-send');
+  const q     = input.value.trim();
+  if (!q) return;
+  input.value = ''; input.style.height = 'auto'; btn.disabled = true;
+  addMsg(q, 'cmsg-user');
+  const thinking = addMsg('Buscando…', 'cmsg-thinking');
+  try {
+    const res  = await fetch('/api/ask-sub', {
+      method: 'POST', headers: {'Content-Type':'application/json'},
+      body: JSON.stringify({question: q}),
+    });
+    const data = await res.json();
+    thinking.remove();
+    addMsg(data.answer, 'cmsg-bot');
+  } catch {
+    thinking.remove();
+    addMsg('Error de conexión. Reintentá.', 'cmsg-thinking');
+  } finally {
+    btn.disabled = false; input.focus();
+  }
+}
+
+load();
+</script>
+</body>
+</html>

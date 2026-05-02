@@ -1,0 +1,1760 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inocencia Fiscal — Régimen Simplificado Ganancias · Ley 27.799</title>
+  <meta name="description" content="Todo lo que necesitás saber sobre el Régimen de Declaración Jurada Simplificada (Ley 27.799). 149 preguntas y respuestas de libre acceso.">
+  <meta property="og:title" content="Inocencia Fiscal — FAQ Ley 27.799">
+  <meta property="og:description" content="149 preguntas y respuestas sobre el Régimen Simplificado de Ganancias. De libre acceso.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://inocenciafiscal.netlify.app">
+  <link rel="canonical" href="https://inocenciafiscal.netlify.app">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 44'><rect width='40' height='44' rx='4' fill='%230b1a2e'/><text x='4' y='34' font-family='Georgia,serif' font-size='28' font-weight='900' fill='%23c4921a'>⚖</text></svg>">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg-deep:    #060e1a;
+      --bg-base:    #0a1628;
+      --bg-surface: #0f1f38;
+      --navy:       #0a1628;
+      --navy3:      #162e4e;
+      --gold:       #c4921a;
+      --gold2:      #d9a820;
+      --sky:        #4e9ec8;
+      --sky2:       #78bdd8;
+      --yellow:     #f5c842;
+      --white:      #eef4fb;
+      --text:       rgba(200,218,236,0.88);
+      --text-mid:   rgba(200,215,228,0.65);
+      --text-light: rgba(200,215,228,0.42);
+      --border:     rgba(200,215,228,0.10);
+      --border2:    rgba(200,215,228,0.06);
+      --glass:      rgba(255,255,255,0.05);
+      --glass-2:    rgba(255,255,255,0.09);
+      --c-norma:    #6ea8f8;
+      --c-arca:     #4e9ec8;
+      --c-dni:      #a78bfa;
+      --c-julian:   #d9a820;
+      --c-doctrina: #f5c842;
+      --bg-norma:   rgba(110,168,248,0.08);
+      --bg-arca:    rgba(78,158,200,0.08);
+      --bg-dni:     rgba(167,139,250,0.10);
+      --bg-julian:  rgba(217,168,32,0.10);
+      --bg-doctrina:rgba(245,200,66,0.08);
+      --panel-w:    300px;
+    }
+
+    html, body { height: 100%; }
+    body {
+      font-family: 'DM Sans', system-ui, sans-serif;
+      background: var(--bg-deep);
+      color: var(--text);
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+    }
+    body::before {
+      content: '';
+      position: fixed; inset: 0; z-index: 0; pointer-events: none;
+      background:
+        radial-gradient(ellipse 700px 500px at 80% -10%, rgba(78,158,200,0.10) 0%, transparent 65%),
+        radial-gradient(ellipse 500px 400px at -10% 90%, rgba(196,146,26,0.07) 0%, transparent 65%);
+    }
+
+    /* ── HEADER ── */
+    .site-header {
+      position: relative; z-index: 10;
+      background: rgba(6,14,26,0.85);
+      border-bottom: 1px solid var(--border);
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      flex-shrink: 0;
+    }
+    .header-inner {
+      max-width: 1280px; margin: 0 auto;
+      padding: 14px 24px;
+      display: flex; align-items: center; gap: 16px;
+      flex-wrap: wrap;
+    }
+    .header-brand { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+    .brand-icon {
+      width: 36px; height: 36px; border-radius: 8px;
+      background: linear-gradient(135deg, var(--gold), var(--gold2));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 18px; flex-shrink: 0;
+    }
+    .brand-text { line-height: 1.2; }
+    .brand-name {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 17px; font-weight: 700; color: var(--white);
+      letter-spacing: -.2px;
+    }
+    .brand-sub { font-size: 10px; color: var(--gold2); font-weight: 600; letter-spacing: .6px; text-transform: uppercase; }
+    .header-pill {
+      background: rgba(196,146,26,0.12);
+      border: 1px solid rgba(196,146,26,0.30);
+      color: var(--gold2); font-size: 10px; font-weight: 700;
+      padding: 3px 10px; border-radius: 20px; letter-spacing: .5px;
+      text-transform: uppercase; white-space: nowrap;
+    }
+    .header-right { display: flex; align-items: center; gap: 8px; margin-left: auto; flex-wrap: wrap; }
+
+    /* Cafecito placeholder */
+    .btn-cafecito {
+      display: flex; align-items: center; gap: 7px;
+      padding: 8px 14px; border-radius: 8px;
+      background: rgba(255,180,0,0.10);
+      border: 1.5px dashed rgba(255,180,0,0.35);
+      color: #ffb400; font-size: 11px; font-weight: 700;
+      text-decoration: none; letter-spacing: .3px;
+      transition: background .2s, border-color .2s;
+      cursor: default;
+      position: relative;
+    }
+    .btn-cafecito::after {
+      content: 'Próximamente';
+      position: absolute; bottom: calc(100% + 6px); left: 50%;
+      transform: translateX(-50%);
+      background: var(--bg-surface); border: 1px solid var(--border);
+      color: var(--text-light); font-size: 10px; font-weight: 500;
+      padding: 3px 8px; border-radius: 4px;
+      white-space: nowrap; opacity: 0; pointer-events: none;
+      transition: opacity .15s;
+    }
+    .btn-cafecito:hover { background: rgba(255,180,0,0.15); border-color: rgba(255,180,0,0.55); }
+    .btn-cafecito:hover::after { opacity: 1; }
+
+    .btn-wa {
+      display: flex; align-items: center; gap: 6px;
+      padding: 9px 15px; border-radius: 8px;
+      background: rgba(37,211,102,0.08);
+      border: 1.5px solid rgba(37,211,102,0.35);
+      color: #25D366; font-size: 12px; font-weight: 700;
+      text-decoration: none; white-space: nowrap;
+      transition: background .2s, border-color .2s, box-shadow .2s;
+    }
+    .btn-wa:hover {
+      background: rgba(37,211,102,0.14);
+      border-color: #25D366;
+      box-shadow: 0 0 18px rgba(37,211,102,0.18);
+    }
+
+    /* ── ALERT STRIP ── */
+    .alerta {
+      background: rgba(8,14,26,0.98);
+      border-left: 4px solid #b02a2a;
+      border-bottom: 1px solid rgba(176,42,42,0.18);
+      overflow: hidden; position: relative; flex-shrink: 0;
+    }
+    .alerta::before {
+      content: ''; position: absolute;
+      top: 0; left: -60%; width: 40%; height: 100%;
+      background: linear-gradient(105deg, transparent 20%, rgba(176,42,42,0.09) 50%, transparent 80%);
+      animation: alertaRadar 4s ease-in-out infinite;
+      pointer-events: none;
+    }
+    @keyframes alertaRadar {
+      0% { left: -60%; opacity: 0; } 10% { opacity: 1; }
+      90% { opacity: 1; } 100% { left: 120%; opacity: 0; }
+    }
+    .alerta-inner {
+      display: flex; align-items: center; min-height: 60px;
+      max-width: 1280px; margin: 0 auto; padding: 8px 20px;
+    }
+    .alerta-text {
+      flex: 1; display: flex; align-items: center;
+      font-size: 12.5px; line-height: 1.5; color: rgba(200,215,228,0.75);
+      padding-right: 32px;
+    }
+    .alerta-text::before {
+      content: ''; display: inline-block; flex-shrink: 0;
+      width: 7px; height: 7px; border-radius: 50%;
+      background: #e03535; margin-right: 12px;
+      animation: liveDot 1.4s ease-in-out infinite;
+      box-shadow: 0 0 7px rgba(224,53,53,0.80);
+    }
+    @keyframes liveDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: .22; transform: scale(.6); }
+    }
+    .alerta-text strong { color: var(--white); font-weight: 700; }
+    .alerta-cta {
+      display: flex; align-items: center; justify-content: center;
+      padding: 0 28px; background: #b02a2a;
+      font-size: 12px; font-weight: 800; letter-spacing: 1.8px;
+      text-transform: uppercase; color: #fff;
+      white-space: nowrap; text-decoration: none;
+      flex-shrink: 0; align-self: stretch; min-width: 160px;
+      transition: background .2s;
+    }
+    .alerta-cta:hover { background: #c93333; }
+
+    /* ── FOOTER ── */
+    #site-footer {
+      background: var(--bg-deep);
+      border-top: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+    .footer-inner {
+      max-width: 1280px; margin: 0 auto;
+      padding: 18px 24px;
+      display: flex; flex-direction: column; align-items: center; gap: 6px;
+    }
+    .footer-links {
+      display: flex; align-items: center; flex-wrap: wrap;
+      gap: 8px; justify-content: center;
+    }
+    .footer-link {
+      font-size: 11.5px; font-weight: 600; color: var(--sky2);
+      text-decoration: none; letter-spacing: .3px;
+      transition: color .15s;
+    }
+    .footer-link:hover { color: var(--white); }
+    .footer-sep { color: var(--text-mid); font-size: 20px; line-height: 1; display: flex; align-items: center; }
+    .footer-copy {
+      font-size: 10.5px; color: var(--text-light);
+      text-align: center; line-height: 1.5;
+    }
+    .footer-powered {
+      font-size: 10px; color: rgba(255,255,255,.2);
+      letter-spacing: .4px;
+    }
+    .footer-powered strong { color: rgba(255,255,255,.35); }
+
+    /* ── FILTER BAR ── */
+    .filter-bar {
+      position: relative; z-index: 9;
+      background: var(--bg-surface);
+      border-bottom: 1px solid var(--border);
+      padding: 7px 20px;
+      display: flex; gap: 6px; flex-wrap: wrap; align-items: center;
+      flex-shrink: 0;
+    }
+    .filter-label { font-size: 11px; color: var(--text-light); font-weight: 500; margin-right: 2px; }
+    .filter-btn {
+      padding: 3px 11px; border-radius: 20px;
+      border: 1px solid var(--border); background: var(--glass);
+      font-size: 11.5px; font-weight: 500; cursor: pointer;
+      transition: all .15s; color: var(--text-mid); white-space: nowrap;
+    }
+    .filter-btn:hover { border-color: rgba(200,215,228,0.25); background: var(--glass-2); color: var(--text); }
+    .filter-btn.active { color: var(--bg-deep); border-color: transparent; }
+    .filter-btn[data-f="all"].active    { background: var(--sky2); }
+    .filter-btn[data-f="norma"].active  { background: var(--c-norma); }
+    .filter-btn[data-f="arca"].active   { background: var(--c-arca); }
+    .filter-btn[data-f="dni"].active    { background: var(--c-dni); }
+    .filter-btn[data-f="julian"].active { background: var(--gold2); }
+    .filter-btn[data-f="doctrina"].active { background: var(--yellow); }
+    .filter-count { margin-left: auto; font-size: 11px; color: var(--text-light); }
+
+    /* ── TWO-COLUMN BODY ── */
+    .page-body {
+      display: flex; flex: 1; overflow: hidden;
+      min-height: 0; position: relative; z-index: 1;
+    }
+
+    /* ── LEFT PANEL ── */
+    .search-panel {
+      width: var(--panel-w); flex-shrink: 0;
+      border-right: 1px solid var(--border);
+      background: var(--bg-base);
+      display: flex; flex-direction: column; overflow: hidden;
+    }
+    .sp-input-wrap {
+      padding: 14px 14px 10px;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0; position: relative;
+    }
+    .sp-input-wrap svg {
+      position: absolute; left: 26px; top: 50%;
+      transform: translateY(-50%);
+      color: var(--text-light); pointer-events: none;
+    }
+    #sp-input {
+      width: 100%;
+      padding: 10px 12px 10px 36px;
+      border: 1px solid var(--border); border-radius: 8px;
+      font-size: 13px; color: var(--text);
+      background: var(--bg-surface); outline: none;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    #sp-input:focus {
+      border-color: var(--sky);
+      box-shadow: 0 0 0 3px rgba(78,158,200,0.15);
+    }
+    #sp-input::placeholder { color: var(--text-light); }
+    .sp-hint { padding: 6px 14px 0; font-size: 11px; color: var(--text-light); flex-shrink: 0; }
+    .sp-results {
+      flex: 1; overflow-y: auto; padding: 6px 0;
+      scrollbar-width: thin; scrollbar-color: rgba(78,158,200,0.3) transparent;
+    }
+    .sp-results::-webkit-scrollbar { width: 4px; }
+    .sp-results::-webkit-scrollbar-thumb { background: rgba(78,158,200,0.3); border-radius: 2px; }
+    .sp-group-header {
+      padding: 10px 14px;
+      font-size: 10px; font-weight: 700;
+      letter-spacing: .6px; text-transform: uppercase;
+      color: var(--gold2); background: var(--bg-base);
+      position: sticky; top: 0; z-index: 1;
+      border-bottom: 1px solid var(--border2);
+      cursor: pointer;
+      display: flex; align-items: center; justify-content: space-between;
+      user-select: none;
+      transition: background .1s;
+    }
+    .sp-group-header:hover { background: var(--glass); }
+    .sp-group-arrow { font-size: 9px; opacity: .7; flex-shrink: 0; }
+    .sp-group-body { display: none; }
+    .sp-group-body.open { display: block; }
+    .sp-item {
+      display: flex; align-items: flex-start; gap: 8px;
+      padding: 9px 14px; cursor: pointer;
+      font-size: 12.5px; line-height: 1.4;
+      color: var(--text-mid);
+      border-left: 3px solid transparent;
+      border-bottom: 1px solid var(--border2);
+      transition: background .1s, color .1s, border-color .1s;
+    }
+    .sp-item:hover { background: var(--glass); color: var(--text); }
+    .sp-item.active { background: rgba(78,158,200,0.12); border-left-color: var(--sky); color: var(--white); font-weight: 600; }
+    .sp-item mark { background: rgba(196,146,26,0.35); color: var(--yellow); border-radius: 2px; font-weight: inherit; }
+    .sp-no-results { padding: 24px 16px; font-size: 12px; color: var(--text-light); text-align: center; }
+
+    .src-dot { width: 7px; height: 7px; border-radius: 50%; flex-shrink: 0; margin-top: 4px; }
+
+    .src-dot.norma    { background: var(--c-norma); }
+    .src-dot.arca     { background: var(--c-arca); }
+    .src-dot.dni      { background: var(--c-dni); }
+    .src-dot.julian   { background: var(--c-julian); }
+    .src-dot.doctrina { background: var(--c-doctrina); }
+
+    /* ── RIGHT CREATORS COLUMN ── */
+    .creators-col {
+      width: 220px; flex-shrink: 0;
+      border-left: 1px solid var(--border);
+      background: var(--bg-base);
+      display: flex; flex-direction: column;
+      overflow: hidden;
+    }
+
+    /* Each half takes exactly 50% of the column height */
+    .cc-half {
+      flex: 1; display: flex; flex-direction: column;
+      padding: 16px 14px;
+      min-height: 0;
+    }
+    .cc-half--top {
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(196,146,26,0.06) 0%, transparent 100%);
+    }
+    .cc-half--bottom {
+      background: linear-gradient(180deg, rgba(78,158,200,0.05) 0%, transparent 100%);
+      justify-content: center;
+    }
+
+    /* Section label */
+    .cc-section-label {
+      font-size: 9px; font-weight: 700; letter-spacing: .8px;
+      text-transform: uppercase; line-height: 1.3;
+      margin-bottom: 14px; flex-shrink: 0;
+      text-align: center;
+    }
+    .cc-section-label--gold { color: var(--gold2); }
+    .cc-section-label--sky  { color: var(--sky2); }
+
+    /* Julián card (top half — centered, takes all available space) */
+    .cc-julian {
+      flex: 1; display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      text-align: center; gap: 6px;
+    }
+    .cc-julian-av {
+      width: 68px; height: 68px; border-radius: 50%;
+      border: 2px solid rgba(196,146,26,0.55);
+      overflow: hidden; flex-shrink: 0;
+    }
+    .cc-julian-av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .cc-julian-name {
+      font-size: 13px; font-weight: 800; color: var(--white); line-height: 1.2;
+    }
+    .cc-julian-title {
+      font-size: 10px; color: var(--gold2); font-weight: 600;
+      line-height: 1.35;
+    }
+    .cc-julian-role {
+      font-size: 10px; color: var(--text-mid); line-height: 1.35;
+    }
+    .cc-julian-links {
+      display: flex; gap: 6px; justify-content: center; margin-top: 2px;
+    }
+
+    /* Collab cards (bottom half) */
+    .cc-collab {
+      display: flex; align-items: center; gap: 9px;
+      padding: 8px 0;
+      border-bottom: 1px solid var(--border2);
+      text-decoration: none;
+      transition: opacity .15s;
+      flex-shrink: 0;
+    }
+    .cc-collab:last-of-type { border-bottom: none; }
+    .cc-collab:hover { opacity: .75; }
+    .cc-collab-av {
+      width: 36px; height: 36px; border-radius: 50%; flex-shrink: 0;
+      border: 1.5px solid var(--border); overflow: hidden;
+    }
+    .cc-collab-av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .cc-collab-name { font-size: 11.5px; font-weight: 700; color: var(--white); line-height: 1.2; }
+    .cc-collab-role { font-size: 9.5px; color: var(--text-light); margin-top: 2px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .cc-collab-links { display: flex; gap: 5px; margin-top: 4px; }
+
+    /* Shared link pill */
+    .cc-link {
+      display: inline-flex; align-items: center; gap: 3px;
+      font-size: 10px; font-weight: 700; color: var(--sky2);
+      text-decoration: none; padding: 3px 7px;
+      background: rgba(78,158,200,0.08); border: 1px solid rgba(78,158,200,0.20);
+      border-radius: 4px;
+      transition: background .15s, border-color .15s;
+    }
+    .cc-link:hover { background: rgba(78,158,200,0.16); border-color: rgba(78,158,200,0.38); }
+    .cc-link--wa { color: #25D366; background: rgba(37,211,102,0.08); border-color: rgba(37,211,102,0.25); }
+    .cc-link--wa:hover { background: rgba(37,211,102,0.16); border-color: rgba(37,211,102,0.45); }
+    .cc-link--li { color: #0A8FC4; background: rgba(10,143,196,0.08); border-color: rgba(10,143,196,0.25); }
+    .cc-link--li:hover { background: rgba(10,143,196,0.16); border-color: rgba(10,143,196,0.45); }
+
+    /* Cafecito at bottom of investments half */
+    .cc-cafecito {
+      margin-top: auto; padding-top: 10px;
+      text-align: center; cursor: default;
+    }
+    .cc-cafecito-btn {
+      display: inline-block;
+      font-size: 10px; font-weight: 600; color: rgba(255,180,0,0.55);
+      padding: 5px 10px;
+      border: 1px dashed rgba(255,180,0,0.20);
+      border-radius: 6px; letter-spacing: .2px;
+    }
+
+    /* ── RIGHT PANEL ── */
+    .main-panel {
+      flex: 1; overflow-y: auto;
+      padding: 32px 36px 80px; min-width: 0;
+      scrollbar-width: thin; scrollbar-color: rgba(78,158,200,0.2) transparent;
+    }
+    .main-panel::-webkit-scrollbar { width: 4px; }
+    .main-panel::-webkit-scrollbar-thumb { background: rgba(78,158,200,0.25); border-radius: 2px; }
+
+    /* Answer card */
+    .q-card  { max-width: 720px; }
+    .q-meta  { display: flex; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .q-tema  { font-size: 10px; font-weight: 600; letter-spacing: .6px; text-transform: uppercase; color: var(--sky); }
+    .q-text  {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: clamp(17px, 2.2vw, 22px);
+      font-weight: 700; color: var(--white);
+      line-height: 1.3; margin-bottom: 22px; letter-spacing: -.2px;
+    }
+    .q-divider { border: none; border-top: 1px solid var(--border); margin-bottom: 20px; }
+    .answer-block   { font-size: 13.5px; line-height: 1.78; color: var(--text); }
+    .answer-section { margin-bottom: 16px; }
+    .answer-section:last-child { margin-bottom: 0; }
+    .answer-label   { font-size: 10px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; color: var(--text-light); margin-bottom: 6px; }
+    .answer-text    { white-space: pre-wrap; font-size: 13.5px; line-height: 1.75; color: var(--text); text-align: justify; }
+    .dni-source-line { font-size: 11px; color: var(--c-dni); font-style: italic; margin-bottom: 10px; }
+    .dni-quote {
+      background: var(--bg-dni); border-left: 3px solid var(--c-dni);
+      padding: 12px 16px; border-radius: 0 6px 6px 0;
+      font-size: 13.5px; line-height: 1.7; color: rgba(200,218,236,0.85);
+      white-space: pre-wrap; margin-bottom: 14px; text-align: justify;
+    }
+    .practica-block { font-size: 13.5px; line-height: 1.75; color: var(--text); margin-bottom: 12px; text-align: justify; }
+    .julian-op-label { font-size: 10px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; color: var(--c-julian); margin-bottom: 6px; }
+    .julian-opinion-box {
+      background: var(--bg-julian); border: 1px solid rgba(217,168,32,0.25);
+      border-radius: 6px; padding: 12px 16px;
+      font-size: 13.5px; line-height: 1.7; color: var(--text);
+    }
+    .julian-opinion-box.pending { color: var(--text-mid); font-style: italic; }
+    .arca-pregunta  { font-size: 11px; color: var(--c-arca); font-weight: 600; text-transform: uppercase; letter-spacing: .4px; margin-bottom: 8px; }
+    .arca-respuesta {
+      background: var(--bg-arca); border-left: 3px solid var(--c-arca);
+      padding: 12px 16px; border-radius: 0 6px 6px 0;
+      font-size: 13.5px; line-height: 1.7; color: rgba(200,218,236,0.85);
+      white-space: pre-wrap; margin-bottom: 12px; text-align: justify;
+    }
+    .arca-footer { font-size: 11px; color: var(--text-light); font-style: italic; }
+    .doctrina-disclaimer {
+      background: var(--bg-doctrina); border-left: 4px solid var(--c-doctrina);
+      border-radius: 0 6px 6px 0; padding: 10px 14px;
+      font-size: 12px; color: rgba(245,200,66,0.80); margin-top: 14px;
+      display: flex; align-items: flex-start; gap: 8px; line-height: 1.5;
+    }
+    .doctrina-disclaimer-icon { font-size: 14px; flex-shrink: 0; margin-top: 1px; }
+
+    /* ── EMPTY STATE ── */
+    .empty-panel {
+      display: flex; flex-direction: column; align-items: center;
+      justify-content: center; height: 60%;
+      color: var(--text-light); text-align: center; gap: 10px;
+    }
+    .empty-panel .ep-icon  { font-size: 36px; opacity: .4; }
+    .empty-panel strong    { font-size: 17px; color: var(--sky2); }
+    .empty-panel span      { font-size: 13px; max-width: 260px; line-height: 1.5; }
+
+    /* ── CREATORS SECTION ── */
+    .creators-section {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 0;
+      margin-top: 36px;
+    }
+    .creators-label {
+      font-size: 10px; font-weight: 700; letter-spacing: .8px;
+      text-transform: uppercase; color: var(--text-light);
+      margin-bottom: 18px;
+    }
+    .creators-grid {
+      display: flex; gap: 14px; flex-wrap: wrap;
+    }
+    .creator-card {
+      display: flex; align-items: center; gap: 12px;
+      background: var(--bg-surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px 16px;
+      min-width: 220px; flex: 1; max-width: 280px;
+      text-decoration: none;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .creator-card:hover {
+      border-color: rgba(200,215,228,0.22);
+      box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    }
+    .creator-avatar {
+      width: 48px; height: 48px; border-radius: 50%; flex-shrink: 0;
+      background: var(--navy3);
+      border: 2px solid var(--border);
+      overflow: hidden;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px; color: var(--text-light);
+    }
+    .creator-avatar img { width: 100%; height: 100%; object-fit: cover; }
+    .creator-info { min-width: 0; }
+    .creator-name { font-size: 13px; font-weight: 700; color: var(--white); line-height: 1.3; }
+    .creator-role { font-size: 11px; color: var(--text-mid); margin-top: 2px; line-height: 1.4; }
+    .creator-link {
+      display: inline-flex; align-items: center; gap: 4px;
+      font-size: 11px; font-weight: 600; color: var(--sky2);
+      margin-top: 5px; text-decoration: none;
+    }
+    .creator-link svg { opacity: .7; }
+    .creator-placeholder {
+      border-style: dashed;
+      opacity: .55;
+      cursor: default;
+    }
+    .creator-placeholder:hover { border-color: var(--border); box-shadow: none; }
+
+    /* Featured creator card (Julián) */
+    .creator-card--featured {
+      flex-basis: 100%; max-width: 100%;
+      background: linear-gradient(135deg, rgba(196,146,26,0.08), rgba(15,31,56,0.95));
+      border-color: rgba(196,146,26,0.35);
+      border-top: 3px solid var(--gold);
+      padding: 20px 22px;
+      gap: 18px;
+      align-items: flex-start;
+    }
+    .creator-card--featured:hover {
+      border-color: rgba(196,146,26,0.60);
+      border-top-color: var(--gold2);
+      box-shadow: 0 6px 28px rgba(0,0,0,0.4), 0 0 24px rgba(196,146,26,0.08);
+    }
+    .creator-card--featured .creator-avatar {
+      width: 72px; height: 72px;
+      border-color: rgba(196,146,26,0.50);
+      border-width: 2.5px;
+    }
+    .creator-card--featured .creator-name {
+      font-size: 16px; font-weight: 800;
+    }
+    .creator-card--featured .creator-role {
+      font-size: 12px; margin-top: 4px;
+    }
+    .creator-links-row {
+      display: flex; gap: 10px; flex-wrap: wrap; margin-top: 8px;
+    }
+    .creator-badge {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 10px; font-weight: 700; letter-spacing: .5px;
+      text-transform: uppercase; color: var(--gold);
+      background: rgba(196,146,26,0.12); border: 1px solid rgba(196,146,26,0.28);
+      border-radius: 20px; padding: 3px 10px; margin-bottom: 6px;
+    }
+
+    /* Cafecito banner in creators section */
+    .cafecito-banner {
+      margin-top: 24px;
+      background: linear-gradient(135deg, rgba(255,180,0,0.06), rgba(255,180,0,0.03));
+      border: 1.5px dashed rgba(255,180,0,0.28);
+      border-radius: 12px;
+      padding: 18px 20px;
+      display: flex; align-items: center; gap: 16px;
+      flex-wrap: wrap;
+    }
+    .cafecito-icon { font-size: 28px; flex-shrink: 0; }
+    .cafecito-body { flex: 1; min-width: 200px; }
+    .cafecito-title { font-size: 14px; font-weight: 700; color: #ffb400; margin-bottom: 3px; }
+    .cafecito-text  { font-size: 12px; color: var(--text-mid); line-height: 1.5; }
+    .cafecito-btn {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 9px 18px; border-radius: 8px;
+      background: rgba(255,180,0,0.12);
+      border: 1.5px dashed rgba(255,180,0,0.45);
+      color: #ffb400; font-size: 12px; font-weight: 700;
+      text-decoration: none; white-space: nowrap;
+      cursor: default;
+      transition: background .2s;
+    }
+    .cafecito-btn span.soon {
+      font-size: 9px; font-weight: 600; letter-spacing: .4px;
+      text-transform: uppercase; opacity: .7;
+    }
+
+    /* ── WA FAB ── */
+    #wsp-fab {
+      position: fixed; bottom: 24px; right: 24px; z-index: 300;
+      display: flex; align-items: center; gap: 10px;
+      padding: 12px 18px;
+      background: rgba(6,18,10,0.92);
+      border: 1px solid rgba(37,211,102,0.32);
+      border-radius: 50px;
+      color: #25D366; text-decoration: none;
+      font-size: 11px; font-weight: 700; letter-spacing: 1.4px; text-transform: uppercase;
+      backdrop-filter: blur(20px);
+      box-shadow: 0 4px 20px rgba(0,0,0,.40);
+      transition: border-color .25s, box-shadow .25s, transform .25s;
+    }
+    #wsp-fab:hover {
+      border-color: rgba(37,211,102,0.65);
+      box-shadow: 0 6px 28px rgba(0,0,0,.50), 0 0 18px rgba(37,211,102,0.13);
+      transform: translateY(-2px);
+    }
+    @media (max-width: 640px) {
+      #wsp-fab span.label { display: none; }
+      #wsp-fab { padding: 14px; border-radius: 50%; }
+    }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 1024px) {
+      .creators-col { display: none; }
+    }
+    @media (max-width: 768px) {
+      /* Flujo natural — sin altura fija */
+      html, body { height: auto; min-height: 100dvh; }
+
+      :root { --panel-w: 100%; }
+
+      /* Columna vertical sin overflow clip */
+      .page-body {
+        flex-direction: column;
+        overflow: visible;
+        flex: none;
+      }
+
+      /* Panel de búsqueda: ancho completo, altura limitada */
+      .search-panel {
+        width: 100%; height: auto;
+        max-height: 280px;
+        border-right: none;
+        border-bottom: 1px solid var(--border);
+        overflow-y: auto;
+      }
+
+      /* Panel de respuestas: flujo normal */
+      .main-panel {
+        padding: 20px 16px 32px;
+        overflow: visible;
+        flex: none;
+        width: 100%;
+      }
+
+      /* Alerta: apilar texto y botón verticalmente */
+      .alerta-inner {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 10px;
+        padding: 14px 16px;
+        min-height: auto;
+      }
+      .alerta-text {
+        padding-right: 0;
+        font-size: 12px;
+      }
+      .alerta-cta {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+        font-size: 12px;
+      }
+
+      /* Filter bar: scroll horizontal */
+      .filter-bar { overflow-x: auto; flex-wrap: nowrap; }
+      .filter-group { flex-wrap: nowrap; }
+
+      /* Footer: flujo normal al pie */
+      #site-footer { position: static; }
+      .footer-inner { padding: 16px; gap: 8px; }
+      .footer-links { flex-direction: column; gap: 6px; align-items: center; }
+      .footer-sep { display: none; }
+      .footer-copy { font-size: 10px; }
+
+      /* Cards de respuesta */
+      .q-card { padding: 20px 16px; }
+      .answer-footer { flex-direction: column; }
+      .answer-footer-btns { flex-direction: column; }
+      .answer-wa-julian, .answer-cafecito-btn { width: 100%; }
+    }
+
+    /* ── CREATOR MODAL ── */
+    /* ── MODAL BASE ── */
+    .modal-backdrop {
+      display: none; position: fixed; inset: 0; z-index: 500;
+      background: rgba(2,6,14,0.85);
+      backdrop-filter: blur(8px);
+      align-items: center; justify-content: center;
+      padding: 20px;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      background: var(--bg-base);
+      border: 1px solid rgba(200,215,228,0.12);
+      border-radius: 18px;
+      width: 100%; max-width: 620px;
+      max-height: 92vh; overflow-y: auto;
+      box-shadow: 0 32px 80px rgba(0,0,0,0.7);
+      scrollbar-width: none;
+      animation: modalIn .22s cubic-bezier(.22,.68,0,1.2);
+    }
+    .modal-card::-webkit-scrollbar { display: none; }
+    @keyframes modalIn {
+      from { opacity: 0; transform: translateY(16px) scale(.95); }
+      to   { opacity: 1; transform: none; }
+    }
+
+    /* ── MODAL HEADER: gradient + centered photo ── */
+    .modal-header {
+      position: relative;
+      padding: 36px 28px 24px;
+      text-align: center;
+      background: linear-gradient(170deg, rgba(196,146,26,0.12) 0%, rgba(6,14,26,0) 60%);
+      border-bottom: 1px solid var(--border);
+    }
+    .modal-header--sky {
+      background: linear-gradient(170deg, rgba(78,158,200,0.10) 0%, rgba(6,14,26,0) 60%);
+    }
+    .modal-close {
+      position: absolute; top: 14px; right: 14px;
+      width: 28px; height: 28px; border-radius: 50%;
+      background: rgba(255,255,255,0.06); border: 1px solid var(--border);
+      color: var(--text-light); font-size: 14px;
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      transition: background .15s, color .15s;
+    }
+    .modal-close:hover { background: rgba(255,255,255,0.12); color: var(--white); }
+    .modal-avatar {
+      width: 96px; height: 96px; border-radius: 50%;
+      overflow: hidden; margin: 0 auto 14px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.5);
+    }
+    .modal-avatar img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .modal-avatar--gold { border: 3px solid rgba(196,146,26,0.65); }
+    .modal-avatar--sky  { border: 3px solid rgba(78,158,200,0.50); }
+    .modal-badge {
+      display: inline-block; font-size: 9px; font-weight: 700;
+      letter-spacing: .8px; text-transform: uppercase;
+      padding: 3px 10px; border-radius: 20px; margin-bottom: 10px;
+    }
+    .modal-badge--gold { color: var(--gold2); background: rgba(196,146,26,0.12); border: 1px solid rgba(196,146,26,0.28); }
+    .modal-badge--sky  { color: var(--sky2);  background: rgba(78,158,200,0.10);  border: 1px solid rgba(78,158,200,0.25); }
+    .modal-name  {
+      font-family: 'Playfair Display', Georgia, serif;
+      font-size: 22px; font-weight: 700; color: var(--white);
+      line-height: 1.2; margin-bottom: 6px;
+    }
+    .modal-title {
+      font-size: 11.5px; color: var(--text-mid); line-height: 1.5;
+      max-width: 340px; margin: 0 auto;
+    }
+
+    /* ── STATS BAR (edge-to-edge) ── */
+    .modal-highlights {
+      display: flex;
+      border-bottom: 1px solid var(--border);
+    }
+    .modal-highlight {
+      flex: 1; text-align: center;
+      padding: 16px 10px;
+      border-right: 1px solid var(--border);
+    }
+    .modal-highlight:last-child { border-right: none; }
+    .modal-highlight-val {
+      font-size: 14px; font-weight: 800; color: var(--white);
+      line-height: 1.2; letter-spacing: -.3px;
+    }
+    .modal-highlight-sub {
+      font-size: 9.5px; font-weight: 500; color: var(--text-light);
+      margin-top: 3px; letter-spacing: .2px;
+    }
+
+    /* ── BODY ── */
+    .modal-body { padding: 24px 28px; }
+    .modal-bio {
+      font-size: 13px; color: var(--text); line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    /* Tags */
+    .modal-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 20px; justify-content: center; }
+    .modal-tag {
+      font-size: 10.5px; font-weight: 500; color: var(--text-mid);
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      padding: 4px 11px; border-radius: 20px;
+    }
+
+    /* Social links */
+    .modal-socials { display: flex; gap: 7px; flex-wrap: wrap; margin-bottom: 22px; justify-content: center; }
+    .modal-social-link {
+      display: inline-flex; align-items: center; gap: 5px;
+      font-size: 11px; font-weight: 600; color: var(--text-mid);
+      text-decoration: none; padding: 6px 12px;
+      background: rgba(255,255,255,0.04); border: 1px solid var(--border);
+      border-radius: 7px; transition: border-color .15s, color .15s, background .15s;
+    }
+    .modal-social-link:hover {
+      border-color: rgba(200,215,228,0.28); color: var(--white);
+      background: rgba(255,255,255,0.07);
+    }
+
+    /* WA CTA */
+    .modal-wa-btn {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      width: 100%; padding: 14px;
+      background: #25D366;
+      border: none; border-radius: 10px;
+      color: #fff; font-size: 14px; font-weight: 700;
+      text-decoration: none; letter-spacing: .2px;
+      transition: background .2s, box-shadow .2s, transform .15s;
+    }
+    .modal-wa-btn:hover {
+      background: #1fb858;
+      box-shadow: 0 6px 24px rgba(37,211,102,0.30);
+      transform: translateY(-1px);
+    }
+
+    /* ── MODAL BIO spacing ── */
+    .modal-bio { text-align: justify; }
+    .modal-bio p { margin-bottom: 10px; }
+    .modal-bio p:last-child { margin-bottom: 0; }
+
+    /* ── MODAL SOCIAL COLORS ── */
+    .modal-social-link.soc-web  { color: var(--sky2); border-color: rgba(78,158,200,.25); }
+    .modal-social-link.soc-web:hover { background: rgba(78,158,200,.10); border-color: var(--sky2); }
+    .modal-social-link.soc-li   { color: #0A66C2; border-color: rgba(10,102,194,.25); }
+    .modal-social-link.soc-x    { color: var(--text-mid); }
+    .modal-social-link.soc-ig   { color: #E1306C; border-color: rgba(225,48,108,.25); }
+    .modal-social-link.soc-yt   { color: #FF0000; border-color: rgba(255,0,0,.25); }
+    .modal-social-link.soc-tk   { color: #69C9D0; border-color: rgba(105,201,208,.25); }
+    .modal-social-link.soc-li:hover { background: rgba(10,102,194,.10); border-color: #0A66C2; color: #3d8dd6; }
+    .modal-social-link.soc-ig:hover { background: rgba(225,48,108,.10); border-color: #E1306C; }
+    .modal-social-link.soc-yt:hover { background: rgba(255,0,0,.10); border-color: #FF0000; }
+    .modal-social-link.soc-tk:hover { background: rgba(105,201,208,.10); border-color: #69C9D0; }
+
+    /* ── ANSWER FOOTER (two-button row after each answer) ── */
+    .answer-footer {
+      margin-top: 30px; padding-top: 22px;
+      border-top: 1px solid var(--border);
+      display: flex; flex-direction: column; gap: 10px;
+      max-width: 720px;
+    }
+    .answer-footer-btns {
+      display: flex; gap: 10px; flex-wrap: wrap;
+    }
+    .answer-wa-julian {
+      flex: 1; min-width: 140px;
+      display: flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 14px 16px; border-radius: 9px;
+      background: rgba(37,211,102,0.08);
+      border: 1.5px solid rgba(37,211,102,0.28);
+      color: #25D366; font-size: 13px; font-weight: 700;
+      text-decoration: none; letter-spacing: .1px;
+      transition: background .2s, border-color .2s, box-shadow .2s;
+    }
+    .answer-wa-julian:hover {
+      background: rgba(37,211,102,0.15);
+      border-color: #25D366;
+      box-shadow: 0 4px 20px rgba(37,211,102,0.18);
+    }
+    .answer-wa-julian-text { display: flex; flex-direction: column; }
+    .answer-wa-julian-sub { font-size: 10px; font-weight: 500; opacity: .72; letter-spacing: 0; margin-top: 1px; }
+    .answer-cafecito-btn {
+      flex: 1; min-width: 130px;
+      display: flex; align-items: center; justify-content: center; gap: 7px;
+      padding: 14px 14px; border-radius: 9px;
+      background: rgba(255,180,0,0.06);
+      border: 1.5px dashed rgba(255,180,0,0.35);
+      color: #ffb400; font-size: 12.5px; font-weight: 700;
+      cursor: pointer; transition: background .2s, border-color .2s;
+    }
+    .answer-cafecito-btn:hover {
+      background: rgba(255,180,0,0.12); border-color: rgba(255,180,0,0.60);
+    }
+    .answer-cafecito-tooltip {
+      display: none;
+      background: rgba(255,180,0,0.07);
+      border: 1px solid rgba(255,180,0,0.22);
+      border-radius: 8px; padding: 12px 16px;
+      font-size: 12px; color: var(--text-mid); line-height: 1.55;
+    }
+    .answer-cafecito-tooltip.open { display: block; }
+    .answer-cafecito-tooltip strong { color: #ffb400; }
+
+    /* ── CREATORS COLUMN REDESIGN ── */
+    .creators-col {
+      width: 220px; flex-shrink: 0;
+      border-left: 1px solid var(--border);
+      background: var(--bg-base);
+      display: flex; flex-direction: column;
+      overflow: hidden;
+    }
+    .cc-half {
+      flex: 1;
+      display: flex; flex-direction: column;
+      padding: 14px 12px;
+      overflow: hidden;
+      transition: flex .35s cubic-bezier(.4,0,.2,1);
+    }
+    .cc-half--top {
+      border-bottom: 1px solid rgba(196,146,26,.28);
+      background: linear-gradient(160deg, rgba(196,146,26,0.10) 0%, rgba(196,146,26,0.02) 100%);
+    }
+    .cc-half--bottom {
+      background: linear-gradient(160deg, rgba(78,158,200,0.07) 0%, transparent 100%);
+      justify-content: center;
+    }
+    .creators-col:has(.cc-half--top:hover) .cc-half--top { flex: 1.3; }
+    .creators-col:has(.cc-half--top:hover) .cc-half--bottom { flex: 0.7; }
+    .creators-col:has(.cc-half--bottom:hover) .cc-half--bottom { flex: 1.3; justify-content: center; }
+    .creators-col:has(.cc-half--bottom:hover) .cc-half--top { flex: 0.7; }
+    .cc-section-label {
+      font-size: 9px; font-weight: 700; letter-spacing: .8px;
+      text-transform: uppercase; line-height: 1.4;
+      margin-bottom: 8px; flex-shrink: 0;
+    }
+    .cc-julian {
+      flex: 1;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      text-align: center; gap: 4px;
+      overflow: hidden;
+    }
+    .cc-julian-av {
+      width: 72px; height: 72px; border-radius: 50%;
+      border: 2.5px solid rgba(196,146,26,0.65);
+      overflow: hidden; flex-shrink: 0;
+      box-shadow: 0 4px 16px rgba(196,146,26,0.18);
+      cursor: pointer;
+    }
+    .cc-julian-name {
+      font-size: 13px; font-weight: 800; color: var(--white); line-height: 1.2; margin-top: 2px;
+    }
+    .cc-julian-title {
+      font-size: 10px; color: var(--gold2); font-weight: 600; line-height: 1.35;
+    }
+    .cc-julian-role { font-size: 9.5px; color: var(--text-mid); line-height: 1.35; }
+    .cc-julian-links { display: flex; gap: 6px; justify-content: center; margin-top: 4px; }
+    .cc-collab {
+      display: flex; align-items: flex-start; gap: 9px;
+      padding: 7px 0;
+      border-bottom: 1px solid var(--border2);
+      text-decoration: none; transition: opacity .15s;
+      flex-shrink: 0;
+    }
+    .cc-collab:last-of-type { border-bottom: none; }
+    .cc-collab:hover { opacity: .75; }
+    .cc-collab-av {
+      width: 40px; height: 40px; border-radius: 50%; flex-shrink: 0;
+      border: 1.5px solid var(--border); overflow: hidden; cursor: pointer;
+    }
+    .cc-collab-av img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .cc-collab-name { font-size: 11.5px; font-weight: 700; color: var(--white); line-height: 1.2; }
+    .cc-collab-role { font-size: 9px; color: var(--text-light); margin-top: 2px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .cc-collab-links { display: flex; gap: 5px; margin-top: 5px; }
+
+    /* ── ALERTA CTA urgent pulse ── */
+    @keyframes ctaUrgent {
+      0%   {
+        background: #8c1a1a;
+        box-shadow: inset 0 0 0 0px rgba(212,168,30,0);
+        letter-spacing: 1.8px;
+      }
+      30%  {
+        background: #c42c2c;
+        box-shadow: inset 0 0 0 1px rgba(212,168,30,0.6);
+        letter-spacing: 1.8px;
+      }
+      50%  {
+        background: #e03535;
+        box-shadow: inset 0 0 0 3px rgba(212,168,30,1), inset 0 0 14px rgba(212,168,30,0.18);
+        letter-spacing: 2.4px;
+      }
+      75%  {
+        background: #c42c2c;
+        box-shadow: inset 0 0 0 1px rgba(212,168,30,0.5);
+        letter-spacing: 1.9px;
+      }
+      100% {
+        background: #8c1a1a;
+        box-shadow: inset 0 0 0 0px rgba(212,168,30,0);
+        letter-spacing: 1.8px;
+      }
+    }
+    .alerta-cta {
+      animation: ctaUrgent 1.8s ease-in-out infinite;
+      position: relative;
+    }
+    .alerta-cta:hover { animation-play-state: paused; background: #d03535; }
+
+    /* ── TERMS POPUP ── */
+    #sg-terms-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      background: rgba(0,0,0,0.82);
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      opacity: 0;
+      transition: opacity .25s ease;
+    }
+    #sg-terms-overlay.active {
+      display: flex;
+      opacity: 0;
+    }
+    #sg-terms-overlay.visible {
+      opacity: 1;
+    }
+    #sg-terms-overlay.fade-out {
+      opacity: 0;
+    }
+    body.sg-terms-open {
+      overflow: hidden;
+      pointer-events: none;
+    }
+    body.sg-terms-open #sg-terms-overlay {
+      pointer-events: all;
+    }
+    #sg-terms-card {
+      background: var(--bg-surface);
+      border: 1px solid rgba(196,146,26,0.25);
+      border-radius: 14px;
+      padding: 36px;
+      width: 100%;
+      max-width: 560px;
+      max-height: 92vh;
+      overflow-y: auto;
+      scrollbar-width: none;
+      box-shadow: 0 32px 80px rgba(0,0,0,0.75);
+    }
+    #sg-terms-card::-webkit-scrollbar { display: none; }
+    .sg-terms-title {
+      color: var(--gold2);
+      font-size: 22px;
+      font-weight: 800;
+      line-height: 1.2;
+      margin-bottom: 14px;
+      font-family: 'Playfair Display', Georgia, serif;
+    }
+    .sg-terms-intro {
+      color: var(--text-mid);
+      font-size: 13.5px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+      text-align: justify;
+    }
+    .sg-terms-divider {
+      border: none;
+      border-top: 1px solid rgba(196,146,26,0.18);
+      margin-bottom: 20px;
+    }
+    .sg-terms-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      margin-bottom: 4px;
+    }
+    .sg-terms-list li {
+      display: flex;
+      gap: 10px;
+      font-size: 12.5px;
+      color: var(--text-mid);
+      line-height: 1.6;
+      text-align: justify;
+    }
+    .sg-terms-bullet {
+      color: var(--gold2);
+      font-size: 16px;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+    .sg-terms-list li strong {
+      color: var(--white);
+    }
+    #sg-terms-accept-btn {
+      margin-top: 24px;
+      width: 100%;
+      padding: 14px 28px;
+      background: var(--gold2);
+      color: #0d0f14;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: .3px;
+      text-transform: uppercase;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background .18s, box-shadow .18s, transform .1s;
+      font-family: 'DM Sans', system-ui, sans-serif;
+    }
+    #sg-terms-accept-btn:hover {
+      background: #c49218;
+      box-shadow: 0 4px 20px rgba(196,146,26,0.35);
+    }
+    #sg-terms-accept-btn:active {
+      transform: scale(.98);
+    }
+  </style>
+</head>
+<body>
+
+<!-- ── TERMS & CONDITIONS POPUP ── -->
+<div id="sg-terms-overlay" role="dialog" aria-modal="true" aria-labelledby="sg-terms-heading">
+  <div id="sg-terms-card">
+    <p class="sg-terms-title" id="sg-terms-heading">Antes de continuar</p>
+    <p class="sg-terms-intro">La Ley 27.799 de Inocencia Fiscal fue pensada para facilitar las inversiones y simplificar la relación entre contribuyentes y el Estado. Un tributarista y dos especialistas en inversiones crearon este espacio para acercarte al Régimen Simplificado de Ganancias.</p>
+    <hr class="sg-terms-divider">
+    <ul class="sg-terms-list">
+      <li>
+        <span class="sg-terms-bullet">•</span>
+        <span><strong>Con fines educativos:</strong> El contenido de esta web tiene exclusivamente fines educativos e informativos.</span>
+      </li>
+      <li>
+        <span class="sg-terms-bullet">•</span>
+        <span><strong>No es asesoramiento:</strong> Lo aquí expuesto no constituye asesoramiento tributario, financiero, ni de ninguna otra índole.</span>
+      </li>
+      <li>
+        <span class="sg-terms-bullet">•</span>
+        <span><strong>Responsabilidad del usuario:</strong> Cada usuario es responsable del uso que le dé a la información. La web facilita la opción de realizar consultas con especialistas en caso de que el material educativo así lo amerite para casos personales.</span>
+      </li>
+      <li>
+        <span class="sg-terms-bullet">•</span>
+        <span><strong>No representa opinión personal:</strong> El contenido no representa la opinión ni los criterios personales de los autores, salvo que éstos lo expresen específicamente.</span>
+      </li>
+      <li>
+        <span class="sg-terms-bullet">•</span>
+        <span><strong>No es recomendación de inversión:</strong> Nada de lo aquí vertido constituye recomendación de inversión ni asesoramiento de ninguna índole.</span>
+      </li>
+    </ul>
+    <button id="sg-terms-accept-btn" type="button">Entiendo y acepto los términos</button>
+  </div>
+</div>
+
+<!-- ── HEADER ── -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="header-brand" href="/">
+      <div class="brand-icon">⚖️</div>
+      <div class="brand-text">
+        <div class="brand-name">Inocencia Fiscal</div>
+        <div class="brand-sub">Ley 27.799 · Ganancias Simplificado</div>
+      </div>
+    </a>
+    <span class="header-pill">De libre acceso</span>
+    <div class="header-right">
+    </div>
+  </div>
+</header>
+
+<!-- ── ALERT STRIP ── -->
+<div class="alerta">
+  <div class="alerta-inner">
+    <p class="alerta-text"><span><strong>La fecha límite para adherirse se acerca.</strong><br>Cada día sin asesoramiento puede costarle la oportunidad.</span></p>
+    <a class="alerta-cta" href="https://wa.me/5491139475896?text=Hola%20Juli%C3%A1n%2C%20quiero%20consultar%20sobre%20el%20R%C3%A9gimen%20Simplificado%20de%20Ganancias" target="_blank" rel="noopener">
+      CONSULTA AHORA
+    </a>
+  </div>
+</div>
+
+<!-- ── FILTER BAR ── -->
+<div class="filter-bar">
+  <span class="filter-label">Fuente:</span>
+  <button class="filter-btn active" data-f="all"      onclick="setFilter('all',this)">Todas</button>
+  <button class="filter-btn"        data-f="norma"    onclick="setFilter('norma',this)">📋 Ley / Decreto</button>
+  <button class="filter-btn"        data-f="arca"     onclick="setFilter('arca',this)">🏛 ARCA Oficial</button>
+  <button class="filter-btn"        data-f="dni"      onclick="setFilter('dni',this)">👔 Dir. Nac. Impuestos</button>
+  <button class="filter-btn"        data-f="julian"   onclick="setFilter('julian',this)">⚖️ Julián Ruiz</button>
+  <button class="filter-btn"        data-f="doctrina" onclick="setFilter('doctrina',this)">📖 Doctrina</button>
+  <span class="filter-count" id="filter-count"></span>
+</div>
+
+<!-- ── BODY ── -->
+<div class="page-body">
+
+  <aside class="search-panel">
+    <div class="sp-input-wrap">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+      </svg>
+      <input type="text" id="sp-input" placeholder="Escribí tu consulta…" autocomplete="off" spellcheck="false">
+    </div>
+    <p class="sp-hint">149 preguntas · Ley 27.799</p>
+    <div class="sp-results" id="sp-results"></div>
+  </aside>
+
+  <main class="main-panel" id="main-panel">
+    <div class="empty-panel">
+      <div class="ep-icon">⚖️</div>
+      <strong>Cargando preguntas…</strong>
+      <span>Base de conocimiento · Ley 27.799</span>
+    </div>
+  </main>
+
+  <!-- ── TERCERA COLUMNA: Creadores ── -->
+  <aside class="creators-col">
+
+    <!-- MITAD SUPERIOR: Julián -->
+    <div class="cc-half cc-half--top">
+      <div class="cc-section-label cc-section-label--gold">Especialista en estructuraciones<br>y defensas tributarias</div>
+      <div class="cc-julian">
+        <div class="cc-julian-av" onclick="openModal('julian')" style="cursor:pointer;">
+          <img src="/img/julian-pro.jpeg" alt="Julián Ruiz" loading="lazy">
+        </div>
+        <div class="cc-julian-name">Julián Ruiz</div>
+        <div class="cc-julian-title">Ex Subdirector ARCA · CP. MG.</div>
+        <div class="cc-julian-role">R&amp;ASA Advisors</div>
+        <div class="cc-julian-links">
+          <a class="cc-link cc-link--wa" href="https://wa.me/5491139475896" target="_blank" rel="noopener">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WA
+          </a>
+          <a class="cc-link cc-link--li" href="https://www.linkedin.com/in/cpjulianruiz/" target="_blank" rel="noopener">
+            <svg width="10" height="10" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+            Li
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <!-- MITAD INFERIOR: Guy + Juan -->
+    <div class="cc-half cc-half--bottom">
+      <div class="cc-section-label cc-section-label--sky">Especialistas en inversiones<br>· Balanz Capital +5 años</div>
+
+      <!-- Guy Bouquet Roldán -->
+      <div class="cc-collab">
+        <div class="cc-collab-av" onclick="openModal('guy')">
+          <img src="/img/guy-pro.jpeg" alt="Guy Bouquet Roldán" loading="lazy">
+        </div>
+        <div>
+          <div class="cc-collab-name">Guy Bouquet Roldán</div>
+          <div class="cc-collab-role">Team Leader · Balanz Capital</div>
+          <div class="cc-collab-links">
+            <a class="cc-link cc-link--wa" href="https://wa.me/5491141628149" target="_blank" rel="noopener">
+              <svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WA
+            </a>
+            <a class="cc-link cc-link--li" href="https://www.linkedin.com/in/guybouquetroldan/" target="_blank" rel="noopener">
+              <svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Li
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Juan M. Baños -->
+      <div class="cc-collab">
+        <div class="cc-collab-av" onclick="openModal('juan')">
+          <img src="/img/juan-pro.jpeg" alt="Juan M. Baños" loading="lazy">
+        </div>
+        <div>
+          <div class="cc-collab-name">Juan M. Baños</div>
+          <div class="cc-collab-role">Financial Advisor · Balanz Capital</div>
+          <div class="cc-collab-links">
+            <a class="cc-link cc-link--wa" href="https://wa.me/5491135966059" target="_blank" rel="noopener">
+              <svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>WA
+            </a>
+            <a class="cc-link cc-link--li" href="https://www.linkedin.com/in/juanmbanos/" target="_blank" rel="noopener">
+              <svg width="9" height="9" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>Li
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </aside>
+
+</div>
+
+<!-- ── CREATOR MODAL ── -->
+<div class="modal-backdrop" id="creator-modal" onclick="closeModal(event)">
+  <div class="modal-card">
+    <div class="modal-header" id="modal-header">
+      <button class="modal-close" onclick="closeModal()">✕</button>
+      <div class="modal-avatar" id="modal-avatar">
+        <img id="modal-photo" src="" alt="">
+      </div>
+      <div class="modal-badge" id="modal-badge"></div>
+      <div class="modal-name"  id="modal-name"></div>
+      <div class="modal-title" id="modal-title"></div>
+    </div>
+    <div class="modal-body">
+      <p class="modal-bio" id="modal-bio"></p>
+      <div class="modal-highlights" id="modal-highlights"></div>
+      <div class="modal-tags" id="modal-tags"></div>
+      <div class="modal-socials" id="modal-socials"></div>
+      <a class="modal-wa-btn" id="modal-wa" href="" target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Consultar por WhatsApp
+      </a>
+    </div>
+  </div>
+</div>
+
+<script>
+// ── CREATOR MODAL DATA ────────────────────────────────────────────────────────
+const CREATORS_DATA = {
+  julian: {
+    photo: '/img/julian-pro.jpeg',
+    badge: 'Autor principal',
+    badgeClass: 'modal-badge--gold',
+    avatarClass: 'modal-avatar--gold',
+    name: 'Julián Ruiz',
+    title: 'Ex Subdirector General de Fiscalización ARCA/AFIP · Head Partner RYASA TAX &amp; LEGAL ADVISORS',
+    bio: '<p>Ex Subdirector General de Fiscalización de ARCA/AFIP, donde diseñó y dirigió los planes de auditoría del organismo.</p><p>Hoy Head Partner de RYASA TAX &amp; LEGAL ADVISORS, con más de 25 años de experiencia en defensa tributaria y estructuraciones fiscales.</p><p>Docente universitario de grado y posgrado. Autor de libros y artículos técnicos de la especialidad.</p><p>Contador Público (UBA) · Magíster en Finanzas (UTDT) · Posgrado en Administración Tributaria (UNTREF) · Idóneo en Mercado de Capitales (CNV).</p>',
+    highlights: [],
+    tags: ['Defensa ante ARCA/AFIP', 'Tribunal Fiscal de la Nación', 'Asesoramiento penal tributario', 'Fideicomisos de construcción', 'Régimen Simplificado Ley 27.799', 'Mercado de capitales (CNV)'],
+    socials: [
+      { label: 'RYASA Advisors',    url: 'https://www.ryasa.us',           icon: 'web', cls: 'soc-web' },
+      { label: 'Inspección ARCA',   url: 'https://www.inspeccionarca.com', icon: 'web', cls: 'soc-web' },
+      { label: 'LinkedIn',          url: 'https://www.linkedin.com/in/cpjulianruiz', icon: 'li', cls: 'soc-li' },
+      { label: 'X / Twitter',       url: 'https://twitter.com/cpjulianruiz', icon: 'x', cls: 'soc-x' },
+      { label: 'Instagram',         url: 'https://www.instagram.com/julianruiz.info', icon: 'ig', cls: 'soc-ig' },
+      { label: 'YouTube',           url: 'https://www.youtube.com/@cpjulianruiz', icon: 'yt', cls: 'soc-yt' },
+      { label: 'TikTok',            url: 'https://www.tiktok.com/@cpjulianruiz', icon: 'tk', cls: 'soc-tk' },
+    ],
+    wa: 'https://wa.me/5491139475896?text=Hola%20Juli%C3%A1n%2C%20vi%20tu%20perfil%20en%20Inocencia%20Fiscal%20y%20quisiera%20hacer%20una%20consulta.',
+  },
+  guy: {
+    photo: '/img/guy-pro.jpeg',
+    badge: 'Especialista en inversiones',
+    badgeClass: 'modal-badge--sky',
+    avatarClass: 'modal-avatar--sky',
+    name: 'Guy Bouquet Roldán',
+    title: 'Team Leader – Wealth Management · Balanz Capital',
+    bio: '<p>Licenciado en Comunicación Social (UCA) con posgrados en Marketing, Planificación Patrimonial, Fiscalidad Internacional (UCEMA) y Finanzas. Idóneo en Mercado de Capitales (CNV).</p><p>Inició su carrera como periodista financiero en BAE Negocios y El Cronista Comercial. Desde 2022 en Balanz Capital, hoy como Team Leader de Wealth Management, lidera un equipo de más de 10 asesores financieros.</p>',
+    tags: ['Wealth management', 'Banca privada', 'Planificación patrimonial', 'Fiscalidad internacional', 'Mercado de capitales'],
+    socials: [
+      { label: 'LinkedIn', url: 'https://www.linkedin.com/in/guybouquetroldan/', icon: 'li', cls: 'soc-li' },
+    ],
+    wa: 'https://wa.me/5491141628149?text=Hola%20Guy%2C%20vi%20tu%20perfil%20en%20Inocencia%20Fiscal%20y%20quisiera%20contactarme.',
+  },
+  juan: {
+    photo: '/img/juan-pro.jpeg',
+    badge: 'Especialista en inversiones',
+    badgeClass: 'modal-badge--sky',
+    avatarClass: 'modal-avatar--sky',
+    name: 'Juan M. Baños',
+    title: 'Financial Advisor &amp; Team Leader – Wealth Management · Balanz Capital',
+    bio: '<p>Licenciado de la UBA y Master en Finanzas (UCEMA, 2024). Idóneo en Mercado de Capitales (CNV).</p><p>Inició su carrera en Compliance en Consultatio Financial Services. Desde 2021 en Balanz Capital como Financial Advisor y Team Leader, diseñando y gestionando portafolios para clientes individuales e institucionales con instrumentos del mercado local e internacional.</p>',
+    tags: ['Diseño de portafolios', 'Acciones · Bonos · FCI', 'CEDEARs · ETFs', 'Futuros y opciones', 'Wealth management institucional'],
+    socials: [
+      { label: 'LinkedIn', url: 'https://www.linkedin.com/in/juanmbanos/', icon: 'li', cls: 'soc-li' },
+    ],
+    wa: 'https://wa.me/5491135966059?text=Hola%20Juan%2C%20vi%20tu%20perfil%20en%20Inocencia%20Fiscal%20y%20quisiera%20contactarme.',
+  },
+};
+
+const SOCIAL_ICONS = {
+  web: '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>',
+  li: '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 0 1-2.063-2.065 2.064 2.064 0 1 1 2.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>',
+  x:  '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.746l7.73-8.835L1.254 2.25H8.08l4.259 5.63zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>',
+  ig: '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>',
+  yt: '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>',
+  tk: '<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.32 6.32 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/></svg>',
+};
+
+function openModal(id) {
+  const d = CREATORS_DATA[id];
+  if (!d) return;
+  document.getElementById('modal-photo').src = d.photo;
+  document.getElementById('modal-photo').alt = d.name;
+  const av = document.getElementById('modal-avatar');
+  av.className = 'modal-avatar ' + d.avatarClass;
+  const hdr = document.getElementById('modal-header');
+  hdr.className = 'modal-header' + (d.badgeClass.includes('sky') ? ' modal-header--sky' : '');
+  const badge = document.getElementById('modal-badge');
+  badge.textContent = d.badge;
+  badge.className = 'modal-badge ' + d.badgeClass;
+  document.getElementById('modal-name').textContent = d.name;
+  document.getElementById('modal-title').innerHTML = d.title;
+  document.getElementById('modal-bio').innerHTML = d.bio;
+  const hl = document.getElementById('modal-highlights');
+  if (d.highlights && d.highlights.length) {
+    hl.style.display = 'flex';
+    hl.innerHTML = d.highlights.map(h =>
+      `<div class="modal-highlight"><div class="modal-highlight-val">${h.val}</div><div class="modal-highlight-sub">${h.sub}</div></div>`
+    ).join('');
+  } else {
+    hl.style.display = 'none';
+    hl.innerHTML = '';
+  }
+  document.getElementById('modal-tags').innerHTML = d.tags.map(t => `<span class="modal-tag">${t}</span>`).join('');
+  document.getElementById('modal-socials').innerHTML = d.socials.map(s =>
+    `<a class="modal-social-link ${s.cls || ''}" href="${s.url}" target="_blank" rel="noopener">${SOCIAL_ICONS[s.icon] || ''} ${s.label}</a>`
+  ).join('');
+  document.getElementById('modal-wa').href = d.wa;
+  document.getElementById('creator-modal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function closeModal(e) {
+  if (e && e.target !== document.getElementById('creator-modal')) return;
+  document.getElementById('creator-modal').classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+function toggleCafecito(btn) {
+  const tooltip = btn.closest('.answer-footer').querySelector('.answer-cafecito-tooltip');
+  if (!tooltip) return;
+  tooltip.classList.add('open');
+  clearTimeout(btn._cafeTimer);
+  btn._cafeTimer = setTimeout(() => tooltip.classList.remove('open'), 4000);
+}
+
+// ── CONFIG ────────────────────────────────────────────────────────────────────
+const TEMA_LABELS = {
+  intro:       'El régimen: qué es y por qué existe',
+  req:         'Quiénes pueden adherirse',
+  ing_pat:     'Ingresos y patrimonio',
+  declaracion: 'Cómo presentar la declaración',
+  efectos:     'Efectos, beneficios y prescripción',
+  disc:        'Discrepancia significativa y defensa',
+};
+
+// ── STATE ─────────────────────────────────────────────────────────────────────
+let allItems     = [];
+let filtered     = [];
+let activeIdx    = -1;
+let activeFilter = 'all';
+let searchQuery  = '';
+const openGroups = new Set();
+
+// ── UTILS ─────────────────────────────────────────────────────────────────────
+function esc(s) {
+  return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function normStr(s) {
+  return String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+}
+function highlight(label, query) {
+  if (!query) return esc(label);
+  const q = normStr(query);
+  const n = normStr(label);
+  const i = n.indexOf(q);
+  if (i < 0) return esc(label);
+  return esc(label.slice(0,i)) + '<mark>' + esc(label.slice(i, i+query.length)) + '</mark>' + esc(label.slice(i+query.length));
+}
+
+// ── ANSWER RENDERER ───────────────────────────────────────────────────────────
+function parseAnswer(entry) {
+  const ans = entry.answer || '';
+
+  if (entry._type === 'abc') {
+    return `<div class="arca-pregunta">Respuesta oficial ARCA</div>
+      <div class="arca-respuesta">${esc(entry.respuesta || '')}</div>
+      <div class="arca-footer">Fuente: ARCA · ABC Consultas Frecuentes cat. 567 · ID ${entry.abc_id || entry.id.replace('abc-','')}</div>`;
+  }
+
+  if (ans.startsWith('Fuente oficial:')) {
+    const fteM  = ans.match(/Fuente oficial:([\s\S]*?)(?=\n\nQué dijo:|$)/);
+    const litM  = ans.match(/Qué dijo:\n([\s\S]*?)(?=\n\nEn la práctica:|$)/);
+    const pracM = ans.match(/En la práctica:\n([\s\S]*?)(?=\n\nOpinión CP\.|$)/);
+    let html = '';
+    if (fteM)  html += `<div class="dni-source-line">${esc(fteM[1].trim())}</div>`;
+    if (litM)  html += `<div class="dni-quote">${esc(litM[1].trim())}</div>`;
+    if (pracM) html += `<div class="practica-block"><strong>En la práctica:</strong> ${esc(pracM[1].trim())}</div>`;
+    return html;
+  }
+
+  if (ans.startsWith('[DOCTRINA]')) {
+    const litM  = ans.match(/Posición doctrinaria:\n([\s\S]*?)(?=\n\nEn la práctica:|$)/);
+    const pracM = ans.match(/En la práctica:\n([\s\S]*?)$/);
+    let html = '';
+    if (litM)  html += `<div class="answer-section"><div class="answer-label" style="color:var(--c-doctrina)">Posición doctrinaria</div><div class="answer-text">${esc(litM[1].trim())}</div></div>`;
+    if (pracM) html += `<div class="answer-section"><div class="answer-label">En la práctica</div><div class="answer-text">${esc(pracM[1].trim())}</div></div>`;
+    html += `<div class="doctrina-disclaimer"><span class="doctrina-disclaimer-icon">⚖️</span><span>CP. MG. Julián Ruiz no se ha expedido ratificando o negando este criterio.</span></div>`;
+    return html;
+  }
+
+  const baseM = ans.match(/Base normativa:([\s\S]*?)(?=\n\nQué dice la norma:|$)/);
+  const litM  = ans.match(/Qué dice la norma:\n([\s\S]*?)(?=\n\nEn la práctica:|$)/);
+  const pracM = ans.match(/En la práctica:\n([\s\S]*?)$/);
+  let html = '';
+  if (baseM) html += `<div class="answer-section"><div class="answer-label">Base normativa</div><div class="answer-text">${esc(baseM[1].trim())}</div></div>`;
+  if (litM)  html += `<div class="answer-section"><div class="answer-label">Qué dice la norma</div><div class="answer-text">${esc(litM[1].trim())}</div></div>`;
+  if (pracM) html += `<div class="answer-section"><div class="answer-label">En la práctica</div><div class="answer-text">${esc(pracM[1].trim())}</div></div>`;
+  return html || `<div class="answer-text">${esc(ans)}</div>`;
+}
+
+const WA_SVG = `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>`;
+
+// ── FOOTER HTML (shown after each answer in right panel) ─────────────────────
+const CREATORS_HTML = `
+  <div class="answer-footer">
+    <div class="answer-footer-btns">
+      <a class="answer-wa-julian" href="https://wa.me/5491139475896?text=Hola%20Juli%C3%A1n%2C%20consulté%20en%20Inocencia%20Fiscal%20y%20quisiera%20asesorarme%20sobre%20el%20R%C3%A9gimen%20Simplificado%20de%20Ganancias." target="_blank" rel="noopener">
+        ${WA_SVG} WhatsApp
+      </a>
+      <button class="answer-cafecito-btn" onclick="toggleCafecito(this)" type="button">
+        ☕ Invitarme un café
+      </button>
+    </div>
+    <div class="answer-cafecito-tooltip">
+      <strong>☕ ¡Gracias por querer apoyar!</strong><br>
+      Este sitio es completamente gratuito. Tu colaboración ayuda a mantenerlo activo y seguir sumando contenido. Próximamente podrás invitarnos un café en <strong>cafecito.app</strong> — libre y voluntario.
+    </div>
+  </div>`;
+
+// ── BUILD ITEMS ───────────────────────────────────────────────────────────────
+function buildItems(entries) {
+  const items = [];
+  for (const entry of entries) {
+    for (let qi = 0; qi < (entry.questions || []).length; qi++) {
+      const q = entry.questions[qi];
+      items.push({ uid: entry.id+'__'+q.id, tema: entry.tema, fuente: entry.fuente, label: q.label, qIdx: qi, entry });
+    }
+  }
+  return items;
+}
+
+// ── APPLY FILTER ──────────────────────────────────────────────────────────────
+function applyFilter() {
+  const q = normStr(searchQuery);
+  filtered = allItems.filter(it => {
+    if (activeFilter !== 'all' && it.fuente !== activeFilter) return false;
+    if (q && !normStr(it.label).includes(q)) return false;
+    return true;
+  });
+  if (activeIdx >= 0) {
+    const prevUid = allItems[activeIdx]?.uid;
+    const newIdx  = filtered.findIndex(it => it.uid === prevUid);
+    activeIdx = newIdx >= 0 ? newIdx : (filtered.length ? 0 : -1);
+  } else if (filtered.length) {
+    activeIdx = 0;
+  }
+  renderSuggestions();
+  renderPanel();
+}
+
+// ── RENDER SUGGESTIONS ────────────────────────────────────────────────────────
+const TEMA_ORDER = ['intro','req','ing_pat','declaracion','efectos','disc'];
+const MAX_SUGGESTIONS = 60;
+
+function toggleGroup(temaKey) {
+  if (openGroups.has(temaKey)) openGroups.delete(temaKey);
+  else openGroups.add(temaKey);
+  renderSuggestions();
+}
+
+function renderSuggestions() {
+  const container = document.getElementById('sp-results');
+  document.getElementById('filter-count').textContent = `${filtered.length} preguntas`;
+
+  if (!filtered.length) {
+    container.innerHTML = `<div class="sp-no-results">Sin resultados. Probá otro término o quitá el filtro.</div>`;
+    return;
+  }
+
+  const shown = filtered.slice(0, MAX_SUGGESTIONS);
+  const searching = searchQuery.length > 0;
+  let html = '';
+  for (const temaKey of TEMA_ORDER) {
+    const items = shown.filter(it => it.tema === temaKey).sort((a,b) => a.qIdx - b.qIdx);
+    if (!items.length) continue;
+    const isOpen = searching || openGroups.has(temaKey);
+    const arrow  = isOpen ? '▾' : '▸';
+    html += `<div class="sp-group-header" onclick="toggleGroup('${temaKey}')">
+               <span>${esc(TEMA_LABELS[temaKey] || temaKey)}</span>
+               <span class="sp-group-arrow">${arrow}</span>
+             </div>`;
+    html += `<div class="sp-group-body${isOpen ? ' open' : ''}">`;
+    for (const it of items) {
+      const idx    = filtered.indexOf(it);
+      const active = idx === activeIdx ? ' active' : '';
+      html += `<div class="sp-item${active}" id="sp-${esc(it.uid)}" onclick="selectItem(${idx})">
+                 <span class="src-dot ${it.fuente}"></span>
+                 <span>${highlight(it.label, searchQuery)}</span>
+               </div>`;
+    }
+    html += `</div>`;
+  }
+  container.innerHTML = html;
+}
+
+// ── RENDER PANEL ──────────────────────────────────────────────────────────────
+function renderPanel() {
+  const panel = document.getElementById('main-panel');
+
+  if (activeIdx < 0 || !filtered.length) {
+    panel.innerHTML = `
+      <div class="empty-panel">
+        <div class="ep-icon">🔍</div>
+        <strong>Buscá tu consulta</strong>
+        <span>Escribí en el buscador o usá los filtros de fuente para explorar las 149 preguntas.</span>
+      </div>`;
+    return;
+  }
+
+  const it = filtered[activeIdx];
+  panel.innerHTML = `
+    <div class="q-card">
+      <div class="q-meta">
+        <span class="src-dot ${it.fuente}"></span>
+        <span class="q-tema">${esc(TEMA_LABELS[it.tema] || it.tema)}</span>
+      </div>
+      <div class="q-text">${esc(it.label)}</div>
+      <hr class="q-divider">
+      <div class="answer-block">${parseAnswer(it.entry)}</div>
+      ${CREATORS_HTML}
+    </div>`;
+}
+
+// ── SELECT ITEM ───────────────────────────────────────────────────────────────
+function selectItem(idx) {
+  activeIdx = idx;
+  const item = filtered[idx];
+  if (item) openGroups.add(item.tema);
+  document.querySelectorAll('.sp-item').forEach(el => el.classList.remove('active'));
+  const target = document.getElementById('sp-' + item?.uid);
+  if (target) { target.classList.add('active'); target.scrollIntoView({ block: 'nearest' }); }
+  renderPanel();
+  if (window.innerWidth <= 768) document.getElementById('main-panel').scrollIntoView({ behavior: 'smooth' });
+}
+
+// ── FILTER ────────────────────────────────────────────────────────────────────
+function setFilter(f, btn) {
+  activeFilter = f;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+  applyFilter();
+}
+
+// ── SEARCH ────────────────────────────────────────────────────────────────────
+document.getElementById('sp-input').addEventListener('input', e => {
+  searchQuery = e.target.value.trim();
+  applyFilter();
+});
+document.getElementById('sp-input').addEventListener('keydown', e => {
+  if (e.key === 'ArrowDown' && activeIdx < filtered.length - 1) { selectItem(activeIdx + 1); e.preventDefault(); }
+  if (e.key === 'ArrowUp'   && activeIdx > 0)                   { selectItem(activeIdx - 1); e.preventDefault(); }
+});
+
+// ── INIT ──────────────────────────────────────────────────────────────────────
+(async () => {
+  try {
+    // Para Netlify: carga desde JSON estático
+    // Para backend local: podés cambiar a '/api/knowledge-base'
+    const data = await fetch('/knowledge-base.json').then(r => r.json());
+    allItems = buildItems(data.entries);
+    filtered = [...allItems];
+    activeIdx = 0;
+    renderSuggestions();
+    renderPanel();
+    document.getElementById('sp-input').focus();
+  } catch {
+    document.getElementById('main-panel').innerHTML =
+      `<div class="empty-panel"><div class="ep-icon">⚠️</div><strong>Error al cargar</strong><span>No se pudo cargar la base de conocimiento.</span></div>`;
+  }
+})();
+
+// ── TERMS POPUP ───────────────────────────────────────────────────────────────
+(function () {
+  const STORAGE_KEY = 'sg_terms_v1';
+  const overlay = document.getElementById('sg-terms-overlay');
+  const btn = document.getElementById('sg-terms-accept-btn');
+
+  function showTerms() {
+    document.body.classList.add('sg-terms-open');
+    overlay.classList.add('active');
+    // Force reflow so the transition fires from opacity:0
+    overlay.getBoundingClientRect();
+    overlay.classList.add('visible');
+  }
+
+  function hideTerms() {
+    overlay.classList.add('fade-out');
+    overlay.classList.remove('visible');
+    overlay.addEventListener('transitionend', function handler() {
+      overlay.removeEventListener('transitionend', handler);
+      overlay.classList.remove('active', 'fade-out');
+      document.body.classList.remove('sg-terms-open');
+    });
+  }
+
+  btn.addEventListener('click', function () {
+    sessionStorage.setItem(STORAGE_KEY, '1');
+    hideTerms();
+  });
+
+  document.addEventListener('DOMContentLoaded', function () {
+    if (!sessionStorage.getItem(STORAGE_KEY)) {
+      showTerms();
+    }
+  });
+})();
+</script>
+
+<!-- ── FOOTER ── -->
+<footer id="site-footer">
+  <div class="footer-inner">
+    <div class="footer-links">
+      <a href="https://www.ryasa.us" target="_blank" rel="noopener" class="footer-link">RYASA TAX &amp; LEGAL ADVISORS</a>
+      <span class="footer-sep">·</span>
+      <a href="https://www.inspeccionarca.com" target="_blank" rel="noopener" class="footer-link">Inspecciones de ARCA</a>
+      <span class="footer-sep">·</span>
+      <a href="https://www.linkedin.com/in/cpjulianruiz" target="_blank" rel="noopener author" class="footer-link">CP. MG. Julián Ruiz</a>
+    </div>
+    <div class="footer-copy">
+      Inocencia Fiscal · Ley 27.799 Régimen Simplificado de Ganancias · <span id="footer-date"></span>
+    </div>
+    <div class="footer-powered">
+      Powered by <strong>JCF</strong>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const months = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+  const now = new Date();
+  document.getElementById('footer-date').textContent = months[now.getMonth()] + ' ' + now.getFullYear();
+})();
+</script>
+
+</body>
+</html>

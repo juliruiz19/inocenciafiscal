@@ -1,0 +1,1491 @@
+{
+  "temas": {
+    "intro": "El régimen: qué es y por qué existe",
+    "req": "Quiénes pueden adherirse",
+    "ing_pat": "Ingresos y patrimonio",
+    "declaracion": "Cómo presentar la declaración",
+    "efectos": "Efectos, beneficios y prescripción",
+    "disc": "Discrepancia significativa y defensa"
+  },
+  "entries": [
+    {
+      "id": "que_es",
+      "tema": "intro",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p001",
+          "label": "¿El régimen simplificado reduce la alícuota del Impuesto a las Ganancias que debo pagar?"
+        },
+        {
+          "id": "p002",
+          "label": "¿Qué ocurre con mis declaraciones juradas de Ganancias e IVA de años anteriores cuando presento y pago en término la declaración simplificada?"
+        }
+      ],
+      "answer": "Base normativa: Art. 38 a 42, Ley 27.799 — Cap. III Título II / Art. 2 y 6, Decreto 93/2026.\n\nQué dice la norma:\n\"La presentación y el pago en término del saldo de la declaración jurada precargada por ARCA... producen efecto liberatorio\" del Impuesto a las Ganancias del período fiscal base. Además, genera \"presunción de exactitud\" sin prueba en contrario sobre todas las DJ de Ganancias e IVA de períodos no prescriptos anteriores.\n\nEn la práctica:\nARCA completa su declaración jurada de Ganancias con la información que ya tiene (ingresos, deducciones). Usted la revisa, la ajusta si es necesario, la confirma y paga. A cambio recibe dos escudos: (1) ese año queda cerrado — ARCA no puede volver a cobrarle por él, y (2) todos los años anteriores no prescriptos también quedan protegidos de fiscalización retroactiva. El régimen no cambia la alícuota del impuesto; simplifica el trámite y otorga seguridad jurídica."
+    },
+    {
+      "id": "quienes_pueden",
+      "tema": "req",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p003",
+          "label": "¿Los cuatro requisitos de elegibilidad del régimen simplificado deben cumplirse todos simultáneamente o alcanza con cumplir la mayoría?"
+        },
+        {
+          "id": "p004",
+          "label": "¿El límite de $1.000 millones de ingresos y el de $10.000 millones de patrimonio se verifican solo en el año de adhesión o también en los dos años fiscales anteriores?"
+        }
+      ],
+      "answer": "Base normativa: Art. 38, Ley 27.799 / Art. 3, Decreto 93/2026 / Art. 4, RG ARCA 5820/2026.\n\nQué dice la norma:\nPueden adherirse las \"personas humanas y sucesiones indivisas\" residentes en el país que cumplan concurrentemente: (a) ingresos totales anuales hasta $1.000.000.000; (b) patrimonio total hasta $10.000.000.000; (c) no ser clasificados como grandes contribuyentes nacionales; (d) acreditar cumplimiento de obligaciones en los dos años fiscales anteriores. Además, la RG 5820 exige CUIT sin estado administrativo limitado y alta en Ganancias.\n\nEn la práctica:\nHay cuatro filtros que deben cumplirse todos al mismo tiempo. No alcanza con pasar tres de los cuatro. Los límites de ingresos y patrimonio se verifican no solo en el año de adhesión sino también en los dos años anteriores — es decir, tres años en total. Las sociedades (SRL, SA, SAS, etc.) quedan fuera sin excepción."
+    },
+    {
+      "id": "como_adherirse",
+      "tema": "req",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p005",
+          "label": "¿Qué nivel mínimo de Clave Fiscal se requiere para adherirse al régimen simplificado en el Sistema Registral de ARCA?"
+        },
+        {
+          "id": "p006",
+          "label": "¿Qué código de caracterización corresponde al régimen simplificado de la Ley 27.799 y qué datos incluye la constancia digital que emite ARCA?"
+        }
+      ],
+      "answer": "Base normativa: Art. 2, RG ARCA 5820/2026 / Art. 2, Decreto 93/2026.\n\nQué dice la norma:\n\"Sistema Registral\" en www.arca.gob.ar, con \"Clave Fiscal con nivel de seguridad 3 o superior\". El plazo corre \"desde el primer día hábil del período fiscal\" hasta el vencimiento general de presentación de la DJ. ARCA emite una constancia digital con: identificación, fecha de ejercicio y período fiscal. Código de caracterización: 639 – Ganancias Simplificado Ley 27799.\n\nEn la práctica:\nTodo se hace online, sin ir a ninguna dependencia. Necesita Clave Fiscal nivel 3 (si tiene nivel 2, debe elevarla en ARCA primero). El proceso: ingresar al Sistema Registral → seleccionar el régimen → declarar bajo juramento que cumple los parámetros → confirmar. Guarde la constancia digital: es su prueba de adhesión y las entidades financieras pueden consultarla."
+    },
+    {
+      "id": "efecto_liberatorio",
+      "tema": "intro",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p007",
+          "label": "¿Cuáles son las tres causas específicas que pueden romper el efecto liberatorio de la declaración jurada simplificada, según el Art. 39 de la Ley 27.799?"
+        },
+        {
+          "id": "p008",
+          "label": "¿Si la diferencia detectada por ARCA existe pero es pequeña, el efecto liberatorio se pierde igual o se mantiene?"
+        }
+      ],
+      "answer": "Base normativa: Art. 39, Ley 27.799 / Art. 8 y 9, Decreto 93/2026.\n\nQué dice la norma:\n\"La presentación y el pago en término del saldo de la declaración jurada precargada por ARCA... producen efecto liberatorio\" respecto del Impuesto a las Ganancias del período fiscal base, salvo que se verifique: omisión en la declaración de ingresos, cómputo de deducción improcedente, o utilización de facturas apócrifas — y que esas diferencias configuren una discrepancia significativa.\n\nEn la práctica:\nUna vez que presenta y paga en término, ese año queda cerrado para ARCA. No puede volver a determinar ni cobrar Ganancias por ese período. Pero tiene tres excepciones que pueden romper esa protección: que haya omitido ingresos, que haya deducido algo que no correspondía, o que haya usado facturas falsas — y que además la diferencia sea lo suficientemente grande (discrepancia significativa). Si la diferencia existe pero es pequeña, el efecto liberatorio se mantiene igual."
+    },
+    {
+      "id": "presuncion_exactitud",
+      "tema": "intro",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p009",
+          "label": "¿La presunción de exactitud cubre únicamente los períodos en que el contribuyente presentó declaración jurada, o también los períodos en que no existía obligación de presentarla?"
+        },
+        {
+          "id": "p010",
+          "label": "¿Qué debe demostrar ARCA antes de poder revisar libremente las declaraciones juradas de Ganancias e IVA de años anteriores de un contribuyente adherido al régimen simplificado?"
+        }
+      ],
+      "answer": "Base normativa: Art. 40, Ley 27.799 / Art. 13, Decreto 93/2026.\n\nQué dice la norma:\n\"La presunción de exactitud sin prueba en contrario\" aplica sobre \"las declaraciones juradas presentadas del Impuesto a las Ganancias y del IVA correspondientes a los períodos no prescriptos\", incluyendo períodos en que no existía obligación de presentar DJ. Solo se puede desvirtuar si ARCA detecta una discrepancia significativa en la DJ del período fiscal base.\n\nEn la práctica:\nUna vez que cumplió un período bajo el simplificado, ARCA ya no puede revisar libremente sus DJ de Ganancias e IVA de los años anteriores no prescriptos. Para hacerlo, primero tendría que encontrar una discrepancia significativa en su DJ actual. Es el beneficio más potente del régimen: le cierra la puerta a las fiscalizaciones retroactivas sin causa. Nótese que protege incluso años en que no presentó DJ."
+    },
+    {
+      "id": "discrepancia_significativa",
+      "tema": "disc",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p011",
+          "label": "¿El 15% que activa la discrepancia significativa se calcula sobre los ingresos del contribuyente o sobre el saldo del impuesto declarado?"
+        },
+        {
+          "id": "p012",
+          "label": "¿En el caso de facturas apócrifas existe un monto mínimo que deba estar involucrado para que se configure la discrepancia significativa?"
+        }
+      ],
+      "answer": "Base normativa: Art. 31, Ley 27.799 / Art. 2 y 11, Decreto 93/2026.\n\nQué dice la norma:\nSe configura discrepancia significativa cuando ARCA verifica: (a) \"incremento del saldo del impuesto a favor del organismo fiscal... por porcentaje no inferior al 15%\" respecto de lo declarado, O (b) diferencia entre el impuesto declarado y el determinado por ARCA que supere el importe vigente del Art. 1° del Régimen Penal Tributario (actualmente $100.000.000), O (c) uso de facturas apócrifas, \"con independencia del importe que arroje la impugnación\". La carga de la prueba recae \"exclusivamente sobre ARCA\".\n\nEn la práctica:\nSon tres umbrales alternativos: basta con que se cumpla uno. El 15% se calcula sobre el saldo del impuesto, no sobre los ingresos — un detalle importante que cambia mucho el resultado dependiendo del caso. El de $100M es un umbral fijo en pesos que se indexa por UVA desde 2027. El de facturas apócrifas no tiene umbral: cualquier monto activa la discrepancia. Si ARCA no puede demostrar ninguno de los tres, sus beneficios se mantienen."
+    },
+    {
+      "id": "calculo_15_porciento",
+      "tema": "disc",
+      "fuente": "julian",
+      "questions": [
+        {
+          "id": "p013",
+          "label": "¿Qué patología matemática se produce si se aplica la fórmula desagregada del 15% cuando la base declarada por el contribuyente tiende a cero?"
+        },
+        {
+          "id": "p014",
+          "label": "¿Sobre qué base integrada propone la Doctrina Ruiz calcular el umbral del 15% para evitar los tres absurdos matemáticos que genera la lectura desagregada de la norma?"
+        }
+      ],
+      "answer": "Base normativa: Art. 11 inciso a), Decreto 93/2026 / Art. 40 inciso i), Ley 27.799. Doctrina: CP. MG. Julián Ruiz, 'La irracionalidad del que mal interpreta' (R&ASA Advisors, Working Paper, 25/04/2026).\n\nQué dice la norma:\n\"Incremento del saldo del Impuesto a las Ganancias a favor del organismo fiscal o la reducción del quebranto impositivo declarado... por porcentaje no inferior al quince por ciento (15%)\" respecto de lo declarado.\n\nEn la práctica:\nLa norma admite una única interpretación matemáticamente válida (Doctrina Ruiz). La fórmula correcta mide el desplazamiento de la POSICIÓN FISCAL NETA, no componente por componente:\n\n  PD = Impuesto a pagar − Créditos y quebrantos  (posición declarada)\n  PA = Posición ajustada por ARCA\n  Discrepancia cuando: (PA − PD) / |PD| ≥ 15%\n\nLos tres supuestos de la norma son el mismo movimiento algebraico:\n— Mayor saldo a pagar → PD crece por aumento de obligación.\n— Reducción de quebranto → PD crece porque baja un componente que lo reducía.\n— Reducción de saldo a favor → PD crece porque baja un crédito compensatorio.\n\nLa lectura desagregada (|A−D|/D ≥ 15% aplicado a cada componente por separado) produce tres patologías inadmisibles: (1) si la base declarada tiende a cero, cualquier ajuste genera discrepancia infinita — el umbral desaparece; (2) si la base es exactamente cero, la fórmula es indeterminada — la norma no puede aplicarse; (3) si el ajuste cambia el signo (crédito a deuda), el resultado es siempre −200% sin importar el monto — la norma queda ciega a la escala económica. Una norma que produce absurdos no puede ser fuente de derecho."
+    },
+    {
+      "id": "saldo_favor_pequeno",
+      "tema": "disc",
+      "fuente": "julian",
+      "questions": [
+        {
+          "id": "p015",
+          "label": "¿Qué consecuencia tendría para un contribuyente con saldo a favor muy pequeño si ARCA aplicara la fórmula |A−D|/D al calcular la discrepancia del 15%?"
+        },
+        {
+          "id": "p016",
+          "label": "¿Cómo resuelve la Doctrina Ruiz el problema del umbral del 15% cuando la posición fiscal declarada es mínima o casi cero?"
+        }
+      ],
+      "answer": "Base normativa: Art. 40 inciso i), Ley 27.799 / Art. 11 inciso a), Decreto 93/2026. Doctrina Ruiz: 'La irracionalidad del que mal interpreta' (R&ASA Advisors, 25/04/2026).\n\nQué dice la norma:\nEl inciso i) exige que el ajuste supere el 15% \"respecto de lo declarado\". Si se aplica la fórmula |A−D|/D a una base D tendiendo a cero, el resultado tiende a infinito para cualquier ajuste finito k: Δ% = k/ε → +∞. Bajo esa lectura, el umbral desaparecería.\n\nEn la práctica:\nEsta es la patología más grave de la lectura literal desagregada: si usted declara un crédito o quebranto muy pequeño, cualquier ajuste mínimo de ARCA superaría el 15% con holgura infinita. El umbral se convertiría en una trampa automática para contribuyentes con posición fiscal pequeña.\n\nBajo la Doctrina Ruiz, esto no puede ocurrir porque la fórmula correcta es:\n  (PA − PD) / |PD| ≥ 15%\ndonde PD es la posición fiscal NETA (impuesto a pagar menos créditos y quebrantos). El 15% opera sobre esa base integrada, no sobre el componente aislado. Si ARCA intenta aplicar la lectura desagregada en este escenario, hay argumentos sólidos para impugnar el acto determinativo por producir consecuencias que la norma no pudo haber querido."
+    },
+    {
+      "id": "declaro_cero_impuesto",
+      "tema": "disc",
+      "fuente": "julian",
+      "questions": [
+        {
+          "id": "p017",
+          "label": "¿Qué resultado matemático produce la fórmula desagregada del 15% cuando el contribuyente declara exactamente cero de impuesto?"
+        },
+        {
+          "id": "p018",
+          "label": "¿Por qué la Doctrina Ruiz sostiene que declarar un resultado neutro en Ganancias no impide aplicar correctamente el umbral del 15%?"
+        }
+      ],
+      "answer": "Base normativa: Art. 40 inciso i), Ley 27.799. Doctrina Ruiz: 'La irracionalidad del que mal interpreta' (R&ASA Advisors, 25/04/2026).\n\nQué dice la norma:\nSi el contribuyente declara exactamente cero, la fórmula desagregada produce Δ% = A/0 = indeterminado. \"La causal no puede aplicarse ni descartarse. La norma produce incertidumbre absoluta precisamente en el caso más simple.\"\n\nEn la práctica:\nBajo la lectura desagregada, declarar exactamente cero de impuesto hace que la norma sea matemáticamente inaplicable: no hay forma de calcular el 15%. Esto no es una norma oscura que requiere interpretación, es una norma rota bajo esa lectura.\n\nLa Doctrina Ruiz resuelve el problema usando la posición fiscal neta (PD). Si PD = 0, el ajuste de ARCA siempre desplaza la posición en sentido desfavorable, y el porcentaje de desplazamiento se evalúa sobre esa base integrada. Este es un escenario poco frecuente en la práctica (Ganancias de personas humanas raramente resulta exactamente en cero), pero es un argumento técnico relevante si ARCA intenta determinar de oficio a un contribuyente con ese resultado declarado."
+    },
+    {
+      "id": "ajuste_cambia_signo",
+      "tema": "disc",
+      "fuente": "julian",
+      "questions": [
+        {
+          "id": "p019",
+          "label": "¿Cuál es el porcentaje que arroja la fórmula desagregada cuando el ajuste de ARCA convierte un saldo a favor en saldo a pagar, independientemente del monto involucrado?"
+        },
+        {
+          "id": "p020",
+          "label": "¿Por qué ese resultado fijo del −200% que produce la lectura desagregada demuestra que la norma queda ciega a la escala económica del ajuste?"
+        }
+      ],
+      "answer": "Base normativa: Art. 40 inciso i), Ley 27.799 / Art. 11 inciso a), Decreto 93/2026. Doctrina Ruiz: 'La irracionalidad del que mal interpreta' (R&ASA Advisors, 25/04/2026).\n\nQué dice la norma:\nCuando el ajuste convierte un saldo a favor (+x) en saldo a pagar (−x), la fórmula desagregada produce: Δ% = [(−x) − (+x)] / (+x) = −200%. \"Esta relación es invariante respecto del monto: produce exactamente 200% tanto si x vale 1 como si vale 1.000.000.\"\n\nEn la práctica:\nEste es el tercer absurdo de la lectura literal: si ARCA convierte su crédito en deuda, el porcentaje calculado por la fórmula desagregada siempre da −200%, sin importar si el monto es $100 o $10.000.000. La norma quedaría ciega a la escala económica, que es exactamente lo que el umbral cuantitativo del 15% pretende medir.\n\nBajo la Doctrina Ruiz, la discrepancia se calcula sobre la posición fiscal neta:\n  PD = +x (crédito declarado como posición neta favorable)\n  PA = −x (deuda ajustada)\n  (PA − PD) / |PD| = (−x − x) / x = −2  → 200%\n\nEn este caso extremo AMBAS lecturas dan 200%, pero la distinción importa para casos intermedios donde el ajuste no cambia el signo completamente. Si ARCA aplica la lectura desagregada en su perjuicio, la Doctrina Ruiz ofrece argumentos técnicos para impugnar."
+    },
+    {
+      "id": "arca_lectura_desagregada",
+      "tema": "disc",
+      "fuente": "julian",
+      "questions": [
+        {
+          "id": "p021",
+          "label": "¿Qué principio jurídico del derecho tributario impide que ARCA aplique una interpretación de la norma que produce consecuencias matemáticamente absurdas?"
+        },
+        {
+          "id": "p022",
+          "label": "¿Dentro de qué plazo y mediante qué vía procesal puede el contribuyente presentar los argumentos técnicos de la Doctrina Ruiz frente a un acto determinativo basado en la fórmula desagregada?"
+        }
+      ],
+      "answer": "Base normativa: Art. 40 inciso i), Ley 27.799. Principio de racionalidad del legislador (doctrina tributaria). Doctrina Ruiz: 'La irracionalidad del que mal interpreta' (R&ASA Advisors, 25/04/2026).\n\nQué dice la norma:\n\"El derecho tributario reposa en la presunción irrenunciable de la racionalidad del legislador. De esta presunción derivan dos corolarios: no se puede atribuirle imprevisión a aquel y no se puede atribuirle al intérprete la irracionalidad de aplicar una norma produciendo consecuencias que la norma no puede haber querido.\" \"Toda otra interpretación no es una alternativa: es una contradicción con la norma misma. Y como el absurdo no puede ser fuente de derecho, la matemática otorga una claridad meridiana al respecto.\"\n\nEn la práctica:\nSi ARCA determina una discrepancia significativa usando la fórmula desagregada (|A−D|/D ≥ 15% aplicada a cada componente por separado), existen argumentos técnicos sólidos para impugnar ese acto administrativo:\n\n1. La fórmula produce resultados matemáticamente absurdos (infinito, indeterminación, ceguera de escala) que el legislador no pudo haber querido.\n2. Asigna naturalezas matemáticas distintas (interés vs. descuento) a un único guarismo (15%), creando dos umbrales reales donde la ley escribió uno solo.\n3. El principio de racionalidad del legislador exige la interpretación que hace funcionar la norma de forma consistente: la fórmula sobre la posición fiscal neta.\n\nEstos argumentos se presentan en los descargos dentro de los 15 días hábiles posteriores a la notificación de exclusión, o en el recurso contra la determinación de oficio. Se recomienda acreditar la Doctrina Ruiz como respaldo técnico del argumento."
+    },
+    {
+      "id": "facturas_apocrifas",
+      "tema": "disc",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p023",
+          "label": "¿Hasta qué momento procesal puede el contribuyente presentar una rectificativa espontánea para que el uso de facturas apócrifas no configure discrepancia significativa?"
+        },
+        {
+          "id": "p024",
+          "label": "¿Qué recomendación práctica surge del régimen simplificado respecto de los proveedores antes de confirmar la declaración jurada, dado que cualquier monto de factura apócrifa activa la discrepancia?"
+        }
+      ],
+      "answer": "Base normativa: Art. 39, Ley 27.799 / Art. 10 y 11 inciso c), Decreto 93/2026.\n\nQué dice la norma:\n\"Utilización de facturas u otros documentos que resultaren apócrifos correspondientes al período fiscal base... con independencia del importe involucrado\" configura discrepancia significativa y rompe el efecto liberatorio. Para facturas apócrifas, la rectificativa espontánea no genera discrepancia solo si se presenta antes de la \"notificación del acto de determinación de oficio\" (Art. 17, Ley 11.683).\n\nEn la práctica:\nEs el caso más peligroso: no hay umbral de monto. Una sola factura apócrifa de cualquier valor activa la discrepancia, lo que habilita a ARCA a impugnar la DJ y fiscalizar todos los períodos no prescriptos. La única salida antes de que ARCA actúe es presentar una rectificativa espontánea antes de que le notifiquen la determinación de oficio — no antes de la orden de inspección, sino antes del acto determinativo (un plazo más largo). Se recomienda revisar el estado de todos los proveedores en el portal de ARCA antes de confirmar la DJ."
+    },
+    {
+      "id": "rectificativas",
+      "tema": "efectos",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p025",
+          "label": "¿Cuál es el plazo para presentar una rectificativa espontánea por un error común en ingresos o deducciones sin que la diferencia configure discrepancia significativa?"
+        },
+        {
+          "id": "p026",
+          "label": "¿El plazo para rectificar espontáneamente un error con facturas apócrifas es el mismo que para errores comunes, o es más extenso?"
+        }
+      ],
+      "answer": "Base normativa: Art. 12, Decreto 93/2026.\n\nQué dice la norma:\n\"No se considerará diferencia entre la declaración jurada original y la rectificativa espontánea presentada con anterioridad a la notificación de la orden de intervención\" de ARCA. Para facturas apócrifas, el plazo es más largo: la rectificativa no genera discrepancia si se presenta antes de la notificación del acto de determinación de oficio (Art. 17, Ley 11.683).\n\nEn la práctica:\nHay dos momentos críticos diferentes según el tipo de error: — Error común (ingresos, deducciones): rectifique antes de que ARCA le notifique la orden de inspección. Después de esa notificación, la diferencia puede configurar discrepancia. — Error con facturas apócrifas: tiene más tiempo — puede rectificar hasta antes de que ARCA le notifique formalmente la determinación de oficio. En ambos casos: cuanto antes rectifique, mejor. No espere a que ARCA la encuentre."
+    },
+    {
+      "id": "no_presento_no_pago",
+      "tema": "efectos",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p027",
+          "label": "¿Qué consecuencias tiene sobre el efecto liberatorio y la presunción de exactitud la falta de presentación o de pago en término de la declaración jurada simplificada?"
+        },
+        {
+          "id": "p028",
+          "label": "¿Desde cuándo comienzan a correr los intereses resarcitorios si no se paga el saldo de la declaración jurada simplificada en término?"
+        }
+      ],
+      "answer": "Base normativa: Art. 14, Decreto 93/2026 / Art. 38 y concordantes, Ley 11.683.\n\nQué dice la norma:\n\"La falta de presentación de la Declaración Jurada Simplificada o la falta de pago en término privarán al sujeto de los efectos\" de los artículos 39 y 40 de la Ley 27.799. ARCA ejercerá \"las facultades de verificación y fiscalización pertinentes\".\n\nEn la práctica:\nSi no presenta o no paga en término, pierde los dos beneficios clave: efecto liberatorio del período y presunción de exactitud sobre períodos anteriores. Es como si nunca hubiera estado en el régimen para ese año. Adicionalmente, aplican las consecuencias generales de la Ley 11.683: multa por no presentación (Art. 38), intereses resarcitorios diarios sobre el impuesto adeudado, y el riesgo de una fiscalización sin los escudos del régimen. Regularice cuanto antes: los intereses corren desde el vencimiento original."
+    },
+    {
+      "id": "plan_de_pago",
+      "tema": "efectos",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p029",
+          "label": "¿Adherirse a un plan de facilidades de pago de ARCA antes del vencimiento equivale a 'pago en término' a los efectos del efecto liberatorio?"
+        },
+        {
+          "id": "p030",
+          "label": "¿Qué se recomienda hacer para no perder el efecto liberatorio una vez adherido a un plan de facilidades, considerando que la norma no regula explícitamente el incumplimiento posterior del plan?"
+        }
+      ],
+      "answer": "Base normativa: Art. 8, Decreto 93/2026 / Art. 39, Ley 27.799.\n\nQué dice la norma:\n\"Pago en término\" se considera satisfecho cuando el saldo es \"cancelado totalmente o adherido a un plan de facilidades de pago de ARCA dentro del plazo de vencimiento de la obligación\".\n\nEn la práctica:\nAdherirse a un plan de pagos de ARCA antes del vencimiento cuenta como 'pago en término'. Eso significa que puede gozar del efecto liberatorio aunque no pague todo de una vez. Ahora bien, la norma no dice explícitamente qué pasa si luego cae del plan (por incumplir alguna cuota). Por analogía con el régimen general, si el plan caduca por incumplimiento, se consideraría que el pago no fue en término y se perdería el efecto liberatorio. Recomendación: si adhiere a un plan, cumpla todas las cuotas sin excepción."
+    },
+    {
+      "id": "nunca_presente_dj",
+      "tema": "efectos",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p031",
+          "label": "¿La presunción de exactitud protege también los períodos en que el contribuyente no tenía obligación legal de presentar declaración jurada de Ganancias?"
+        },
+        {
+          "id": "p032",
+          "label": "¿Puede ARCA usar como punto de partida de una fiscalización retrospectiva los años 'en blanco' de un contribuyente que cumplió el período actual bajo el régimen simplificado?"
+        }
+      ],
+      "answer": "Base normativa: Art. 13, Decreto 93/2026.\n\nQué dice la norma:\nLa presunción de exactitud aplica sobre las declaraciones juradas presentadas de Ganancias e IVA de períodos no prescriptos, \"incluyendo períodos en que no existía obligación de presentar tales declaraciones\".\n\nEn la práctica:\nEste es uno de los efectos más amplios del régimen y vale destacarlo: la presunción de exactitud cubre incluso los años en que usted no tuvo obligación de presentar DJ (porque estaba por debajo del mínimo no imponible, por ejemplo). ARCA no puede usar esos años 'en blanco' como punto de partida para una fiscalización retrospectiva, siempre que usted cumpla el período actual bajo el simplificado. Es una protección que va más allá de lo que uno esperaría intuitivamente."
+    },
+    {
+      "id": "exclusion",
+      "tema": "disc",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p033",
+          "label": "¿Cuántos días hábiles administrativos tiene el contribuyente para presentar descargos una vez notificada la posible exclusión del régimen simplificado?"
+        },
+        {
+          "id": "p034",
+          "label": "¿Qué obligaciones tributarias debe cumplir el contribuyente que resulte efectivamente excluido del régimen simplificado para el período observado?"
+        }
+      ],
+      "answer": "Base normativa: Art. 8, RG ARCA 5820/2026 / Art. 3 in fine, Decreto 93/2026.\n\nQué dice la norma:\nARCA notifica la posible exclusión en el Domicilio Fiscal Electrónico. El contribuyente tiene \"quince (15) días hábiles administrativos\" para presentar descargos mediante \"Presentaciones Digitales\" (RG 5.126). ARCA resuelve por acto administrativo. El excluido \"cumple las obligaciones correspondientes al régimen general\" para el período observado.\n\nEn la práctica:\nSi ARCA detecta que usted no cumple los requisitos, arranca un procedimiento formal: le notifica por Domicilio Fiscal Electrónico (revisar seguido), y usted tiene 15 días hábiles para presentar sus argumentos y documentación. No subestime ese plazo: es su única oportunidad antes de que la exclusión quede firme. Si la exclusión se confirma, ese período se liquida bajo el régimen general. Si la exclusión es luego anulada por un recurso exitoso, la presunción de exactitud se restablece íntegramente (Art. 16, Decreto 93/2026)."
+    },
+    {
+      "id": "resolucion_favorable",
+      "tema": "efectos",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p035",
+          "label": "¿Qué ocurre con la presunción de exactitud sobre los períodos fiscalizados si la determinación de oficio de ARCA es anulada por resolución favorable al contribuyente?"
+        },
+        {
+          "id": "p036",
+          "label": "¿Qué efecto retroactivo produce la anulación de la determinación de oficio respecto de la verificación o fiscalización que ARCA había iniciado?"
+        }
+      ],
+      "answer": "Base normativa: Art. 16, Decreto 93/2026.\n\nQué dice la norma:\n\"Si la resolución determinativa de oficio fuere anulada, revocada o dejada sin efecto por resolución administrativa o judicial favorable al contribuyente, se restablecerá íntegramente la presunción de exactitud de los períodos alcanzados\". \"Se considerará que nunca debió haberse habilitado la verificación o fiscalización, retrotrayendo todos los efectos\".\n\nEn la práctica:\nSi usted recurre y gana, la ley hace como si la fiscalización nunca hubiera existido. No solo se anulan los ajustes de impuesto: también se restablece la protección sobre todos los períodos que ARCA había querido revisar. Esto incentiva a resistir fiscalizaciones infundadas: ganar el recurso te devuelve el estado anterior completo, sin dejar ninguna 'mancha' en los períodos revisados."
+    },
+    {
+      "id": "prescripcion",
+      "tema": "efectos",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p037",
+          "label": "¿Cuáles son las dos condiciones que deben cumplirse simultáneamente para que el plazo de prescripción se reduzca de 5 a 3 años en el régimen simplificado?"
+        },
+        {
+          "id": "p038",
+          "label": "¿Qué instrumento normativo específico eliminó la Ley 27.799 que antes permitía a ARCA extender el plazo de prescripción 120 días hábiles cuando un período estaba próximo a prescribir?"
+        }
+      ],
+      "answer": "Base normativa: Art. 30 y 31, Ley 27.799 (reforma Art. 56, Ley 11.683).\n\nQué dice la norma:\nPrescripción para inscriptos: 5 años. Se reduce a 3 años si el contribuyente presentó su declaración en término \"sin que se verifique una discrepancia significativa\" (inciso a). Para no inscriptos: 10 años (no aplica reducción). Prescripción acción de repetición (para reclamar devoluciones): 5 años. La Ley 27.799 también derogó el mecanismo que permitía a ARCA extender el plazo 120 días hábiles para períodos próximos a prescribir.\n\nEn la práctica:\nEl régimen simplificado, combinado con el nuevo Art. 56, genera un efecto doble: la presunción de exactitud bloquea la fiscalización retroactiva, y encima el plazo de prescripción se acorta de 5 a 3 años. Pero los 3 años no son automáticos: requieren (1) DJ presentada y saldo pagado en término, y (2) ausencia de discrepancia significativa detectada por ARCA. Si ARCA encuentra una discrepancia, el plazo vuelve a 5 años. Esto aplica solo a personas inscriptas; si no está inscripto, el plazo es 10 años. Adicionalmente, la ley eliminó la herramienta que tenía el fisco para extender el plazo 120 días hábiles cuando un período estaba por prescribir — esa presión ya no existe."
+    },
+    {
+      "id": "convalidacion_transitoria",
+      "tema": "req",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p039",
+          "label": "¿La adhesión realizada bajo la RG 5.704 migra automáticamente al nuevo régimen de la Ley 27.799 o requiere un trámite activo de convalidación?"
+        },
+        {
+          "id": "p040",
+          "label": "¿Qué consecuencias genera la falta de convalidación antes del vencimiento general de la DJ del período fiscal 2025 para quienes se habían adherido bajo la RG 5.704?"
+        }
+      ],
+      "answer": "Base normativa: Art. 9, RG ARCA 5820/2026 / Art. 5, Decreto 93/2026.\n\nQué dice la norma:\nQuienes ejercieron la opción bajo la RG 5.704 para el período 2025 deben convalidar acreditando cumplimiento de los parámetros del Art. 38 Ley 27.799 y del Art. 4 de la RG 5820. Plazo: hasta el \"vencimiento general de la obligación de presentación de la declaración jurada del período fiscal 2025\". \"La falta de convalidación se tendrá por desistida la opción\".\n\nEn la práctica:\nSi usted se había adherido al régimen anterior (RG 5.704, que era el régimen previo), esa adhesión no migra automáticamente a la nueva normativa. Tiene que confirmar activamente que sigue cumpliendo los requisitos de la Ley 27.799. Si no convalida antes de que venza la DJ de 2025, queda como si nunca hubiera estado en el régimen para ese período — con todo lo que eso implica (pérdida de beneficios, obligación del régimen general)."
+    },
+    {
+      "id": "ratificacion_anual",
+      "tema": "req",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p041",
+          "label": "¿Con qué frecuencia debe el contribuyente ratificar su adhesión al régimen simplificado y qué ocurre si sus ingresos o patrimonio superan los límites y no solicita la baja voluntaria?"
+        },
+        {
+          "id": "p042",
+          "label": "¿La ratificación anual puede realizarse junto con la presentación de la declaración jurada del período anterior o únicamente hasta el vencimiento del período a ratificar?"
+        }
+      ],
+      "answer": "Base normativa: Art. 3, RG ARCA 5820/2026 / Art. 2, Decreto 93/2026.\n\nQué dice la norma:\nExiste \"obligación anual de ratificación de requisitos o solicitar baja\". La ratificación puede realizarse junto con la presentación de la DJ anterior o hasta el vencimiento general del período a ratificar. Debe confirmarse el cumplimiento de los parámetros del Art. 38 de la Ley 27.799.\n\nEn la práctica:\nLa adhesión no es permanente. Cada año hay que confirmar que sigue cumpliendo los tres requisitos (ingresos, patrimonio, no gran contribuyente). Si sus ingresos o patrimonio crecieron y ya no cumplen los límites, debe solicitar la baja voluntariamente — si ARCA lo detecta antes, puede excluirlo de oficio con consecuencias más graves. La ratificación se hace por el mismo Sistema Registral donde se adhirió."
+    },
+    {
+      "id": "desistimiento",
+      "tema": "req",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p043",
+          "label": "¿Qué acto concreto constituye desistimiento del régimen simplificado sin necesidad de trámite adicional, según el Art. 7 de la RG ARCA 5820/2026?"
+        },
+        {
+          "id": "p044",
+          "label": "¿El desistimiento de un período cancela la posibilidad de adherirse al régimen en períodos fiscales futuros?"
+        }
+      ],
+      "answer": "Base normativa: Art. 7, RG ARCA 5820/2026.\n\nQué dice la norma:\nEl desistimiento procede \"con anterioridad a la presentación de la declaración jurada del período\", con efecto respecto de ese período. \"La presentación de la declaración jurada bajo el régimen general constituye desistimiento sin necesidad de trámite adicional\".\n\nEn la práctica:\nSi decide no usar el simplificado para un período, no hace falta un trámite especial: simplemente presente su DJ bajo el régimen general y eso ya es el desistimiento. El desistimiento tiene efecto solo para ese período — no cancela adhesiones futuras. Importante: al desistir, ese período no genera ni efecto liberatorio ni presunción de exactitud. Evalúe bien antes de desistir, especialmente si tiene períodos anteriores que quiere proteger."
+    },
+    {
+      "id": "operaciones_financieras",
+      "tema": "ing_pat",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p045",
+          "label": "¿Qué medios de pago u operatoria son válidos para cumplir la exigencia de bancarización del régimen simplificado y cuál queda expresamente excluido?"
+        },
+        {
+          "id": "p046",
+          "label": "¿Las criptomonedas son válidas como medio bancarizado bajo el régimen simplificado y, de ser así, qué requisito específico debe cumplir el exchange utilizado?"
+        }
+      ],
+      "answer": "Base normativa: Art. 4, Decreto 93/2026 / Art. 10, RG ARCA 5820/2026.\n\nQué dice la norma:\nLos adherentes \"deben canalizar las operaciones utilizando medios autorizados por el BCRA y/o la CNV\". Se considera cumplida la exigencia cuando la utilización ocurra en origen o destino. Son válidos: cuenta bancaria, cuenta comitente, billetera virtual, cuenta en PSAV inscripto ante la CNV. \"No se considera incorporación cuando el receptor percibe en efectivo u otros medios no comprendidos en el sistema financiero\".\n\nEn la práctica:\nSer adherente al régimen implica un compromiso de bancarización: sus operaciones deben poder rastrearse en el sistema financiero formal. Las criptomonedas son válidas solo si el exchange (PSAV) está inscripto ante la CNV — los exchanges no regulados no cuentan. El efectivo no cumple el requisito. Esto no es solo una formalidad: si ARCA detecta operaciones en efectivo no justificadas, puede usarlas como indicio de ingresos omitidos, lo que rompería el efecto liberatorio."
+    },
+    {
+      "id": "criptomonedas",
+      "tema": "ing_pat",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p047",
+          "label": "¿Qué tipo de entidad debe ser el exchange de criptomonedas para que las operaciones realizadas en él se consideren incorporadas al sistema financiero bajo el régimen simplificado?"
+        },
+        {
+          "id": "p048",
+          "label": "¿Las operaciones en exchanges internacionales no regulados en Argentina cuentan como bancarizadas a los efectos del régimen simplificado de la Ley 27.799?"
+        }
+      ],
+      "answer": "Base normativa: Art. 10, RG ARCA 5820/2026.\n\nQué dice la norma:\nSe consideran fondos incorporados al sistema financiero cuando están en \"cuenta registrada en un Proveedor de Servicios de Activos Virtuales (PSAV) inscripto ante la Comisión Nacional de Valores\". Aplica tanto en origen como en destino de la operación.\n\nEn la práctica:\nLas criptomonedas son válidas, pero con un requisito específico: el exchange o billetera donde opera debe estar inscripto como PSAV ante la CNV. Puede verificar la lista de PSAVs habilitados en el sitio de la CNV. Si opera en exchanges internacionales no regulados en Argentina, esas operaciones no cuentan como bancarizadas bajo esta norma. Desde el punto de vista práctico, conviene mantener sus operaciones en criptomonedas en plataformas locales reguladas si quiere cumplir este requisito."
+    },
+    {
+      "id": "constancia_adhesion",
+      "tema": "req",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p049",
+          "label": "¿Para qué sirve la constancia de adhesión al régimen simplificado ante las entidades financieras y qué indica su ausencia en el sistema de consultas?"
+        },
+        {
+          "id": "p050",
+          "label": "¿Las entidades financieras pueden verificar de manera autónoma si un contribuyente está adherido al régimen simplificado y qué efecto tiene esa condición en su perfil bancario?"
+        }
+      ],
+      "answer": "Base normativa: Art. 5 y 6, RG ARCA 5820/2026 / Art. 5, Decreto 93/2026.\n\nQué dice la norma:\nLa constancia de adhesión \"constituye instrumento probatorio\" conforme RG 1.817. Es \"considerada antecedente favorable en la identificación y monitoreo de operaciones bancarias\". Las entidades financieras y \"otros obligados a comprobar la situación fiscal\" pueden consultar la vigencia y condición mediante el procedimiento de la RG 1.817. La ausencia de caracterización indica: no adherencia, desistimiento o exclusión.\n\nEn la práctica:\nLa constancia tiene dos usos prácticos: (1) Es su prueba ante ARCA y ante terceros de que está en el régimen. (2) Los bancos pueden (y en muchos casos deben) verificar su situación fiscal: estar adherido al simplificado aparece como un antecedente favorable en el perfil de riesgo que les hace el banco. Guarde siempre la última constancia. Si un banco le pide justificar movimientos, presentarla puede evitar complicaciones."
+    },
+    {
+      "id": "nuevo_periodo_base",
+      "tema": "declaracion",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p051",
+          "label": "¿Qué condición impide que el período anterior adquiera la protección de la presunción de exactitud cuando el contribuyente ratifica su adhesión y genera un nuevo período fiscal base?"
+        },
+        {
+          "id": "p052",
+          "label": "¿Cómo se construye la cadena de protección del régimen simplificado para un contribuyente que ratifica y cumple durante tres años consecutivos?"
+        }
+      ],
+      "answer": "Base normativa: Art. 15, Decreto 93/2026.\n\nQué dice la norma:\n\"Cuando el contribuyente manifieste su voluntad de permanecer en el régimen, el nuevo período de presentación de la declaración y pago constituirá el nuevo período fiscal base\". \"El período anterior adquirirá la condición de período con presunción de exactitud\" conforme Art. 40 de la Ley 27.799, salvo que ARCA ya hubiera notificado una orden de intervención sobre ese período.\n\nEn la práctica:\nEl régimen genera una cadena de protección que crece año a año. Cada vez que ratifica y cumple un nuevo período, el período anterior pasa a estar protegido por la presunción de exactitud. Después de tres años en el régimen, tiene tres años protegidos más el actual como base. La única excepción es si ARCA ya inició una fiscalización sobre alguno de esos períodos antes de que usted ratifique — en ese caso el escudo no se extiende a ese período."
+    },
+    {
+      "id": "como_calcula_impuesto",
+      "tema": "declaracion",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p053",
+          "label": "¿Qué elementos considera ARCA para precargar la declaración jurada simplificada y cuáles quedan expresamente excluidos de ese proceso según el Art. 6 del Decreto 93/2026?"
+        },
+        {
+          "id": "p054",
+          "label": "¿El régimen simplificado modifica la alícuota progresiva del Impuesto a las Ganancias aplicable a personas humanas o solo cambia la modalidad de confección de la declaración?"
+        }
+      ],
+      "answer": "Base normativa: Art. 6, Decreto 93/2026.\n\nQué dice la norma:\nLa modalidad simplificada \"consistirá en una declaración jurada precargada por ARCA a partir de la información disponible, que el contribuyente podrá modificar, confirmar y presentar\". Considera exclusivamente: \"ingresos brutos del período (fuente argentina y extranjera según Ley de Ganancias) y deducciones computables según norma legal y reglamentación\".\n\nEn la práctica:\nEl régimen simplifica el proceso, no la alícuota. El impuesto se sigue calculando con las tasas progresivas de la Ley de Ganancias (escala del Art. 94 para personas humanas: hasta 35%). Lo que cambia es que ARCA ya cargó los datos — usted los revisa y corrige si hay errores. Las deducciones personales (mínimo no imponible, deducción especial, cargas de familia) siguen aplicando. Si ARCA precargó algo incorrecto, modifíquelo antes de confirmar: es su responsabilidad verificar lo que confirma."
+    },
+    {
+      "id": "arca_precargo_mal",
+      "tema": "declaracion",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p055",
+          "label": "¿Quién asume la responsabilidad por el contenido de la declaración jurada simplificada una vez que el contribuyente la confirma, aun cuando los datos originalmente los precargó ARCA?"
+        },
+        {
+          "id": "p056",
+          "label": "¿Qué debe hacer el contribuyente si detecta que ARCA precargó un ingreso de tercero incorrecto o una deducción mal calculada antes de confirmar la declaración?"
+        }
+      ],
+      "answer": "Base normativa: Art. 6, Decreto 93/2026.\n\nQué dice la norma:\nLa declaración jurada precargada es aquella que ARCA carga \"a partir de la información disponible\" y que \"el contribuyente podrá modificar, confirmar y presentar\". El contribuyente es quien confirma y presenta — asumiendo responsabilidad por el contenido.\n\nEn la práctica:\nSi ARCA precargó datos incorrectos (un ingreso que no es suyo, una deducción mal calculada), tiene que modificarlos antes de confirmar. Al confirmar la DJ, usted declara bajo juramento que es correcta — si hay un error y lo confirma igual, ese error es suyo, no de ARCA. Si el error está a favor de ARCA (más impuesto del que corresponde), también debe corregirlo: no confirme nada incorrecto, ni siquiera si le perjudica poco. Revise la precarga con cuidado especialmente los ingresos registrados por terceros (empleadores, plataformas, bancos)."
+    },
+    {
+      "id": "grandes_contribuyentes",
+      "tema": "req",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p057",
+          "label": "¿Si un contribuyente fue clasificado como gran contribuyente nacional hace dos años y actualmente ya no lo es, puede adherirse al régimen simplificado en el período actual?"
+        },
+        {
+          "id": "p058",
+          "label": "¿La condición de gran contribuyente se verifica únicamente en el año de adhesión o también en los dos ejercicios fiscales anteriores?"
+        }
+      ],
+      "answer": "Base normativa: Art. 38 inciso c), Ley 27.799 / Art. 4 inciso b), RG ARCA 5820/2026.\n\nQué dice la norma:\nQuedan excluidos quienes estén comprendidos en la \"Subdirección General de Operaciones Impositivas de Grandes Contribuyentes Nacionales\" conforme los criterios de la RG 5.670. Esta condición se verifica en el período de adhesión y en los dos años fiscales anteriores.\n\nEn la práctica:\nLa categoría de 'gran contribuyente' la define ARCA, no el contribuyente. Puede verificar si está categorizado así ingresando a ARCA con clave fiscal. La exclusión aplica si estuvo categorizado como gran contribuyente en cualquiera de los últimos tres años, no solo en el actual. Si era gran contribuyente hace dos años y luego dejó de serlo, todavía tiene que esperar que pasen los tres años de verificación para poder adherirse."
+    },
+    {
+      "id": "sociedades",
+      "tema": "req",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p059",
+          "label": "¿Una SRL, SA o sociedad de hecho puede adherirse al régimen simplificado de la Ley 27.799 en lugar de tributar Ganancias bajo el régimen general?"
+        },
+        {
+          "id": "p060",
+          "label": "¿El socio de una SRL puede adherirse al régimen simplificado a título personal mientras la sociedad continúa tributando bajo el régimen general?"
+        }
+      ],
+      "answer": "Base normativa: Art. 38, Ley 27.799 / Art. 1, Decreto 93/2026.\n\nQué dice la norma:\nEl régimen aplica únicamente a \"personas humanas y sucesiones indivisas\" residentes, definidas conforme al Capítulo I del Título VIII de la Ley de Ganancias (texto ordenado 2019).\n\nEn la práctica:\nLas sociedades de cualquier tipo — SRL, SA, SAS, sociedad de hecho, UTE — están completamente excluidas. Deben tributar con tasa del 35% bajo el régimen general. Si usted es dueño de una SRL y también trabaja como persona física independiente, puede adherirse en su carácter personal, pero la SRL no puede. Son dos contribuyentes distintos ante ARCA."
+    },
+    {
+      "id": "ingresos_limite",
+      "tema": "ing_pat",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p061",
+          "label": "¿Los reembolsos de capital están incluidos o excluidos del cómputo del límite de $1.000 millones de ingresos para acceder al régimen simplificado?"
+        },
+        {
+          "id": "p062",
+          "label": "¿A partir de qué año empiezan a indexarse por UVA los $1.000 millones de límite de ingresos y qué significa eso para la elegibilidad en 2025 y 2026?"
+        }
+      ],
+      "answer": "Base normativa: Art. 38 inciso a), Ley 27.799 / Art. 3, Decreto 93/2026 / Art. 43, Ley 27.799.\n\nQué dice la norma:\nIngresos totales anuales de hasta \"$1.000.000.000\", verificados en el período \"1° de enero al 31 de diciembre del año inmediato anterior\" y \"los dos años fiscales inmediatos anteriores\". \"Se considerarán todas las ganancias, beneficios y/o entradas de fondos propios\", excluyendo reembolsos de capital. Desde 2027 el monto se actualiza por variación del índice UVA.\n\nEn la práctica:\nEl límite de $1.000M se verifica en los tres años anteriores al de adhesión. Si en alguno de esos tres años sus ingresos superaron ese monto, no califica. Los ingresos incluyen todo: honorarios, alquileres, dividendos, ingresos del exterior, ganancias de inversiones — no solo facturación comercial. El monto se ajusta por UVA recién desde 2027, así que en 2025 y 2026 el límite nominal sigue siendo $1.000M."
+    },
+    {
+      "id": "patrimonio_limite",
+      "tema": "ing_pat",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p063",
+          "label": "¿Con qué criterio de valuación se mide el patrimonio a los efectos del límite de $10.000 millones del régimen simplificado?"
+        },
+        {
+          "id": "p064",
+          "label": "¿La adhesión al Régimen de Ingreso Especial de Bienes Personales (REIBP) dispensa al contribuyente de cumplir el límite de patrimonio de $10.000 millones para el régimen simplificado?"
+        }
+      ],
+      "answer": "Base normativa: Art. 38 inciso b), Ley 27.799 / Art. 3, Decreto 93/2026.\n\nQué dice la norma:\nPatrimonio total hasta \"$10.000.000.000\" al 31 de diciembre del año anterior y de los dos años anteriores. Se valúa conforme al Título VI de la Ley 23.966 (bienes personales, texto ordenado 1997). \"Con independencia de la condición del sujeto como contribuyente del Impuesto sobre los Bienes Personales o de su adhesión al Régimen de Ingreso Especial (REIBP)\".\n\nEn la práctica:\nEl patrimonio se calcula con las mismas reglas de valuación de Bienes Personales: inmuebles al valor fiscal, automotores a tabla, acciones a valor patrimonial proporcional, etc. Lo relevante es que si usted adhirió al blanqueo (REIBP), eso no cambia nada aquí: igual tiene que cumplir el límite de $10.000M de patrimonio. Si sus bienes valen más que eso en alguno de los tres años, queda excluido. Desde 2027 este monto también se indexa por UVA."
+    },
+    {
+      "id": "ingresos_exterior",
+      "tema": "ing_pat",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p065",
+          "label": "¿Los ingresos de fuente extranjera se incluyen en el límite de $1.000 millones para verificar la elegibilidad al régimen simplificado?"
+        },
+        {
+          "id": "p066",
+          "label": "¿ARCA precarga automáticamente los ingresos del exterior en la declaración jurada simplificada o el contribuyente debe agregarlos manualmente antes de confirmar?"
+        }
+      ],
+      "answer": "Base normativa: Art. 6, Decreto 93/2026 / Art. 3, Decreto 93/2026.\n\nQué dice la norma:\nLa declaración simplificada considera \"ingresos brutos del período, tanto de fuente argentina como extranjera, conforme la Ley de Ganancias\". Para verificar el límite de ingresos del Art. 38, se consideran \"todas las ganancias, beneficios y/o entradas de fondos propios\".\n\nEn la práctica:\nLos ingresos del exterior entran en la DJ simplificada como cualquier otro ingreso. También cuentan para el cálculo del límite de $1.000M. Si trabaja como freelancer para empresas extranjeras, esos cobros en dólares se convierten a pesos (al tipo de cambio que corresponda según la LIG) y se suman al resto de sus ingresos. Los ingresos del exterior NO son precargados automáticamente por ARCA: si tiene rentas extranjeras, debe agregarlas manualmente antes de confirmar."
+    },
+    {
+      "id": "relacion_con_iva",
+      "tema": "declaracion",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p067",
+          "label": "¿El beneficio de la presunción de exactitud del régimen simplificado de Ganancias se extiende también a las declaraciones juradas de IVA de períodos anteriores?"
+        },
+        {
+          "id": "p068",
+          "label": "¿Adherirse al régimen simplificado de Ganancias elimina la obligación de presentar mensualmente las declaraciones juradas de IVA?"
+        }
+      ],
+      "answer": "Base normativa: Art. 13, Decreto 93/2026 / Art. 41, Ley 27.799.\n\nQué dice la norma:\nLa presunción de exactitud alcanza \"las declaraciones juradas presentadas del Impuesto a las Ganancias y del Impuesto al Valor Agregado correspondientes a los períodos no prescriptos\". Adicionalmente, Art. 41 excluye la aplicación del inciso f) del Art. 18 de Ley 11.683 al evaluar discrepancia en Ganancias e IVA.\n\nEn la práctica:\nEl beneficio del régimen simplificado se extiende también al IVA: si usted cumple un período bajo el simplificado de Ganancias, ARCA tampoco puede revisar libremente sus DJ de IVA de períodos anteriores. La protección del IVA es consecuencia de cumplir con Ganancias, no requiere nada extra. Eso sí: el régimen no simplifica la presentación mensual del IVA, que sigue siendo mensual bajo el régimen general."
+    },
+    {
+      "id": "cumplimiento_previo",
+      "tema": "req",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p069",
+          "label": "¿Cuántos años fiscales de cumplimiento de obligaciones deben acreditarse hacia atrás para poder adherirse al régimen simplificado?"
+        },
+        {
+          "id": "p070",
+          "label": "¿La norma especifica con precisión qué nivel de incumplimiento anterior descalifica al contribuyente o existe una zona gris que conviene regularizar preventivamente?"
+        }
+      ],
+      "answer": "Base normativa: Art. 38, Ley 27.799.\n\nQué dice la norma:\nSe requiere \"acreditar el cumplimiento de las obligaciones fiscales durante los dos años fiscales anteriores\" al ejercicio de la opción.\n\nEn la práctica:\nSi tiene deudas con ARCA de los dos años anteriores, no puede adherirse. La norma no especifica exactamente qué nivel de incumplimiento descalifica (¿basta con una multa no pagada? ¿requiere deuda de impuesto principal?), por lo que ante cualquier duda conviene regularizar todo antes de intentar adherirse. Un contador puede evaluar si su historial califica o si necesita regularización previa."
+    },
+    {
+      "id": "cuando_presentar",
+      "tema": "declaracion",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p071",
+          "label": "¿Desde qué fecha hasta qué fecha puede un contribuyente adherirse y presentar la declaración jurada simplificada para un período fiscal determinado?"
+        },
+        {
+          "id": "p072",
+          "label": "¿Quién fija los vencimientos generales para la presentación de la declaración simplificada y cómo suelen escalonarse en la práctica?"
+        }
+      ],
+      "answer": "Base normativa: Art. 2, RG ARCA 5820/2026.\n\nQué dice la norma:\nEl plazo de adhesión y presentación corre \"desde el primer día hábil del período fiscal hasta el vencimiento general de presentación\" de la DJ de Ganancias. Los vencimientos generales los fija ARCA anualmente en el cronograma impositivo.\n\nEn la práctica:\nLos vencimientos se escalonan por terminación de CUIT, habitualmente en junio-julio del año siguiente al período fiscal. Por ejemplo, para el período fiscal 2025, los vencimientos caerán en 2026. Le recomendamos verificar las fechas exactas en www.arca.gob.ar ya que varían cada año. Adhiérase y presente con tiempo: si llega al último día y tiene un problema técnico, no tendrá margen para resolverlo."
+    },
+    {
+      "id": "actualizacion_montos",
+      "tema": "declaracion",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p073",
+          "label": "¿Los límites de $1.000 millones de ingresos y $10.000 millones de patrimonio se ajustan por UVA desde la entrada en vigor de la Ley 27.799 o recién a partir de una fecha posterior?"
+        },
+        {
+          "id": "p074",
+          "label": "¿En qué momento se toma el monto vigente de los umbrales del régimen para determinar si se configura un delito penal tributario: al momento de comisión o al momento en que ARCA detecta el incumplimiento?"
+        }
+      ],
+      "answer": "Base normativa: Art. 43, Ley 27.799.\n\nQué dice la norma:\n\"Los importes establecidos en la presente ley se ajustarán anualmente a partir del 1° de enero de 2027, por la variación del índice UVA correspondiente al período enero-diciembre del año anterior\". Para la configuración de delitos penales tributarios, \"se considera el importe vigente al momento de comisión\" (fecha de vencimiento de la DJ). Para cancelación de sanciones: \"importe del momento de pago\".\n\nEn la práctica:\nLos límites de $1.000M (ingresos) y $10.000M (patrimonio) son nominales hasta fin de 2026. Recién desde enero 2027 empiezan a ajustarse por UVA. Esto significa que con la inflación, en términos reales los límites se reducen hasta que arranque la indexación. Para las multas y sanciones hay una distinción importante: el momento que cuenta para los delitos penales es cuando vencía la DJ, no cuando ARCA detecta el problema."
+    },
+    {
+      "id": "monotributo",
+      "tema": "req",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p075",
+          "label": "¿Un contribuyente inscripto en el monotributo que también percibe alquileres e ingresos de inversiones puede adherirse al régimen simplificado de Ganancias por esas rentas?"
+        },
+        {
+          "id": "p076",
+          "label": "¿Qué condición de inscripción previa exige la RG ARCA 5820/2026 para poder adherirse al régimen simplificado, y por qué el monotributo puro no satisface ese requisito respecto de su actividad principal?"
+        }
+      ],
+      "answer": "Base normativa: Art. 38, Ley 27.799 / Art. 4 inciso c), RG ARCA 5820/2026.\n\nQué dice la norma:\nPara adherirse se requiere estar \"registrado con alta en el Impuesto a las Ganancias\". El monotributo es un régimen sustitutivo que reemplaza Ganancias e IVA mediante una cuota fija mensual (Ley 24.977).\n\nEn la práctica:\nLa clave es la FUENTE DEL INGRESO:\n— Actividad dentro del Monotributo: cubierta por la cuota mensual (sustitutiva de Ganancias e IVA). No puede usarse el simplificado para esa renta.\n— Ingresos de fuente distinta (alquileres, dividendos, inversiones, renta del exterior que no integra el monotributo): si el contribuyente está inscripto en Ganancias por esas rentas, puede adherirse al simplificado para ese tramo.\n\nSi está evaluando excluirse del Monotributo para migrar al régimen general + simplificado, el análisis involucra IVA, aportes previsionales y la carga total. Consulte con un profesional antes de tomar esa decisión."
+    },
+    {
+      "id": "iibb_provincial",
+      "tema": "declaracion",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p077",
+          "label": "¿El efecto liberatorio y la presunción de exactitud de la Ley 27.799 se extienden al Impuesto sobre los Ingresos Brutos de las provincias?"
+        },
+        {
+          "id": "p078",
+          "label": "¿Puede la provincia donde un contribuyente ejerce su actividad determinar de oficio una deuda de IIBB por incremento patrimonial no justificado, aunque ese mismo incremento esté cubierto por el tapón fiscal federal?"
+        }
+      ],
+      "answer": "Base normativa: Art. 39 y 40, Ley 27.799 — alcance exclusivamente federal. Doctrina: investigación comparada de códigos fiscales provinciales — fuente: estudios de EY Argentina, Bruchou & Funes de Rioja y análisis de tributaristas en el Foro de Actualidad Tributaria (Austral, marzo 2026). Nivel 4 — doctrina: no surge de la letra de la norma nacional sino de su contraste con el régimen tributario provincial.\n\nQué dice la norma:\nLa Ley 27.799 produce efecto liberatorio y presunción de exactitud \"respecto del Impuesto a las Ganancias\" (Art. 39) y sobre las \"declaraciones juradas del Impuesto a las Ganancias y del IVA\" (Art. 40). Ningún artículo de la ley ni del Decreto 93/2026 menciona el Impuesto sobre los Ingresos Brutos ni los Códigos Fiscales provinciales.\n\nEn la práctica:\nEl tapón fiscal de la Ley 27.799 es exclusivamente NACIONAL. Cubre Ganancias e IVA federal. No se extiende a los siguientes ámbitos:\n\n1. INGRESOS BRUTOS PROVINCIALES: las 23 provincias y CABA tienen sus propios Códigos Fiscales. La mayoría establece que los incrementos patrimoniales no justificados (IPNJ) se presumen como ventas omitidas. Un ajuste por IPNJ en Ganancias e IVA — aunque sea absorbido por el tapón federal — puede disparar una determinación de oficio de IIBB en la provincia donde se ejerce la actividad.\n\n2. BIENES PERSONALES: el régimen simplificado de Ganancias no cubre automáticamente las declaraciones juradas de Bienes Personales. Son presentaciones separadas.\n\n3. TASAS MUNICIPALES: similar exposición a nivel municipal en actividades económicas.\n\n4. UIF / ANTILAVADO: el régimen fiscal no exime de obligaciones de reporte ante la Unidad de Información Financiera para operaciones de alto monto.\n\nCONCLUSIÓN PRÁCTICA: adherirse al simplificado cierra la puerta federal, pero no sella las ventanas provinciales. Un contribuyente con exposición en IIBB necesita un análisis separado de su situación provincial antes de asumir que el simplificado lo protege de todo. Este es un punto que muchos asesores omiten y que puede generar contingencias significativas."
+    },
+    {
+      "id": "cuando_no_conviene",
+      "tema": "ing_pat",
+      "fuente": "julian",
+      "questions": [
+        {
+          "id": "p079",
+          "label": "¿En qué escenarios concretos el régimen simplificado puede resultar perjudicial para un contribuyente con saldo a favor importante por retenciones acumuladas o con muchas deducciones especiales no capturadas por ARCA?"
+        },
+        {
+          "id": "p080",
+          "label": "¿Para un empleado en relación de dependencia sin activos informales ni otras rentas, el beneficio del régimen simplificado justifica la complejidad de la ratificación anual y la exigencia de bancarización?"
+        }
+      ],
+      "answer": "Base normativa: No existe norma que lo prohíba — este es un análisis de conveniencia. Doctrina: síntesis de análisis de EY Argentina, tributaristas especializados y el panel del Foro de Actualidad Tributaria (Austral, marzo 2026). Nivel 4 — doctrina estratégica: la respuesta correcta depende de la situación particular de cada contribuyente y no puede generalizarse.\n\nQué dice la norma:\nLa ley no establece que adherirse sea siempre ventajoso. El Art. 7 del Decreto 93/2026 reconoce el desistimiento voluntario, lo que implica que el legislador contempló que puede no convenir. \"El contribuyente que ejerció la opción puede desistir de ella antes de la presentación de la DJ del período.\" La adhesión no es irreversible, pero sus consecuencias requieren análisis previo.\n\nEn la práctica:\nEl régimen simplificado NO conviene en los siguientes escenarios:\n\n1. SALDO A FAVOR IMPORTANTE: si tenés retenciones acumuladas significativas y esperás recuperar un saldo a favor de Ganancias, el sistema precargado puede no capturar todas tus deducciones y generar un impuesto a pagar mayor al que corresponde por el régimen general.\n\n2. DEDUCCIONES ESPECIALES NO CAPTURADAS: honorarios médicos, intereses hipotecarios, donaciones, gastos de sepelio. ARCA precarga lo que tiene en sus sistemas; lo que no está digitalmente registrado no aparece.\n\n3. SITUACIÓN PATRIMONIAL LIMPIA: para un contribuyente con todo declarado, sin activos informales, sin exposición retroactiva — el 'tapón fiscal' no aporta valor porque no hay contingencia que tapar. El costo de oportunidad (analizar ambos regímenes, ratificar anualmente, cumplir con bancarización) puede superar el beneficio.\n\n4. PÉRDIDAS ACUMULADAS DE EJERCICIOS ANTERIORES: en el régimen general podés compensar quebrantos de años anteriores. El simplificado puede no reflejar correctamente esa compensación en la precarga.\n\n5. EMPLEADO PURO SIN ACTIVOS INFORMALES: si SOLO tenés sueldo de relación de dependencia, el empleador ya actúa como agente de retención sustituto. Si no tenés otras rentas ni activos no declarados, el beneficio del simplificado es marginal y puede no justificar la complejidad adicional.\n\nCONCLUSIÓN: antes de adherirse, simulá el impuesto bajo ambos regímenes con un contador. La adhesión que no está correctamente evaluada puede costar más de lo que protege."
+    },
+    {
+      "id": "pazo_carga_prueba",
+      "tema": "intro",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "p081",
+          "label": "¿Qué cambio estructural en la carga de la prueba describió el ex Director Ejecutivo de ARCA Juan Alberto Pazo al comparar el régimen anterior con la Ley 27.799?"
+        },
+        {
+          "id": "p082",
+          "label": "¿Por qué Pazo calificó el régimen anterior de 'persecutorio' en términos de la presunción que operaba sobre el contribuyente antes de la sanción de la Ley 27.799?"
+        }
+      ],
+      "answer": "Base normativa: Según Juan Pazo, ex Director Ejecutivo de ARCA.\n\nQué dice la norma:\n\"Pasamos de un régimen persecutorio donde todos eran culpables hasta que ARCA demostrara lo contrario, a un régimen de enfoque recaudatorio donde todos somos inocentes y libres de disponer el fruto de nuestro esfuerzo.\"\n\nEn la práctica:\nLa diferencia es estructural, no de matices:\n\nANTES: el contribuyente tenía que probar que no debía más. ARCA podía presumir ingresos no declarados a partir de cualquier dato (incremento patrimonial, consumos, depósitos) y el contribuyente debía refutar esa presunción.\n\nAHORA (Ley 27.799): quien debe probar que existe una discrepancia significativa es ARCA, no el contribuyente (Art. 11, Decreto 93/2026). Si ARCA no puede demostrarlo con información de sus propios sistemas, la DJ simplificada queda firme con efecto liberatorio."
+    },
+    {
+      "id": "pazo_informalidad_sofisticada",
+      "tema": "intro",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "p083",
+          "label": "¿Qué paradoja señaló Pazo entre el tratamiento que recibía quien evadía con estructuras sofisticadas y el que recibía el ciudadano común bajo el régimen anterior?"
+        },
+        {
+          "id": "p084",
+          "label": "¿Qué tipo de obligaciones de registro y justificación debía cumplir el ciudadano ordinario bajo el régimen anterior que, según Pazo, hacían que el sistema fuera asfixiante para el contribuyente honesto?"
+        }
+      ],
+      "answer": "Base normativa: Según Juan Pazo, ex Director Ejecutivo de ARCA.\n\nQué dice la norma:\n\"Era un régimen donde toda la informalidad deliberada y sofisticada no se perseguía, y nos volvían locos a todos los ciudadanos.\"\n\nEn la práctica:\nPazo señaló la paradoja central del régimen anterior:\n\n— Al que evadía con estructuras sofisticadas (sociedades, fideicomisos, operaciones complejas) le resultaba fácil eludir los controles.\n\n— Al ciudadano común — el empleado, el pequeño comerciante, el profesional — se le exigía registrar y justificar cada gasto: desde un peso en tarjeta hasta el consumo mensual de luz y gas.\n\nLa Ley 27.799 invierte este esquema: simplifica la obligación del contribuyente honesto y concentra la carga probatoria en el fisco."
+    },
+    {
+      "id": "pazo_democratico",
+      "tema": "intro",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "p085",
+          "label": "¿Por qué Juan Pazo, ex Director de ARCA, describió la Ley 27.799 como 'lo más democrático' al momento de su sanción?"
+        },
+        {
+          "id": "p086",
+          "label": "¿A qué sector de la sociedad beneficia principalmente la posibilidad de 'volcar el ahorro al sistema' que Pazo señaló como rasgo igualitario de la Ley 27.799?"
+        }
+      ],
+      "answer": "Base normativa: Según Juan Pazo, ex Director Ejecutivo de ARCA.\n\nQué dice la norma:\n\"No hay nada más democrático que esta ley, porque le permite a todos los que ahorraron genuinamente e intentaron proteger su ahorro, volcarlo al sistema.\"\n\nEn la práctica:\nEl argumento de Pazo apunta a la equidad del nuevo régimen:\n\nEl ahorro informal — guardar dólares fuera del sistema bancario, acumular capital sin declarar en períodos de alta inflación e inestabilidad — fue durante décadas una práctica extendida en todos los sectores de la sociedad, no solo en los de mayor poder adquisitivo.\n\nLa Ley 27.799 ofrece a esas personas la posibilidad de regularizar su situación patrimonial sin enfrentar persecución retroactiva, lo que Pazo considera el aspecto más igualitario de la norma: alcanza por igual al pequeño ahorrista y al gran patrimonio, siempre que cumplan los requisitos objetivos del régimen."
+    },
+    {
+      "id": "pazo_tapon_practica",
+      "tema": "intro",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "p087",
+          "label": "¿Cuáles son los tres efectos concretos que produce la declaración jurada simplificada sobre el período presentado y sobre los períodos anteriores, según los Arts. 39, 40 y el Art. 11 del Decreto 93/2026?"
+        },
+        {
+          "id": "p088",
+          "label": "¿Para que ARCA pueda revisar los períodos anteriores de un contribuyente adherido al régimen simplificado, qué debe demostrar primero y sobre quién recae esa carga probatoria?"
+        }
+      ],
+      "answer": "Base normativa: Art. 39 y 40, Ley 27.799 / Art. 11, Decreto 93/2026.\n\nQué dice la norma:\nArt. 39, Ley 27.799: la presentación y el pago en término del saldo producen efecto liberatorio respecto del Impuesto a las Ganancias del período fiscal base.\n\nArt. 40: genera presunción de exactitud — sin admitir prueba en contrario — sobre las declaraciones juradas de Ganancias e IVA de todos los períodos no prescriptos anteriores.\n\nArt. 11, Dto. 93/2026: la carga de probar la discrepancia significativa recae exclusivamente en ARCA.\n\nEn la práctica:\nEl cambio se materializa en tres efectos concretos:\n\n1. ARCA PRECARGA: el fisco arma la declaración con la información que ya tiene. El contribuyente solo revisa, ajusta si es necesario y confirma. No hay que construir la DJ desde cero.\n\n2. EL AÑO PRESENTADO QUEDA CERRADO: una vez presentada y pagada en término, ARCA no puede volver a cobrarle por ese período (efecto liberatorio del Art. 39).\n\n3. LOS AÑOS ANTERIORES TAMBIÉN QUEDAN PROTEGIDOS: la presunción de exactitud del Art. 40 cubre todos los períodos no prescriptos anteriores. Para que ARCA los pueda revisar, primero tiene que demostrar una discrepancia significativa en el período base — y la carga de esa prueba es del fisco, no del contribuyente."
+    },
+    {
+      "id": "garantias_futuros_gobiernos",
+      "tema": "intro",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p089",
+          "label": "¿Puede una resolución de ARCA o un decreto de necesidad y urgencia de una futura administración derogar el efecto liberatorio o la presunción de exactitud establecidos en la Ley 27.799?"
+        },
+        {
+          "id": "p090",
+          "label": "¿Qué principio jurídico protege los derechos adquiridos por un contribuyente que ya presentó y pagó bajo el régimen de la Ley 27.799 frente a una eventual modificación legislativa posterior?"
+        }
+      ],
+      "answer": "Base normativa: Art. 39 y 40, Ley 27.799 — rango legal, no derogable por acto administrativo ni por decreto sin nueva ley del Congreso. Principio de irretroactividad de la ley tributaria más gravosa (Art. 3, CCyC).\n\nQué dice la norma:\nArt. 39, Ley 27.799: la presentación y el pago en término producen efecto liberatorio \"sin perjuicio de las acciones que pudieran corresponder en materia penal\". Art. 40: la presunción de exactitud opera sobre los períodos no prescriptos \"sin admitir prueba en contrario\", salvo discrepancia significativa. Ambas normas tienen rango de ley nacional.\n\nSegún Juan Pazo, ex Director Ejecutivo de ARCA: \"No hay nada más democrático que esta ley, porque le permite a todos los que ahorraron genuinamente e intentaron proteger su ahorro, volcarlo al sistema.\"\n\nEn la práctica:\nLa protección es jurídicamente robusta por dos razones:\n\n1. RANGO LEGAL: el efecto liberatorio (Art. 39) y la presunción de exactitud (Art. 40) son normas de la Ley 27.799. Solo pueden derogarse mediante otra ley del Congreso. Una resolución de ARCA, un decreto de necesidad y urgencia o una instrucción administrativa de una futura gestión NO pueden anularlos.\n\n2. DERECHOS ADQUIRIDOS: una vez que presentó y pagó en término bajo la ley vigente, adquirió derechos que el sistema jurídico argentino protege bajo el principio de irretroactividad de la ley tributaria más gravosa (Art. 3, Código Civil y Comercial).\n\nLimitación: si el Congreso votara una nueva ley que derogue o modifique la Ley 27.799, los períodos ya presentados bajo el régimen vigente deberían en principio mantener su protección por derechos adquiridos. Pero no hay certeza absoluta ante modificaciones legislativas futuras."
+    },
+    {
+      "id": "gastos_personales_anonimos",
+      "tema": "intro",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "p091",
+          "label": "¿Qué declaró Juan Pazo, ex Director de ARCA, respecto de los gastos personales de quienes adhieran al régimen simplificado?"
+        },
+        {
+          "id": "p092",
+          "label": "¿El anonimato de los gastos personales que produce el régimen simplificado aplica también ante la UIF/antilavado y ante los Ingresos Brutos provinciales?"
+        }
+      ],
+      "answer": "Base normativa: Según Juan Pazo, ex Director Ejecutivo de ARCA. Sustento normativo: Art. 6, Decreto 93/2026 — la DJ precargada solo considera ingresos y deducciones formales; no incluye variación patrimonial consumida.\n\nQué dice la norma:\n\"A partir de ahora, para quienes adhieran al régimen, se hacen anónimos los gastos personales.\"\n\n\"La gente podrá gastar su ahorro con total libertad. Hoy somos todos inocentes hasta que ARCA demuestre lo contrario.\"\n\nEn la práctica:\nEn el régimen anterior, ARCA podía usar el método de 'incremento patrimonial más consumido' (IPNJ): si su patrimonio crecía menos de lo que sus ingresos declarados explicaban, la diferencia se presumía ingreso no declarado. Ese mecanismo también se aplicaba a nivel provincial en IIBB.\n\nCon el régimen simplificado (Ley 27.799), esa presunción queda bloqueada respecto de Ganancias e IVA federal: la DJ precargada solo trabaja con ingresos formales y deducciones, no con consumos ni variación patrimonial.\n\nIMPORTANTE — qué NO quedan anónimos:\n— IIBB provincial: las rentas provinciales tienen sus propios códigos fiscales y pueden seguir aplicando presunciones similares.\n— UIF/antilavado: el reporte de operaciones de alto monto sigue vigente.\n— Penal tributario: si hubo evasión, el régimen fiscal no exime de consecuencias penales.\n\nEl efecto práctico es que, dentro del ámbito federal, quien adhirió puede usar sus ahorros acumulados sin que ARCA tenga una herramienta para cuestionar esos gastos como ingreso omitido."
+    },
+    {
+      "id": "rg_5836_operativa",
+      "tema": "declaracion",
+      "fuente": "norma",
+      "questions": [
+        {
+          "id": "p093",
+          "label": "¿Qué formulario debe usarse para presentar la declaración jurada simplificada según la RG ARCA 5836/2026 y en qué se diferencia del formulario del régimen general?"
+        },
+        {
+          "id": "p094",
+          "label": "¿Cuántos módulos tiene la declaración jurada simplificada precargada por ARCA y qué tipo de información contiene cada uno de ellos?"
+        }
+      ],
+      "answer": "Base normativa: Resolución General ARCA 5836/2026 (firmada por Andrés Vázquez, 20 abr. 2026). Reportado por El Cronista. https://www.cronista.com/economia-politica/alerta-ganancias-arca-revelo-como-deben-presentar-la-declaracion-jurada-quienes-adhirieron-al-regimen-simplificado/\n\nQué dice la norma:\nLa DDJJ simplificada se presenta mediante el formulario F.2711 (distinto al F.711 del régimen general). ARCA precarga 'la información disponible en sus bases de datos y la suministrada por terceros y responsables, para que el contribuyente pueda revisarla y confirmarla'. Los adherentes deben seleccionar 'Declaración Jurada Simplificada' en el portal integrado 'Ganancias Personas Humanas' en arca.gob.ar.\n\nEn la práctica:\nPaso a paso para presentar la DDJJ bajo la RG 5836/2026:\n\n1. Ingresar a arca.gob.ar con CUIT y Clave Fiscal nivel 3.\n2. Acceder al servicio 'Ganancias Personas Humanas'.\n3. Seleccionar 'Declaración Jurada Simplificada' — no usar el F.711 del régimen general.\n4. Revisar los cuatro módulos precargados:\n   • Módulo 1: Ingresos y egresos\n   • Módulo 2: Ingresos por categoría\n   • Módulo 3: Deducciones\n   • Módulo 4: Determinación (quebranto, saldos a favor, anticipos, retenciones)\n5. En cada módulo se puede agregar, modificar y ajustar — la confirmación implica responsabilidad personal sobre lo declarado.\n6. Confirmar y pagar el saldo resultante, o adherirse a un plan de facilidades antes del vencimiento general.\n7. Guardar el formulario F.2711 confirmado: es la constancia ante ARCA y terceros.\n\nFuente: SALIDO, Adrián. Conferencia CPCECABA, 10 mar. 2026 — cita: 'en cada uno de los módulos de la declaración jurada se puede agregar, modificar y ajustar para poder llegar a la liquidación en cada una de las rentas.'"
+    },
+    {
+      "id": "dictamen_dni",
+      "tema": "declaracion",
+      "fuente": "dni",
+      "questions": [
+        {
+          "id": "p095",
+          "label": "¿Qué comprometieron públicamente el Director Nacional de Impuestos Imirizaldu y la Subsecretaria Balestrini en la reunión del CPCECABA del 11 de marzo de 2026 respecto de las dudas técnicas del régimen?"
+        },
+        {
+          "id": "p096",
+          "label": "¿Cuáles son las únicas fuentes vinculantes del régimen simplificado mientras el dictamen prometido por la Dirección Nacional de Impuestos no haya sido publicado?"
+        }
+      ],
+      "answer": "Fuente oficial: Juan José Imirizaldu (Director Nacional de Impuestos) y Claudia Balestrini (Subsecretaria de Ingresos Públicos). CPCECABA 1ª Reunión 2026, 11 de marzo de 2026.\n\nQué dijo:\nImirizaldu: \"La idea es volcar con posterioridad las respuestas que demos hoy o aquellas que nos queden pendientes en un dictamen por parte de la Dirección para que ya lo tengan por escrito, que se lo compartiremos al Consejo y además lo publicaremos en la página de la Dirección Nacional de Impuestos.\"\nBalestrini: \"Vamos a elaborar un dictamen para que puedan tener con nuestra firma como autoridad competente la interpretación de cada una de las dudas que surjan.\"\nNota: al 8 de abril de 2026 (2ª reunión CPCECABA) el dictamen aún no estaba publicado.\n\nEn la práctica:\nLa Dirección Nacional de Impuestos se comprometió públicamente a publicar un dictamen oficial con las respuestas a las principales dudas técnicas del régimen simplificado. Al cierre de la 2ª reunión CPCECABA (8 abr. 2026) todavía no estaba disponible. Cuando se publique, el CPCECABA lo difundirá. Mientras tanto, las únicas fuentes vinculantes son la Ley 27.799, el Decreto 93/2026 y la RG ARCA 5820/2026.\n\nOpinión CP. MG. Julián Ruiz:\n[Pendiente]"
+    },
+    {
+      "id": "pep_puede_adherirse",
+      "tema": "req",
+      "fuente": "dni",
+      "questions": [
+        {
+          "id": "p097",
+          "label": "¿El régimen simplificado de la Ley 27.799 excluye subjetivamente a funcionarios públicos, legisladores o personas políticamente expuestas?"
+        },
+        {
+          "id": "p098",
+          "label": "¿Qué condiciones debe cumplir una persona políticamente expuesta para poder adherirse al régimen simplificado, según la confirmación de Imirizaldu en el CPCECABA?"
+        }
+      ],
+      "answer": "Fuente oficial: Juan José Imirizaldu (Director Nacional de Impuestos). CPCECABA 1ª Reunión 2026, 11 de marzo de 2026.\n\nQué dijo:\n\"La norma contempla alguna exclusión subjetiva y la respuesta es que no. Es decir, cualquiera que cumpla la condición frente al impuesto como persona humana o sucesión indivisa, en la medida que cumpla requisitos objetivos, puede entrar. No hay exclusión subjetiva como en otros regímenes hemos visto que tienen. Este no lo tiene.\"\nRespuesta a consulta directa: \"Una persona políticamente expuesta puede entrar al régimen. Hoy el régimen lo permite. No lo excluye. Para nada.\"\n\nEn la práctica:\nEl régimen simplificado no tiene exclusiones subjetivas: no importa la profesión, cargo público ni condición política del contribuyente. Funcionarios, legisladores, jueces y personas políticamente expuestas (PEP) pueden adherirse, siempre que cumplan los requisitos objetivos: ingresos hasta $1.000M, patrimonio hasta $10.000M, no gran contribuyente, y residencia fiscal en el período base. Confirmado por Imirizaldu en respuesta directa a una consulta del CPCECABA.\n\nOpinión CP. MG. Julián Ruiz:\n[Pendiente]"
+    },
+    {
+      "id": "residencia_periodo_base",
+      "tema": "req",
+      "fuente": "dni",
+      "questions": [
+        {
+          "id": "p099",
+          "label": "¿El contribuyente debe haber sido residente fiscal durante los tres años anteriores al período base, o la residencia solo se exige en el año del período base?"
+        },
+        {
+          "id": "p100",
+          "label": "¿Puede adherirse al régimen simplificado una persona que perdió la residencia fiscal el 31 de agosto de 2025 y desea presentar la declaración jurada de 2025 bajo ese régimen?"
+        }
+      ],
+      "answer": "Fuente oficial: Juan José Imirizaldu (Director Nacional de Impuestos). CPCECABA 1ª Reunión 2026, 11 de marzo de 2026.\n\nQué dijo:\n\"El único requisito que exige la norma respecto del período base tiene que ver con el de residencia. Me tengo que quedar con el concepto de los artículos 116 y siguientes de la Ley de Impuesto a las Ganancias.\"\n\"La residencia es para cada período base. En el caso que sea 2025 período base, debe cumplir ese requisito en 2025 y no así tendría que haberla cumplido por 24, 23 y 22. Para esos tres períodos anteriores, solo es fundamental el requisito de ingreso y patrimonio.\"\nRespuesta a consulta directa (panelista: 'Si perdí la residencia el 31 de agosto de 2025, ¿puedo hacer la DJ 2025 por el régimen simplificado?'): Imirizaldu: \"Sí, es así.\"\n\nEn la práctica:\nLa residencia fiscal se exige únicamente en el período base. Para el primer período base (2025), basta con haber sido residente durante 2025. No es necesario haber sido residente en 2024, 2023 o 2022. En los tres años anteriores solo se verifican los límites de ingresos y patrimonio. Una persona que perdió la residencia a mitad de 2025 igualmente puede usar el régimen simplificado para ese ejercicio. El concepto de 'residente fiscal' sigue siendo el de los Arts. 116 y ss. de la LIG.\n\nOpinión CP. MG. Julián Ruiz:\n[Pendiente]"
+    },
+    {
+      "id": "sin_patrimonio_ni_consumo",
+      "tema": "ing_pat",
+      "fuente": "dni",
+      "questions": [
+        {
+          "id": "p101",
+          "label": "¿La declaración jurada simplificada exige informar el cuadro de variación patrimonial, el detalle del patrimonio al inicio y al cierre del ejercicio y el monto consumido durante el año?"
+        },
+        {
+          "id": "p102",
+          "label": "¿La dispensa de informar el patrimonio y el consumo en la declaración simplificada aplica también a los contribuyentes del régimen general de Ganancias?"
+        }
+      ],
+      "answer": "Fuente oficial: Juan José Imirizaldu (Director Nacional de Impuestos). CPCECABA 1ª Reunión 2026, 11 de marzo de 2026. Confirmado en CPCECABA 2ª Reunión 2026, 8 de abril de 2026.\n\nQué dijo:\nImirizaldu: \"Una de las principales novedades tiene que ver con el hecho de no informarse la justificación patrimonial. Esta obligación no debe cumplimentarse únicamente para aquellos que optamos por el régimen simplificado. Si yo entro dentro del esquema tradicional, todo esto lo tengo que seguir cumpliendo.\"\n\"Va a haber menos información que detallar en la declaración jurada y no vamos a tener el cuadro de variación patrimonial ni el monto consumido.\"\n\nEn la práctica:\nEn la declaración simplificada NO debe informar: (1) el detalle del patrimonio al inicio y al cierre del ejercicio, (2) el cuadro de variación patrimonial, ni (3) el monto consumido durante el año. Estos datos son obligatorios en el régimen general pero están exceptuados para el régimen simplificado. La declaración se limita a ingresos y deducciones.\n\nRecomendación: aunque no sea obligatorio informarlo en el formulario, conviene preparar internamente el estado patrimonial para detectar posibles discrepancias antes de confirmar y como respaldo para años futuros.\n\nOpinión CP. MG. Julián Ruiz:\n[Pendiente]"
+    },
+    {
+      "id": "bloqueo_fiscal_antecedente",
+      "tema": "efectos",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p103",
+          "label": "¿Qué estableció la Corte Suprema de Justicia en el antecedente 'Micheline' respecto del estado que debe tener la determinación del período base para que ARCA pueda fiscalizar períodos anteriores?"
+        },
+        {
+          "id": "p104",
+          "label": "¿Cuál es la posición informal del fisco y en qué se diferencia de la doctrina tributaria mayoritaria respecto de si la determinación de oficio del período base debe estar firme antes de extender la fiscalización hacia atrás?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n\"El antecedente más cercano a este régimen es lo que se conoció en la década del 90 como el bloqueo fiscal. La norma tenía una redacción muy similar. Esta discusión llegó hasta la Suprema Corte y la Suprema Corte en la causa Micheline dijo: 'Tiene que estar firme el período base para que el fisco recobre las facultades de verificación y fiscalización de los períodos fiscales anteriores.'\"\n\"Nosotros hemos consultado al fisco y de manera informal ellos interpretan que no tiene que estar firme. En base a qué: el artículo 15 del decreto, que está legislando un supuesto totalmente diferente. Ellos están aplicando, sin decirlo, el principio de analogía.\"\n\nEn la práctica:\nEl régimen simplificado retoma la idea del 'bloqueo fiscal' de los años 90, donde presentar el período base impedía a ARCA fiscalizar libremente años anteriores. La Corte Suprema (causa 'Micheline') estableció que la determinación de oficio del período base debe quedar FIRME antes de que ARCA pueda ir a períodos anteriores. El fisco sostiene informalmente que no necesita que esté firme (usando Art. 15 del decreto). La doctrina tributaria discrepa mayoritariamente. Este punto está en disputa y sin definición oficial — es un riesgo a evaluar con su asesor."
+    },
+    {
+      "id": "fiscalizaciones_en_curso",
+      "tema": "efectos",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p105",
+          "label": "¿La presunción de exactitud generada por la declaración jurada simplificada de 2025 puede bloquear una fiscalización en curso sobre el período 2023 con orden de intervención ya notificada?"
+        },
+        {
+          "id": "p106",
+          "label": "¿Cuál es la posición informal del fisco sobre la continuidad de una fiscalización anterior con orden de intervención notificada, frente a la posición doctrinaria que discrepa?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n\"Pareciera que todo lo anterior quedaría bloqueado y debieran discontinuar la fiscalización, salvo que se impugne el período base. Se ha consultado al fisco y de manera informal interpretan que no — que un período fiscal anterior con orden de intervención ya notificada continuaría la fiscalización.\"\n\n\"Si tienen una fiscalización en curso por el período 2023 y se la están viendo fea, traten de presentar el método simplificado. Con eso bloquean para atrás.\"\n\nEn la práctica:\nSi tiene una fiscalización en curso por períodos anteriores (2022-2024) y presenta correctamente la DJ simplificada de 2025, se genera la presunción de exactitud sobre esos períodos. El fisco sostiene informalmente que una orden de intervención ya notificada puede continuar aunque se presente el simplificado (interpretación del Art. 15). La doctrina tributaria discute esa posición. Estrategia práctica: presentar la DJ simplificada cuanto antes, incluso con la fiscalización en marcha, para tener el argumento de la presunción de exactitud disponible."
+    },
+    {
+      "id": "prescripcion_dni",
+      "tema": "efectos",
+      "fuente": "dni",
+      "questions": [
+        {
+          "id": "p107",
+          "label": "¿La adhesión al régimen simplificado reduce automáticamente el plazo de prescripción a 3 años para todos los contribuyentes, o se requieren condiciones adicionales?"
+        },
+        {
+          "id": "p108",
+          "label": "¿Qué ocurre con el plazo de prescripción si ARCA detecta e impugna una discrepancia significativa en la declaración simplificada de un contribuyente adherido?"
+        }
+      ],
+      "answer": "Fuente oficial: Juan José Imirizaldu (Director Nacional de Impuestos). CPCECABA 1ª Reunión 2026, 11 de marzo de 2026.\n\nQué dijo:\n\"No es que todo el mundo a partir de ahora tiene 3 años de prescripción. Son DOS requisitos: (1) presentación de DJ en término con saldo regularizado, y (2) que ARCA no impugne la DJ por detectar una discrepancia significativa. Si hay discrepancia, vuelve al régimen general de 5 años.\"\n\nEn la práctica:\nLa reducción a 3 años no es automática por adherirse al régimen. Requiere cumplir ambas condiciones simultáneamente: presentar y pagar en término, y no tener una discrepancia significativa detectada por ARCA. Si ARCA impugna la DJ, el plazo vuelve a 5 años.\n\nOpinión CP. MG. Julián Ruiz:\n[Pendiente]"
+    },
+    {
+      "id": "nuevo_periodo_base_dni",
+      "tema": "declaracion",
+      "fuente": "dni",
+      "questions": [
+        {
+          "id": "p109",
+          "label": "¿Qué le ocurre al período 2025 presentado bajo el régimen simplificado si el contribuyente decide volver al régimen general en 2026, según la explicación de Imirizaldu?"
+        },
+        {
+          "id": "p110",
+          "label": "¿Qué debe hacer ARCA antes de poder revisar el período fiscal 2025 de un contribuyente que lo presentó bajo el simplificado y luego optó por el régimen general en 2026?"
+        }
+      ],
+      "answer": "Fuente oficial: Juan José Imirizaldu (Director Nacional de Impuestos). CPCECABA 1ª Reunión 2026, 11 de marzo de 2026.\n\nQué dijo:\n\"Cuando opte por permanecer, el nuevo período base es aquel que ahora pasa a revestir la condición del efecto liberatorio. 2025 deja de gozar de ese beneficio, pero no es que lo pierde, lo cambia — pasa a formar parte de los períodos no prescriptos y para que el fisco pueda verificar 2025 primero tendrá que pasar por 2026.\"\n\n\"Si en 2025 voy por la simplificada y en 2026 decido no ir, 2025 queda congelado como período base — para desarmar períodos anteriores, el fisco primero tendrá que detectar una discrepancia significativa en ese 2025 congelado.\"\n\nEn la práctica:\nEl efecto dominó: cada período presentado bajo el simplificado protege al anterior. Si en 2026 vuelve al régimen general, el período 2025 no pierde su protección — queda 'congelado' como base. ARCA solo puede ir a años anteriores si primero detecta una discrepancia significativa en ese 2025. Regla práctica: el período base más reciente es siempre el eslabón crítico de la cadena.\n\nOpinión CP. MG. Julián Ruiz:\n[Pendiente]"
+    },
+    {
+      "id": "ingresos_exterior_dni",
+      "tema": "ing_pat",
+      "fuente": "dni",
+      "questions": [
+        {
+          "id": "p111",
+          "label": "¿Imirizaldu confirmó que los ingresos de fuente extranjera están incluidos en el régimen simplificado de la Ley 27.799, despejando la duda que había generado el Decreto 353?"
+        },
+        {
+          "id": "p112",
+          "label": "¿ARCA precarga automáticamente los ingresos del exterior en la declaración simplificada o el contribuyente debe incluirlos manualmente, y qué riesgo implica omitirlos?"
+        }
+      ],
+      "answer": "Fuente oficial: Juan José Imirizaldu (Director Nacional de Impuestos). CPCECABA 1ª Reunión 2026, 11 de marzo de 2026.\n\nQué dijo:\n\"Si alguien se quedó con lo que decía el decreto [353], parecía que esta DJ solo iba dirigida a ganancias de fuente argentina. Lo que hace la ley 27.799 es aclarar que no solo van a entrar las ganancias de fuente argentina, sino también las de fuente extranjera. La respuesta es sí se puede.\"\n\n\"Si uno tiene renta del exterior, la va a tener que agregar — la precarga del fisco no las incluye automáticamente.\"\n\nEn la práctica:\nImirizaldu despeja dos puntos: (1) las rentas del exterior sí están incluidas en el régimen simplificado — la duda que generó el Decreto 353 quedó resuelta por la Ley. (2) ARCA no precarga automáticamente los ingresos del exterior — el contribuyente debe agregarlos manualmente. Omitirlos puede constituir omisión de ingresos y romper el efecto liberatorio.\n\nOpinión CP. MG. Julián Ruiz:\n[Pendiente]"
+    },
+    {
+      "id": "monotributo_arca",
+      "tema": "req",
+      "fuente": "dni",
+      "questions": [
+        {
+          "id": "p113",
+          "label": "¿ARCA confirmó oficialmente que un contribuyente inscripto en el monotributo puede al mismo tiempo estar inscripto en Ganancias y adherirse al régimen simplificado?"
+        },
+        {
+          "id": "p114",
+          "label": "¿Dónde puede consultarse la lista de casos en que el monotributo y el régimen simplificado de Ganancias pueden coexistir, según lo informado por Carolina Lambardi de ARCA?"
+        }
+      ],
+      "answer": "Fuente oficial: Carolina Lambardi (Directora de Servicios al Ciudadano, ARCA). Conferencia virtual 'Inocencia Fiscal'. FACPCE-ARCA, 24 de febrero de 2026.\n\nQué dijo:\n\"Los contribuyentes inscriptos en el régimen del monotributo pueden, al mismo tiempo, estar inscriptos en el impuesto a las Ganancias y adherir al régimen simplificado; los casos en los que pueden coexistir están disponibles en el sitio de ARCA.\"\n\nEn la práctica:\nARCA confirma oficialmente que monotributo y régimen simplificado de Ganancias pueden coexistir cuando el contribuyente tiene rentas de fuente distinta a su actividad monotributista. Los casos de compatibilidad están publicados en el sitio de ARCA.\n\nOpinión CP. MG. Julián Ruiz:\n[Pendiente]"
+    },
+    {
+      "id": "disc_ajuste_inflacion_rodriguez",
+      "tema": "disc",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p115",
+          "label": "¿Qué sostuvo ARCA en el ABC Consulta 26146131 respecto de si un error en el ajuste por inflación impositivo puede configurar discrepancia significativa en la declaración simplificada?"
+        },
+        {
+          "id": "p116",
+          "label": "¿Por qué la doctrina tributaria refuta la posición de ARCA sobre el ajuste por inflación, señalando que el aplicativo de la declaración simplificada no incluye ese ajuste y que ningún tercero puede conocer cómo lo calculó el contribuyente?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\nARCA (ABC 26146131): 'Sí, incluye ajustes técnicos [como el ajuste por inflación impositivo]. La norma no diferencia según la naturaleza de la omisión o diferencia, sino que atiende a la magnitud de la diferencia resultante.'\n\nPosición doctrinal en desacuerdo: 'Yo no leo que el artículo 11 diga eso. El ajuste por inflación no está en el aplicativo que se presenta, ni tampoco un tercero le puede decir al fisco cómo se calculó el ajuste. O hay un error conceptual, o ARCA lo va a retractar.'\n\nEn la práctica:\nEl ABC de ARCA (consulta 26146131) sostiene que un error técnico en el cálculo del ajuste por inflación impositivo puede configurar discrepancia significativa. La doctrina lo refutó con dos argumentos:\n\n1. El aplicativo de la DJ simplificada no incluye el ajuste por inflación — ARCA no tiene ese dato en su sistema para contrastar.\n2. Ningún tercero puede conocer cómo el contribuyente calculó ese ajuste, por lo que ARCA no podría detectar la discrepancia.\n\nSu conclusión: o hay un error conceptual en el ABC, o ARCA lo rectificará. Hasta que haya una aclaración oficial, si tiene empresa unipersonal con ajuste por inflación, prepare un papel de trabajo detallado y consúltelo con su asesor."
+    },
+    {
+      "id": "depositos_bancarios_18fg",
+      "tema": "disc",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p117",
+          "label": "¿La Ley 27.799 bloqueó explícitamente la aplicación del Art. 18G de la Ley 11.683 —presunción por depósitos bancarios en exceso— o solo bloqueó el Art. 18F —presunción por incremento patrimonial no justificado?"
+        },
+        {
+          "id": "p118",
+          "label": "¿El Art. 10 del Decreto 93/2026 subsanó la omisión de la Ley 27.799 respecto de los depósitos bancarios, y por qué la doctrina sigue dividida sobre si ARCA puede usar información de billeteras virtuales?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n'La ley establece la no aplicabilidad del 18F — el tema del incremento patrimonial no justificado. Ahora, ¿qué pasa con el 18G? Que te dice que los depósitos bancarios que no tengan consonancia con los ingresos también son una inferencia de incremento patrimonial. El legislador ha omitido poner en un rango de igualdad la no aplicabilidad del 18F y el 18G.'\n\nSin perjuicio de esto, el Art. 10 del Decreto 93/2026 dice que 'no será considerado ni el incremento patrimonial ni los depósitos bancarios'.\n\n'Hay colegas que plantean que el fisco no puede tomar los depósitos bancarios y otros dicen que si esa información le viene de un tercero, sí puede tomarla.'\n\nEn la práctica:\nTensión normativa clave:\n\n— La Ley 27.799 bloqueó explícitamente el Art. 18F (IPNJ — presunción por incremento patrimonial), pero omitió mencionar el Art. 18G (depósitos bancarios en exceso).\n\n— El Decreto 93/2026 (Art. 10) amplió el bloqueo para cubrir TAMBIÉN los depósitos bancarios, subsanando en principio la omisión de la ley.\n\n— Problema en la práctica: ARCA continúa enviando inducciones por diferencias en billeteras virtuales (Mercado Pago, etc.) aun después de la Ley 27.799. Panelistas reportaron notificaciones al domicilio fiscal electrónico por estas diferencias.\n\nDoctrina dividida: tributaristas que sostienen que el Decreto bloqueó los depósitos versus otros que sostienen que la información proveniente de terceros (bancos, billeteras) puede ser usada por ARCA igual.\n\nSi tiene depósitos en billeteras virtuales o cuentas bancarias que superen sus ingresos declarados, consulte con un asesor antes de adherirse."
+    },
+    {
+      "id": "rectificativa_nueva_base_dj",
+      "tema": "efectos",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p119",
+          "label": "¿Qué efecto produce sobre la protección del régimen simplificado una rectificativa presentada espontáneamente antes de recibir una orden de intervención de ARCA?"
+        },
+        {
+          "id": "p120",
+          "label": "¿Presentar la declaración simplificada fuera de término o que caiga el plan de pago hace perder los beneficios del régimen solo para ese período o también excluye al contribuyente del régimen en períodos futuros?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n'Si se logra presentar la declaración rectificativa antes de que se notifique la orden de intervención, queda bloqueado por espontaneidad — se pagan los intereses y listo.'\n\n'Esa rectificativa se transforma automáticamente en la declaración jurada base que cubre los períodos fiscales anteriores. Si llega la orden de intervención, se pierde el beneficio fiscal.'\n\n'El hecho de presentar la declaración jurada fuera de término o que caiga el plan de pago hace perder los beneficios de la ley por el período fiscal en cuestión, PERO NO EYECTA DEL RÉGIMEN. Se puede seguir en el régimen simplificado si se cumplen los requisitos, y se accederá a los beneficios en el próximo período fiscal.'\n\nEn la práctica:\nDos posiciones doctrinarias:\n\n1. RECTIFICATIVA ESPONTÁNEA: si detecta un error luego de presentar en término (por ejemplo, olvidó declarar honorarios de dirección), puede rectificar voluntariamente sin perder los beneficios del régimen, SIEMPRE QUE la rectificativa sea presentada antes de recibir una orden de intervención de ARCA. La rectificativa pasa a ser la nueva DJ base con todos sus efectos protectores. Si ya llegó la orden de intervención: pierde los beneficios para ese período.\n\n2. PERDER BENEFICIOS ≠ SALIR DEL RÉGIMEN: presentar fuera de término o que caiga el plan de pago hace perder el efecto liberatorio y la presunción de exactitud para ese período fiscal específico, pero NO excluye al contribuyente del régimen. Puede continuar en el simplificado en el período siguiente si cumple los requisitos objetivos (ingresos ≤ $1.000M, patrimonio ≤ $10.000M, no gran contribuyente)."
+    },
+    {
+      "id": "fondos_atesorados_bienes_personales",
+      "tema": "ing_pat",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p121",
+          "label": "¿Qué riesgo fiscal concreto enfrenta el contribuyente que en el período base utiliza ahorros de años anteriores no declarados en Bienes Personales para comprar un bien, si ARCA detecta esa adquisición?"
+        },
+        {
+          "id": "p122",
+          "label": "¿Qué alternativas plantea la doctrina para que un contribuyente pruebe formalmente que los fondos usados en una compra provienen de períodos anteriores al año base del régimen simplificado?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n'¿Qué pasa con el individuo que en el período fiscal inyecta $500.000, se compra una propiedad y tiene que autopercibirse y declarar que ese ingreso no es del 26, es de un período fiscal anterior? Porque si dice que es del período fiscal 26, ha omitido ingresos en el período base. Si tenía ese dinero atesorado de 2024, 2025, idealmente de un período anterior al que fue base, debe bienes personales.'\n\n'¿Rectifico bienes personales antes de adherirme al régimen o tengo que esperar que el fisco lo cuestione? Para validar que ese ingreso es de un período fiscal anterior, presento la DJ de Bienes Personales. Tampoco está demasiado claro.'\n\nEn la práctica:\nEl escenario es: ahorros no declarados en Bienes Personales que en 2026 se usan para comprar un bien (auto, inmueble). Para que ARCA no los interprete como ingresos omitidos del período base (2025), el contribuyente debe probar que esos fondos existían antes de 2025 — lo que implica presentar o rectificar las DJ de Bienes Personales de los períodos anteriores.\n\nLa doctrina plantea el dilema sin resolución definitiva:\n— Rectificar BP proactivamente antes de adherirse al simplificado: genera constancia formal de que los fondos son preexistentes.\n— Esperar el cuestionamiento del fisco: ahorra costos inmediatos pero deja el riesgo abierto.\n\nRIESGO PRÁCTICO: si los fondos no están declarados en BP y ARCA detecta la compra, podría interpretarlos como ingresos omitidos del período base — lo que configura discrepancia significativa y rompe la protección del régimen. La adhesión al REIBP (Régimen Especial de Ingreso de Bienes Personales) puede ser una vía alternativa a evaluar. Consulte con su asesor."
+    },
+    {
+      "id": "monotributo_dni",
+      "tema": "ing_pat",
+      "fuente": "dni",
+      "questions": [
+        {
+          "id": "p123",
+          "label": "¿Un director de SA que también es monotributista puede adherirse al régimen simplificado de Ganancias para sus honorarios de dirección, y cómo tributa la renta de su actividad monotributista dentro de esa declaración?"
+        },
+        {
+          "id": "p124",
+          "label": "¿Los ingresos provenientes del monotributo se suman a los demás ingresos para verificar si se supera el límite de $1.000 millones, aunque queden exentos dentro de la declaración jurada de Ganancias?"
+        }
+      ],
+      "answer": "Fuente oficial: Juan José Imirizaldu (Director Nacional de Impuestos). CPCECABA 1ª Reunión 2026, 11 de marzo de 2026.\n\nQué dijo:\n\"Si sos director de SA o socio administrador de SRL y además tenés monotributo, esas actividades son compatibles. Esa persona puede entrar al régimen simplificado. Le queda la ganancia de monotributo exenta en la DJ y por los honorarios de director o la remuneración de socio administrador entra en el régimen simplificado.\"\n\nSobre el límite de ingresos: los ingresos del monotributo SÍ se suman a los demás ingresos para verificar si se supera el límite de $1.000M en los tres años previos, aunque esos ingresos queden exentos dentro de la DJ.\n\nEn la práctica:\nCaso práctico: director de SA + monotributista → compatible con el simplificado. Los honorarios de director van al régimen simplificado; la renta del monotributo queda exenta en la DJ (no tributa por Ganancias). Pero atención al límite: los ingresos del monotributo cuentan para los $1.000M aunque sean exentos — pueden hacerle perder la elegibilidad si son altos.\n\nOpinión CP. MG. Julián Ruiz:\n[Pendiente]"
+    },
+    {
+      "id": "faxe_prorroga",
+      "tema": "declaracion",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p125",
+          "label": "¿Por qué la FACPCE solicitó una prórroga de 30 días para el vencimiento de la declaración jurada simplificada del período fiscal 2025?"
+        },
+        {
+          "id": "p126",
+          "label": "¿Qué tipo de inconsistencias detectaron los profesionales en el aplicativo de la declaración jurada simplificada según el reclamo de la FACPCE ante ARCA?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n'Se detectaron diversas fallas en el sistema: errores en ingresos y gastos, problemas para calcular deducciones, casos muy simples como empleados y jubilados que el sistema no resuelve bien. Hay información que no se toma correctamente desde el IVA.'\n\n'El sistema está bloqueando la presentación de declaraciones juradas pese a que los datos están correctamente cargados en los módulos de ingresos y categorías, alegando inconsistencias que no existen.'\n\nLa FACPCE solicitó a ARCA: (1) extender 30 días los vencimientos de adhesión, presentación y pago (nueva fecha propuesta: 15 de julio de 2026); (2) establecer el Libro IVA Digital como fuente primaria de información para garantizar consistencia entre impuestos.\n\nEn la práctica:\nLa denominación 'simplificada' generó expectativas que el sistema todavía no cumple. En las primeras semanas desde la habilitación del aplicativo (abril 2026), los contadores detectaron:\n— Información del IVA que no migra correctamente a la DJ de Ganancias.\n— Deducciones que el sistema no calcula bien.\n— Casos simples (empleados, jubilados) con errores inesperados.\n— Bloqueos que impiden confirmar la presentación sin causa técnica visible.\n\nRECOMENDACIÓN: No esperar al último día del vencimiento. Entrar al sistema con anticipación para detectar inconsistencias y tener tiempo de resolverlas antes del plazo. El profesional sigue siendo indispensable."
+    },
+    {
+      "id": "aplicativo_papel_trabajo",
+      "tema": "declaracion",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p127",
+          "label": "¿El aplicativo de la declaración jurada simplificada trae precargados automáticamente todos los ingresos y deducciones del contribuyente, o requiere que el profesional los verifique y complete?"
+        },
+        {
+          "id": "p128",
+          "label": "¿El hecho de que la declaración se llame 'simplificada' elimina la obligación del profesional de mantener papeles de trabajo tan detallados como en el régimen general?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n'El profesional, como lo venimos diciendo, sigue siendo tan minucioso con los papeles de trabajo como veníamos siendo hasta el período fiscal anterior.'\n\n'Hay información que el sistema no trae automáticamente. Nosotros los tenemos que buscar, sumar, tipear. No es tan sencillo a veces encontrar dónde se carga, dónde se valida. El sistema tiene errores: información del IVA que no viene bien, problemas en ingresos y gastos, problemas para calcular deducciones.'\n\n'Si el contribuyente confirma sin revisar y había un error, la declaración es su responsabilidad. La responsabilidad por el contenido de la DJ confirmada recae sobre el contribuyente, no sobre ARCA aunque ARCA haya precargado los datos.'\n\nEn la práctica:\nEl aplicativo precarga datos que ARCA tiene (información de terceros, retenciones, IVA), pero NO precarga todo:\n— Ingresos exentos (monotributo, rentas exentas) → hay que ingresarlos manualmente.\n— Algunas deducciones → deben verificarse y completarse.\n— Honorarios de dirección no informados por la sociedad → invisibles para el sistema.\n— Dividendos no distribuidos formalmente → el sistema no los ve.\n\nCONSECUENCIA CLAVE: Si ARCA precargó mal y usted lo confirma sin corregir, esa declaración equivocada es suya. La espontaneidad solo lo protege si rectifica antes de que llegue una orden de intervención. Los papeles de trabajo del contador son la única garantía de que la DJ refleja la realidad del contribuyente."
+    },
+    {
+      "id": "ingresos_exentos_dj",
+      "tema": "declaracion",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p129",
+          "label": "¿Los ingresos provenientes del monotributo se cargan automáticamente en la declaración jurada simplificada o el contribuyente debe ingresarlos manualmente?"
+        },
+        {
+          "id": "p130",
+          "label": "¿Qué riesgo genera omitir los ingresos exentos (monotributo, etc.) en la declaración jurada simplificada si ARCA los detecta luego a través del cruce con el padrón de monotributo?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n'Comentaste también que lo del monotributo hay que cargarlo, los ingresos exentos. Hay ingresos que el sistema no los trae automáticamente, así que nosotros los tenemos que buscar, sumarlos, tipearlos. No es tan sencillo a veces encontrar dónde se carga, dónde se valida.'\n\n'Si ARCA detecta que los ingresos del monotributo no están declarados en la DJ y vos no los cargaste, eso se va a considerar discrepancia significativa — y ahí van a tener un gran problema con el fisco.'\n\nEn la práctica:\nLos ingresos del monotributo quedan EXENTOS dentro de la declaración jurada de Ganancias (no tributan). Pero deben DECLARARSE igualmente por dos razones:\n\n1. COHERENCIA CON EL LÍMITE: esos ingresos cuentan para verificar si se superan los $1.000M de elegibilidad, aunque no generen impuesto.\n\n2. RIESGO DE DISCREPANCIA: ARCA tiene en su sistema la información del padrón de monotributo. Si cruza la categoría del monotributista con su DJ y no ve esos ingresos declarados, puede interpretar que hubo omisión — lo que configura discrepancia significativa y rompe el efecto liberatorio.\n\nACCIÓN: Antes de confirmar la DJ, verificar que el sistema incluyó los ingresos del monotributo como exentos. Si no aparecen, cargarlos manualmente. El sistema habilitó esta carga pero el campo no siempre es obvio de encontrar."
+    },
+    {
+      "id": "billetera_virtual_induccion",
+      "tema": "disc",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p131",
+          "label": "¿ARCA está cruzando actualmente los depósitos en billeteras virtuales con la facturación declarada por el contribuyente para detectar ingresos no declarados?"
+        },
+        {
+          "id": "p132",
+          "label": "¿El episodio de recategorización masiva de monotributistas por depósitos en billeteras virtuales puede repetirse con contribuyentes del régimen simplificado de Ganancias?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n'Lo que está en banco sí está facturado, pero en la billetera digital no se facturó ni informó. Ya son varios los casos que veo. Esas son nítidamente las inducciones que está haciendo hoy el organismo. Sale una nota en Ámbito donde se da cuenta de que el fisco está traccionando esto: está investigando los depósitos que excedan la facturación del contribuyente, incluso la información que surge de billeteras virtuales.'\n\n'El culebrón que se armó hace unos meses cuando el fisco pretendió recategorizar a los monotributistas por los depósitos en billeteras virtuales — eso está pasando actualmente y puede alcanzar a contribuyentes del régimen simplificado.'\n\nEn la práctica:\nARCA está cruzando los movimientos de billeteras virtuales (Mercado Pago, Ualá, Naranja X y otras) con la facturación declarada. El proceso:\n\n1. El organismo detecta que los depósitos en billetera superan lo facturado.\n2. Emite una 'Carta-Recordatorio' a la Dirección Fiscal Electrónica.\n3. El contribuyente tiene 15 días para presentar descargos o la recategorización queda confirmada de oficio.\n\nPARA CONTRIBUYENTES DEL SIMPLIFICADO:\nEl Art. 10 del Decreto 93/2026 bloqueó la presunción por depósitos bancarios (art. 18F, Ley 11.683), pero la doctrina debate si esa cobertura alcanza también a los depósitos en billeteras virtuales. ARCA considera que puede usar esa información de todos modos.\n\nRECOMENDACIÓN: Si cobra por billetera virtual, facture esos ingresos. La inconsistencia entre depósitos de billetera y facturación declarada es hoy uno de los principales disparadores de cuestionamiento del fisco."
+    },
+    {
+      "id": "no_exteriorizar_rodriguez",
+      "tema": "ing_pat",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p135",
+          "label": "¿La Doctrina recomienda sacar los dólares del colchón y depositarlos en el banco aprovechando el régimen simplificado de Ganancias?"
+        },
+        {
+          "id": "p136",
+          "label": "¿Qué problemas prácticos impiden en este momento exteriorizar ahorros informales, más allá de la protección fiscal que ofrece el régimen simplificado de la Ley 27.799?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n'Recién estamos analizando pautas a partir de las cuales yo le recomiendo a un contribuyente NO exteriorizar fondos, no sacar dinero del colchón, de momento.'\n\n'¿Ha sido este el espíritu del legislador que el Estado pierda estos recursos tan necesarios? Eso debiera revelarse a efecto de que todos tengamos certeza.'\n\n'A priori todos deberían entrar al régimen simplificado porque el no ya lo tengo. Presentando esto, tengo la chance de que el fisco no me inicie un proceso determinativo. Sabido es que yo tengo incluso chance de rectificar hasta que se me notifique la orden de intervención.'\n\nEn la práctica:\nLa Doctrina distingue dos decisiones que suelen confundirse:\n\nDECISIÓN 1 — ¿Me adhiero al régimen simplificado?\nSÍ, a priori siempre conviene. La protección de no presentar es cero; la de presentar y pagar es el efecto liberatorio + presunción de exactitud.\n\nDECISIÓN 2 — ¿Exteriorizo ahorros informales depositando en el banco?\nNO, por ahora. Las razones:\n— El banco es sujeto obligado ante la UIF: puede pedir justificación del origen.\n— El escribano en una escritura también pedirá origen de fondos.\n— No está claro que el organismo recaudador realmente quiera perder esa base imponible (el espíritu de la ley sobre este punto sigue sin reglamentarse).\n— El REIBP (Bienes Personales) puede ser una alternativa más ordenada si se quiere regularizar patrimonio con respaldo formal.\n\nPOSICIÓN: el régimen simplificado protege la DJ de Ganancias. No es un blanqueo de capitales ni exime de obligaciones de la UIF."
+    },
+    {
+      "id": "uif_banco_escribano",
+      "tema": "ing_pat",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p137",
+          "label": "¿Un banco debe aceptar sin cuestionamientos el depósito de fondos en efectivo de un contribuyente adherido al régimen simplificado de Ganancias?"
+        },
+        {
+          "id": "p138",
+          "label": "¿Un escribano puede negarse a autorizar una escritura de compra si el vendedor aporta efectivo cuyo origen no puede justificarse ante la UIF, aunque ese contribuyente esté en el régimen simplificado?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n'Si yo voy al banco y llevo $500.000 de un contribuyente que puedo alegar o justificar que los ha ahorrado porque los ha generado en buena ley, pero por alguna razón los ha atesorado — a mí no me queda tan en claro que la entidad financiera no le vaya a pedir justificación del origen de los fondos, porque el banco es un sujeto responsable ante la Unidad de Información Financiera (UIF).'\n\n'Yo no quiero caer en la simpleza de plantear que usted puede ir a depositar dinero a cualquier banco mientras ese banco sea el Nación. Tengo una limitante importante.'\n\n'Y cuando yo voy a suscribir una escritura, el escribano me va a pedir justificación del origen de los fondos también.'\n\nEn la práctica:\nLa Ley 27.799 protege al contribuyente ANTE ARCA (fiscalización tributaria). No modifica las obligaciones de antilavado del sistema financiero.\n\nTRES OBSTÁCULOS CONCRETOS:\n\n1. EL BANCO: es sujeto obligado ante la UIF (Res. UIF 30/2017 y concordantes). Si detecta un depósito inusual —especialmente en efectivo— está obligado a requerirle justificación del origen. El régimen simplificado no lo exime de ese control. Algunos ejecutivos bancarios sugirieron que el Banco Nación sería más flexible, pero eso no está garantizado normativamente.\n\n2. EL ESCRIBANO: es también sujeto obligado ante la UIF. Al firmar una escritura de compraventa deberá verificar el origen de los fondos del comprador. Si el dinero no tiene respaldo documental, el escribano puede negarse a autorizar la operación o quedar expuesto a sanciones de la UIF.\n\n3. LA NORMA: la Ley 27.799 no derogó ni modificó la Ley 25.246 (antilavado) ni el régimen de sujetos obligados de la UIF. Son dos sistemas paralelos. Tener la DJ de Ganancias cubierta no equivale a tener el origen de fondos blanqueado ante el sistema financiero.\n\nRECOMENDACIÓN: antes de depositar efectivo de origen informal, consultar con su asesor sobre el impacto en el perfil UIF y las alternativas disponibles (REIBP, instrumentos formales de justificación, etc.)."
+    },
+    {
+      "id": "adhesion_conviene_siempre",
+      "tema": "req",
+      "fuente": "doctrina",
+      "questions": [
+        {
+          "id": "p139",
+          "label": "¿Es conveniente adherirse al régimen simplificado incluso cuando el contribuyente tiene deudas o incumplimientos del pasado, o en ese caso es mejor no presentar?"
+        },
+        {
+          "id": "p140",
+          "label": "¿Qué ventaja práctica inmediata obtiene un contribuyente con antecedentes de baja presentación al adherirse al régimen simplificado, según la Doctrina?"
+        }
+      ],
+      "answer": "[DOCTRINA]\n\nPosición doctrinaria:\n'A priori todos deberían entrar porque el no ya lo tengo. Es decir, presentando esto, tengo la chance de que el fisco no me inicie un proceso determinativo. Sabido es que yo tengo incluso chance de rectificar la declaración jurada hasta que se me notifique la orden de intervención — o eventualmente, en el caso de facturas apócrifas, hasta que se me notifique el inicio del proceso determinativo de oficio. Con lo cual el primer paso...' [continúa argumentando a favor de adherirse].\n\nEn la práctica:\nLa lógica de la Doctrina es asimétrica:\n\nSI NO TE ADHERÍS:\n— No tenés efecto liberatorio.\n— No tenés presunción de exactitud sobre años anteriores.\n— ARCA puede iniciarte un proceso determinativo en cualquier momento.\n— Estás exactamente en la misma situación de riesgo que antes de la ley.\n— Es decir: el 'no' ya lo tenías de antes.\n\nSI TE ADHERÍS:\n— El año declarado queda cerrado (efecto liberatorio).\n— Los años anteriores quedan protegidos (presunción de exactitud).\n— Podés rectificar errores espontáneamente hasta que llegue la orden de intervención.\n— La adhesión misma es un antecedente favorable ante cualquier cuestionamiento posterior.\n\nÚNICO RIESGO DE ADHERIRTE: que la DJ tenga errores que ARCA detecte y configuren discrepancia significativa. Pero si la DJ es correcta (o la rectificás antes de la intervención), ese riesgo es cero.\n\nCONCLUSIÓN: el costo de no adherirse es certeza de riesgo. El costo de adherirse bien es cero. Presentar siempre es dominante."
+    },
+    {
+      "id": "abc-26146107",
+      "_type": "abc",
+      "tema": "req",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146107",
+          "label": "¿En qué períodos se deben cumplir los requisitos para acceder al régimen?"
+        }
+      ],
+      "answer": "Los requisitos de ingresos, patrimonio y no ser gran contribuyente deben cumplirse en cada uno de los tres años anteriores al período base. El requisito de la residencia fiscal debe cumplirse en el período base.",
+      "respuesta": "Los requisitos de ingresos, patrimonio y no ser gran contribuyente deben cumplirse en cada uno de los tres años anteriores al período base. El requisito de la residencia fiscal debe cumplirse en el período base.",
+      "abc_id": "26146107"
+    },
+    {
+      "id": "abc-26146108",
+      "_type": "abc",
+      "tema": "req",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146108",
+          "label": "¿Los montos máximos de ingresos y patrimonio se actualizan?"
+        }
+      ],
+      "answer": "Sí, los montos máximos de ingresos totales y de patrimonio total se actualizan anualmente por UVA (Unidad de Valor Adquisitivo).",
+      "respuesta": "Sí, los montos máximos de ingresos totales y de patrimonio total se actualizan anualmente por UVA (Unidad de Valor Adquisitivo).",
+      "abc_id": "26146108"
+    },
+    {
+      "id": "abc-26146110",
+      "_type": "abc",
+      "tema": "req",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146110",
+          "label": "¿Las personas políticamente expuestas (PEP) pueden adherir al régimen?"
+        }
+      ],
+      "answer": "Sí, no se encuentran excluidas del régimen.",
+      "respuesta": "Sí, no se encuentran excluidas del régimen.",
+      "abc_id": "26146110"
+    },
+    {
+      "id": "abc-26146116",
+      "_type": "abc",
+      "tema": "req",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146116",
+          "label": "¿Pueden adherir empleados en relación de dependencia y jubilados?"
+        }
+      ],
+      "answer": "Sí, deben inscribirse en el impuesto. El sistema permite confirmar la inscripción al momento de adhesión.",
+      "respuesta": "Sí, deben inscribirse en el impuesto. El sistema permite confirmar la inscripción al momento de adhesión.",
+      "abc_id": "26146116"
+    },
+    {
+      "id": "abc-26146119",
+      "_type": "abc",
+      "tema": "req",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146119",
+          "label": "¿Puede adherir quien tiene ingresos como socio de SRL y rentas de primera categoría?"
+        }
+      ],
+      "answer": "Sí, debe inscribirse en el impuesto. El sistema permite confirmar la inscripción al momento de adhesión.",
+      "respuesta": "Sí, debe inscribirse en el impuesto. El sistema permite confirmar la inscripción al momento de adhesión.",
+      "abc_id": "26146119"
+    },
+    {
+      "id": "abc-26146124",
+      "_type": "abc",
+      "tema": "req",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146124",
+          "label": "En una sociedad de hecho, ¿puede optar solo uno de los socios?"
+        }
+      ],
+      "answer": "Sí, cada contribuyente decide independientemente. La persona humana adhiere al régimen, no la sociedad. Aplica también a sociedades de la Sección IV de la Ley 19.550.",
+      "respuesta": "Sí, cada contribuyente decide independientemente. La persona humana adhiere al régimen, no la sociedad. Aplica también a sociedades de la Sección IV de la Ley 19.550.",
+      "abc_id": "26146124"
+    },
+    {
+      "id": "abc-26146129",
+      "_type": "abc",
+      "tema": "req",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146129",
+          "label": "¿Puede adherir al régimen quien debe cumplir el Impuesto Cedular?"
+        }
+      ],
+      "answer": "Sí, puede adherir al régimen simplificado.",
+      "respuesta": "Sí, puede adherir al régimen simplificado.",
+      "abc_id": "26146129"
+    },
+    {
+      "id": "abc-26146109",
+      "_type": "abc",
+      "tema": "ing_pat",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146109",
+          "label": "¿Qué comprende el requisito de patrimonio?"
+        }
+      ],
+      "answer": "Comprende la totalidad de los bienes del sujeto al 31 de diciembre de cada año, sin importar su condición de contribuyente en Bienes Personales ni si adhirió al REIBP.",
+      "respuesta": "Comprende la totalidad de los bienes del sujeto al 31 de diciembre de cada año, sin importar su condición de contribuyente en Bienes Personales ni si adhirió al REIBP.",
+      "abc_id": "26146109"
+    },
+    {
+      "id": "abc-26146111",
+      "_type": "abc",
+      "tema": "ing_pat",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146111",
+          "label": "Si adhiere al régimen y no declara patrimonio en Ganancias, ¿debe declararlo en Bienes Personales si está inscripto?"
+        }
+      ],
+      "answer": "Sí, debe cumplir las obligaciones correspondientes en Bienes Personales. La adhesión al régimen simplificado es independiente del cumplimiento de otras obligaciones impositivas que le sean aplicables.",
+      "respuesta": "Sí, debe cumplir las obligaciones correspondientes en Bienes Personales. La adhesión al régimen simplificado es independiente del cumplimiento de otras obligaciones impositivas que le sean aplicables.",
+      "abc_id": "26146111"
+    },
+    {
+      "id": "abc-26146112",
+      "_type": "abc",
+      "tema": "ing_pat",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146112",
+          "label": "¿Las participaciones societarias se consideran para el requisito de patrimonio?"
+        }
+      ],
+      "answer": "Sí, deben considerarse. Para el límite de patrimonio total se suman los bienes en el país y/o en el exterior, ya sean gravados, exentos y/o no gravados por el Impuesto sobre los Bienes Personales.",
+      "respuesta": "Sí, deben considerarse. Para el límite de patrimonio total se suman los bienes en el país y/o en el exterior, ya sean gravados, exentos y/o no gravados por el Impuesto sobre los Bienes Personales.",
+      "abc_id": "26146112"
+    },
+    {
+      "id": "abc-26146113",
+      "_type": "abc",
+      "tema": "ing_pat",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146113",
+          "label": "¿Se deben declarar las rentas exentas en la declaración simplificada?"
+        }
+      ],
+      "answer": "Sí, de acuerdo con lo dispuesto en la Ley del Impuesto a las Ganancias.",
+      "respuesta": "Sí, de acuerdo con lo dispuesto en la Ley del Impuesto a las Ganancias.",
+      "abc_id": "26146113"
+    },
+    {
+      "id": "abc-26146114",
+      "_type": "abc",
+      "tema": "ing_pat",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146114",
+          "label": "Para calcular los ingresos totales, ¿se incluyen fondos propios o también fondos de terceros?"
+        }
+      ],
+      "answer": "Solo se computan fondos propios. Por ejemplo, los intermediarios que reciben y transfieren fondos de terceros no los incluyen en sus ingresos totales — solo computan la comisión percibida.",
+      "respuesta": "Solo se computan fondos propios. Por ejemplo, los intermediarios que reciben y transfieren fondos de terceros no los incluyen en sus ingresos totales — solo computan la comisión percibida.",
+      "abc_id": "26146114"
+    },
+    {
+      "id": "abc-26146115",
+      "_type": "abc",
+      "tema": "ing_pat",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146115",
+          "label": "¿Bajo qué criterio se imputan los ingresos en cada categoría?"
+        }
+      ],
+      "answer": "Para el Impuesto a las Ganancias: criterio de lo devengado en primera y tercera categoría; criterio de lo percibido en segunda y cuarta categoría. Para el Monotributo: criterio de lo devengado.",
+      "respuesta": "Para el Impuesto a las Ganancias: criterio de lo devengado en primera y tercera categoría; criterio de lo percibido en segunda y cuarta categoría. Para el Monotributo: criterio de lo devengado.",
+      "abc_id": "26146115"
+    },
+    {
+      "id": "abc-26146117",
+      "_type": "abc",
+      "tema": "efectos",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146117",
+          "label": "Si adeuda declaraciones de períodos anteriores y las regulariza antes del vencimiento 2025, ¿puede presentar la declaración simplificada de ese período?"
+        }
+      ],
+      "answer": "Sí, podrá presentar por régimen simplificado siempre que realice la adhesión previa correspondiente.",
+      "respuesta": "Sí, podrá presentar por régimen simplificado siempre que realice la adhesión previa correspondiente.",
+      "abc_id": "26146117"
+    },
+    {
+      "id": "abc-26146118",
+      "_type": "abc",
+      "tema": "efectos",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146118",
+          "label": "¿El saldo de la declaración se puede abonar mediante un plan de facilidades?"
+        }
+      ],
+      "answer": "Sí, de acuerdo con la RG 5321 o la que la reemplace, siempre que adhiera al plan hasta el vencimiento para el pago del saldo. Si el plan de facilidades caduca, se pierden los beneficios del régimen.",
+      "respuesta": "Sí, de acuerdo con la RG 5321 o la que la reemplace, siempre que adhiera al plan hasta el vencimiento para el pago del saldo. Si el plan de facilidades caduca, se pierden los beneficios del régimen.",
+      "abc_id": "26146118"
+    },
+    {
+      "id": "abc-26146120",
+      "_type": "abc",
+      "tema": "efectos",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146120",
+          "label": "¿Es necesario bancarizar ahorros que fueron oportunamente declarados en el Impuesto sobre los Bienes Personales?"
+        }
+      ],
+      "answer": "No, al tratarse de bienes ya incorporados al patrimonio en períodos anteriores, no requieren bancarización.",
+      "respuesta": "No, al tratarse de bienes ya incorporados al patrimonio en períodos anteriores, no requieren bancarización.",
+      "abc_id": "26146120"
+    },
+    {
+      "id": "abc-26146122",
+      "_type": "abc",
+      "tema": "efectos",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146122",
+          "label": "¿Puede el contribuyente adherirse al régimen simplificado, ver los datos precargados y luego presentar por el régimen general?"
+        }
+      ],
+      "answer": "Sí. La presentación de la declaración jurada por el régimen general implica el desistimiento tácito de la opción por el régimen simplificado.",
+      "respuesta": "Sí. La presentación de la declaración jurada por el régimen general implica el desistimiento tácito de la opción por el régimen simplificado.",
+      "abc_id": "26146122"
+    },
+    {
+      "id": "abc-26146123",
+      "_type": "abc",
+      "tema": "efectos",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146123",
+          "label": "¿Puede adherir quien tiene rentas de fuente argentina y extranjera?"
+        }
+      ],
+      "answer": "Sí, puede adherir sin limitaciones respecto del origen de los ingresos: fuente argentina, fuente extranjera, o ambas.",
+      "respuesta": "Sí, puede adherir sin limitaciones respecto del origen de los ingresos: fuente argentina, fuente extranjera, o ambas.",
+      "abc_id": "26146123"
+    },
+    {
+      "id": "abc-26146126",
+      "_type": "abc",
+      "tema": "efectos",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146126",
+          "label": "¿Puede ingresar al régimen simplificado si su empleador no practicó la retención de Ganancias?"
+        }
+      ],
+      "answer": "Sí, puede ingresar al régimen simplificado. Además, puede presentar la declaración por el régimen general o utilizar el procedimiento del Art. 13 de la RG 4003 hasta el vencimiento de la declaración jurada.",
+      "respuesta": "Sí, puede ingresar al régimen simplificado. Además, puede presentar la declaración por el régimen general o utilizar el procedimiento del Art. 13 de la RG 4003 hasta el vencimiento de la declaración jurada.",
+      "abc_id": "26146126"
+    },
+    {
+      "id": "abc-26146127",
+      "_type": "abc",
+      "tema": "efectos",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146127",
+          "label": "¿Debe inscribirse obligatoriamente el empleado cuyo empleador practica la retención de Ganancias?"
+        }
+      ],
+      "answer": "Sí, debe inscribirse en el impuesto, adherir al régimen simplificado, presentar la declaración jurada simplificada y pagar en término si corresponde.",
+      "respuesta": "Sí, debe inscribirse en el impuesto, adherir al régimen simplificado, presentar la declaración jurada simplificada y pagar en término si corresponde.",
+      "abc_id": "26146127"
+    },
+    {
+      "id": "abc-26146128",
+      "_type": "abc",
+      "tema": "efectos",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146128",
+          "label": "¿Los contratos de locación de inmuebles deben continuar inscribiéndose en RELI?"
+        }
+      ],
+      "answer": "Sí, deben continuar inscribiéndose conforme a la RG 5545 para poder usufructuar los incentivos fiscales de la Ley 27.737.",
+      "respuesta": "Sí, deben continuar inscribiéndose conforme a la RG 5545 para poder usufructuar los incentivos fiscales de la Ley 27.737.",
+      "abc_id": "26146128"
+    },
+    {
+      "id": "abc-26146121",
+      "_type": "abc",
+      "tema": "declaracion",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146121",
+          "label": "¿Pueden ajustarse sin límite los datos precargados por ARCA?"
+        }
+      ],
+      "answer": "Sí. El sujeto puede realizar todos los ajustes, modificaciones, incorporaciones y/o eliminaciones que considere pertinentes.",
+      "respuesta": "Sí. El sujeto puede realizar todos los ajustes, modificaciones, incorporaciones y/o eliminaciones que considere pertinentes.",
+      "abc_id": "26146121"
+    },
+    {
+      "id": "abc-26146125",
+      "_type": "abc",
+      "tema": "declaracion",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146125",
+          "label": "¿Cómo se carga el Estado de Resultados en una explotación unipersonal? ¿Se contemplan las amortizaciones?"
+        }
+      ],
+      "answer": "Debe declararse el Estado de Resultados simplificado. Se incluyen las existencias inicial y final para el costo de ventas determinado por el propio sujeto, más las amortizaciones y el ajuste por inflación impositivo.",
+      "respuesta": "Debe declararse el Estado de Resultados simplificado. Se incluyen las existencias inicial y final para el costo de ventas determinado por el propio sujeto, más las amortizaciones y el ajuste por inflación impositivo.",
+      "abc_id": "26146125"
+    },
+    {
+      "id": "abc-26146130",
+      "_type": "abc",
+      "tema": "disc",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146130",
+          "label": "¿A partir de qué monto las facturas apócrifas configuran una discrepancia significativa?"
+        }
+      ],
+      "answer": "Se configura independientemente del monto de las facturas apócrifas. Sin embargo, puede evitarse presentando una declaración rectificativa antes de la notificación de la Determinación de Oficio, pagando la diferencia más los intereses correspondientes.",
+      "respuesta": "Se configura independientemente del monto de las facturas apócrifas. Sin embargo, puede evitarse presentando una declaración rectificativa antes de la notificación de la Determinación de Oficio, pagando la diferencia más los intereses correspondientes.",
+      "abc_id": "26146130"
+    },
+    {
+      "id": "abc-26146131",
+      "_type": "abc",
+      "tema": "disc",
+      "fuente": "arca",
+      "questions": [
+        {
+          "id": "abc-26146131",
+          "label": "¿La discrepancia significativa incluye un error técnico como el cálculo del ajuste por inflación impositivo?"
+        }
+      ],
+      "answer": "Sí, incluye ajustes técnicos. La norma no diferencia según la naturaleza de la omisión o diferencia, sino que atiende a la magnitud de la diferencia resultante.",
+      "respuesta": "Sí, incluye ajustes técnicos. La norma no diferencia según la naturaleza de la omisión o diferencia, sino que atiende a la magnitud de la diferencia resultante.",
+      "abc_id": "26146131"
+    }
+  ]
+}
